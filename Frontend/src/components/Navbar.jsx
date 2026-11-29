@@ -10,8 +10,8 @@ import {
   X,
   ChevronDown,
   User,
+  Home,
   Package,
-  Sliders,
   Headphones,
   Copy,
   Check,
@@ -329,6 +329,17 @@ const Navbar = () => {
       {/* FIXED MOBILE BOTTOM NAVIGATION BAR WITH GLASS EFFECT */}
       <nav className="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-xl backdrop-saturate-150 border-t border-slate-200/60 py-1.5 px-3 flex items-center justify-around shadow-[0_-8px_25px_rgba(0,0,0,0.06)] supports-[backdrop-filter]:bg-white/75">
         <Link
+          to="/"
+          className={`flex flex-col items-center gap-0.5 text-[9.5px] font-mono-tech font-bold uppercase transition-colors ${isActive("/")
+            ? "text-[#d97706]"
+            : "text-slate-600 hover:text-slate-900"
+            }`}
+        >
+          <Home className="w-5 h-5" />
+          <span>HOME</span>
+        </Link>
+
+        <Link
           to="/products"
           className={`flex flex-col items-center gap-0.5 text-[9.5px] font-mono-tech font-bold uppercase transition-colors ${isActive("/products")
             ? "text-[#d97706]"
@@ -337,17 +348,6 @@ const Navbar = () => {
         >
           <Package className="w-5 h-5" />
           <span>PRODUCTS</span>
-        </Link>
-
-        <Link
-          to="/solutions/find-machinery"
-          className={`flex flex-col items-center gap-0.5 text-[9.5px] font-mono-tech font-bold uppercase transition-colors ${isActive("/solutions")
-            ? "text-[#d97706]"
-            : "text-slate-600 hover:text-slate-900"
-            }`}
-        >
-          <Sliders className="w-5 h-5" />
-          <span>SOLUTIONS</span>
         </Link>
 
         <button
