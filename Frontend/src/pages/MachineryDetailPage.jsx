@@ -3,6 +3,7 @@ import { useParams, Link } from "react-router-dom";
 import {
   FileText,
   Phone,
+  PhoneCall,
   CheckCircle2,
   Gauge,
   Droplets,
@@ -28,8 +29,8 @@ import {
 import { useApp } from "../context/AppContext";
 import api from "../utils/api";
 
-const COMPANY_PHONE = "+91 98765 43210";
-const COMPANY_PHONE_RAW = "+919876543210";
+const COMPANY_PHONE = "+917023400611";
+const COMPANY_PHONE_RAW = "+917023400611";
 
 const MachineryDetailPage = () => {
   const { id } = useParams();
@@ -39,7 +40,30 @@ const MachineryDetailPage = () => {
   const [activeImage, setActiveImage] = useState(null);
   const [loading, setLoading] = useState(true);
   const [isCallModalOpen, setIsCallModalOpen] = useState(false);
+  const [isCallActive, setIsCallActive] = useState(false);
   const [copiedPhone, setCopiedPhone] = useState(false);
+
+  const handleCallNow = (e) => {
+    if (e && e.preventDefault) e.preventDefault();
+    setIsCallActive(true);
+    setIsCallModalOpen(true);
+    if (showToast) {
+      showToast(`Call active! Dialing National Engineering Works (${COMPANY_PHONE})...`, "success");
+    }
+    try {
+      window.location.href = `tel:${COMPANY_PHONE_RAW}`;
+    } catch (err) {
+      console.warn("Could not initiate tel protocol:", err);
+    }
+  };
+
+  const handleEndCall = () => {
+    setIsCallActive(false);
+    setIsCallModalOpen(false);
+    if (showToast) {
+      showToast("Call ended.");
+    }
+  };
 
   const handleCopyNumber = () => {
     navigator.clipboard.writeText(COMPANY_PHONE);
@@ -274,11 +298,24 @@ const MachineryDetailPage = () => {
 
                 <button
                   type="button"
-                  onClick={() => setIsCallModalOpen(true)}
-                  className="w-full h-11 bg-[#486581] hover:bg-[#334e68] text-white font-mono-tech font-semibold text-xs uppercase tracking-widest rounded flex items-center justify-center gap-2 transition-colors cursor-pointer"
+                  onClick={handleCallNow}
+                  className={`w-full h-11 font-mono-tech font-semibold text-xs uppercase tracking-widest rounded flex items-center justify-center gap-2 transition-all cursor-pointer ${isCallActive
+                    ? "bg-emerald-600 hover:bg-emerald-700 text-white shadow-md ring-2 ring-emerald-400 ring-offset-2 animate-pulse"
+                    : "bg-[#486581] hover:bg-[#334e68] text-white"
+                    }`}
                 >
-                  <Phone className="w-3.5 h-3.5" />
-                  <span>CALL NOW</span>
+                  {isCallActive ? (
+                    <>
+                      <span className="w-2 h-2 rounded-full bg-white animate-ping mr-0.5"></span>
+                      <PhoneCall className="w-4 h-4 text-white" />
+                      <span>CALL ACTIVE • {COMPANY_PHONE}</span>
+                    </>
+                  ) : (
+                    <>
+                      <Phone className="w-3.5 h-3.5" />
+                      <span>CALL NOW</span>
+                    </>
+                  )}
                 </button>
               </div>
             </div>
@@ -886,11 +923,24 @@ const MachineryDetailPage = () => {
       <div className="md:hidden fixed bottom-14 left-0 right-0 z-30 bg-white/95 backdrop-blur-md border-t border-slate-200 px-4 py-2 flex items-center gap-2.5 shadow-lg">
         <button
           type="button"
-          onClick={() => setIsCallModalOpen(true)}
-          className="flex-1 h-10 bg-[#486581] hover:bg-[#334e68] text-white font-mono-tech font-bold text-xs uppercase tracking-wider rounded-lg flex items-center justify-center gap-1.5 transition-colors cursor-pointer"
+          onClick={handleCallNow}
+          className={`flex-1 h-10 font-mono-tech font-bold text-xs uppercase tracking-wider rounded-lg flex items-center justify-center gap-1.5 transition-all cursor-pointer ${isCallActive
+            ? "bg-emerald-600 hover:bg-emerald-700 text-white shadow-md ring-2 ring-emerald-400 ring-offset-1"
+            : "bg-[#486581] hover:bg-[#334e68] text-white"
+            }`}
         >
-          <Phone className="w-3.5 h-3.5" />
-          <span>CALL NOW</span>
+          {isCallActive ? (
+            <>
+              <span className="w-2 h-2 rounded-full bg-white animate-ping mr-0.5"></span>
+              <PhoneCall className="w-3.5 h-3.5 text-white" />
+              <span>CALL ACTIVE</span>
+            </>
+          ) : (
+            <>
+              <Phone className="w-3.5 h-3.5" />
+              <span>CALL NOW</span>
+            </>
+          )}
         </button>
         <button
           type="button"
@@ -915,12 +965,15 @@ const MachineryDetailPage = () => {
             {/* Modal Header */}
             <div className="bg-[#0f172a] text-white p-5 flex items-center justify-between border-b border-slate-800">
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-[#d97706]/20 border border-[#d97706]/40 flex items-center justify-center text-[#d97706]">
-                  <Phone className="w-5 h-5" />
+                <div className={`w-10 h-10 rounded-xl flex items-center justify-center ${isCallActive
+                  ? "bg-emerald-500/20 border border-emerald-500/40 text-emerald-400"
+                  : "bg-[#d97706]/20 border border-[#d97706]/40 text-[#d97706]"
+                  }`}>
+                  {isCallActive ? <PhoneCall className="w-5 h-5 animate-pulse" /> : <Phone className="w-5 h-5" />}
                 </div>
                 <div>
                   <h3 className="text-base font-extrabold tracking-tight">
-                    Company Contact Hotline
+                    {isCallActive ? "Call Active & Connecting" : "Company Contact Hotline"}
                   </h3>
                   <p className="text-[11px] font-mono-tech text-slate-400">
                     National Engineering Works (ApexBake)
@@ -937,6 +990,28 @@ const MachineryDetailPage = () => {
               </button>
             </div>
 
+            {/* Active Call Status Bar */}
+            {isCallActive && (
+              <div className="bg-emerald-50 border-b border-emerald-200 px-5 py-2.5 flex items-center justify-between">
+                <div className="flex items-center gap-2">
+                  <span className="relative flex h-2.5 w-2.5">
+                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                    <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-600"></span>
+                  </span>
+                  <span className="text-[11px] font-mono-tech font-bold text-emerald-800 tracking-wider uppercase">
+                    CALL ACTIVE • DIALING SENIOR DESK
+                  </span>
+                </div>
+                <button
+                  type="button"
+                  onClick={handleEndCall}
+                  className="text-[10px] font-mono-tech font-bold uppercase text-red-600 hover:text-red-700 bg-red-100 hover:bg-red-200 px-2 py-0.5 rounded border border-red-300 transition-colors cursor-pointer"
+                >
+                  DISCONNECT
+                </button>
+              </div>
+            )}
+
             {/* Modal Body */}
             <div className="p-6 space-y-5">
               <div className="text-center space-y-1">
@@ -944,12 +1019,17 @@ const MachineryDetailPage = () => {
                   24/7 Technical &amp; Sales Support
                 </span>
                 <p className="text-xs text-slate-600 mt-2">
-                  Speak directly with our senior machinery engineers regarding pricing, plant integration, or custom tooling.
+                  {isCallActive
+                    ? "Connecting you to senior machinery engineers for live quotation, factory layout, or technical specs."
+                    : "Speak directly with our senior machinery engineers regarding pricing, plant integration, or custom tooling."}
                 </p>
               </div>
 
               {/* Company Contact Display Card */}
-              <div className="bg-[#f4f8fd] border border-blue-200/80 rounded-xl p-4 flex flex-col items-center justify-center gap-2">
+              <div className={`border rounded-xl p-4 flex flex-col items-center justify-center gap-2 transition-colors ${isCallActive
+                ? "bg-emerald-50/70 border-emerald-300 shadow-xs"
+                : "bg-[#f4f8fd] border-blue-200/80"
+                }`}>
                 <div className="text-[11px] font-mono-tech text-slate-500 font-semibold uppercase tracking-wider">
                   Company Contact Number
                 </div>
@@ -958,7 +1038,7 @@ const MachineryDetailPage = () => {
                 </div>
                 <div className="text-[11px] text-emerald-600 font-medium flex items-center gap-1.5 mt-0.5">
                   <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                  Lines active • Instant dispatch
+                  {isCallActive ? "Call in progress • Lines connected" : "Lines active • Instant dispatch"}
                 </div>
               </div>
 
@@ -990,16 +1070,23 @@ const MachineryDetailPage = () => {
                 <div className="grid grid-cols-2 gap-2.5">
                   <a
                     href={`tel:${COMPANY_PHONE_RAW}`}
-                    className="h-11 bg-[#486581] hover:bg-[#334e68] text-white font-mono-tech font-semibold text-xs uppercase tracking-wider rounded-xl flex items-center justify-center gap-2 transition-colors"
+                    onClick={() => {
+                      setIsCallActive(true);
+                      if (showToast) showToast(`Dialing ${COMPANY_PHONE}...`, "success");
+                    }}
+                    className={`h-11 font-mono-tech font-semibold text-xs uppercase tracking-wider rounded-xl flex items-center justify-center gap-2 transition-all cursor-pointer ${isCallActive
+                      ? "bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm ring-1 ring-emerald-400"
+                      : "bg-[#486581] hover:bg-[#334e68] text-white"
+                      }`}
                   >
                     <Phone className="w-3.5 h-3.5" />
-                    <span>DIRECT CALL</span>
+                    <span>{isCallActive ? "REDIAL NOW" : "DIRECT CALL"}</span>
                   </a>
                   <a
                     href={`https://wa.me/${COMPANY_PHONE_RAW.replace(/[^0-9]/g, "")}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="h-11 bg-[#25D366] hover:bg-[#20ba59] text-white font-mono-tech font-semibold text-xs uppercase tracking-wider rounded-xl flex items-center justify-center gap-2 transition-colors"
+                    className="h-11 bg-[#25D366] hover:bg-[#20ba59] text-white font-mono-tech font-semibold text-xs uppercase tracking-wider rounded-xl flex items-center justify-center gap-2 transition-colors cursor-pointer"
                   >
                     <MessageSquare className="w-3.5 h-3.5" />
                     <span>WHATSAPP</span>

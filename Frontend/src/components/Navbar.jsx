@@ -48,7 +48,7 @@ const Navbar = () => {
     <>
       <header className="sticky top-0 z-40 w-full transition-all duration-300">
         {/* DESKTOP Top Dark Industrial Utility Bar with Frosted Glass */}
-        <div className="hidden md:block bg-[#0d1829]/90 backdrop-blur-md text-slate-300 text-[11px] font-mono-tech py-2 px-4 sm:px-8 border-b border-slate-700/50 shadow-xs">
+        {/* <div className="hidden md:block bg-[#0d1829]/90 backdrop-blur-md text-slate-300 text-[11px] font-mono-tech py-2 px-4 sm:px-8 border-b border-slate-700/50 shadow-xs">
           <div className="max-w-[1240px] mx-auto flex flex-wrap items-center justify-between gap-2">
             <div className="flex items-center gap-3">
               <span className="inline-flex items-center gap-1.5 text-slate-200 tracking-wide">
@@ -81,7 +81,7 @@ const Navbar = () => {
               </a>
             </div>
           </div>
-        </div>
+        </div> */}
 
         {/* Main Navigation Bar with Premium Glass Effect */}
         <div className="bg-white/75 backdrop-blur-xl backdrop-saturate-150 border-b border-slate-200/60 shadow-[0_4px_25px_rgba(0,0,0,0.03)] supports-[backdrop-filter]:bg-white/70">
@@ -99,22 +99,20 @@ const Navbar = () => {
             <nav className="hidden lg:flex items-center gap-6 text-[13.5px] font-medium text-slate-700">
               <Link
                 to="/"
-                className={`px-3 py-1.5 rounded-lg transition-all ${
-                  isActive("/") && location.pathname === "/"
-                    ? "bg-blue-50/80 text-[#0f172a] font-bold border border-blue-200/60 shadow-2xs backdrop-blur-xs"
-                    : "hover:text-[#0f172a] hover:bg-slate-100/70"
-                }`}
+                className={`px-3 py-1.5 rounded-lg transition-all ${isActive("/") && location.pathname === "/"
+                  ? "bg-blue-50/80 text-[#0f172a] font-bold border border-blue-200/60 shadow-2xs backdrop-blur-xs"
+                  : "hover:text-[#0f172a] hover:bg-slate-100/70"
+                  }`}
               >
                 Home
               </Link>
 
               <Link
                 to="/products"
-                className={`px-3 py-1.5 rounded-lg transition-all ${
-                  isActive("/products")
-                    ? "bg-blue-50/80 text-[#0f172a] font-bold border border-blue-200/60 shadow-2xs backdrop-blur-xs"
-                    : "hover:text-[#0f172a] hover:bg-slate-100/70"
-                }`}
+                className={`px-3 py-1.5 rounded-lg transition-all ${isActive("/products")
+                  ? "bg-blue-50/80 text-[#0f172a] font-bold border border-blue-200/60 shadow-2xs backdrop-blur-xs"
+                  : "hover:text-[#0f172a] hover:bg-slate-100/70"
+                  }`}
               >
                 Products
               </Link>
@@ -127,11 +125,10 @@ const Navbar = () => {
               >
                 <button
                   type="button"
-                  className={`inline-flex items-center gap-1 px-3 py-1.5 rounded-lg transition-all cursor-pointer ${
-                    isActive("/solutions")
-                      ? "bg-blue-50/80 text-[#0f172a] font-bold border border-blue-200/60 shadow-2xs backdrop-blur-xs"
-                      : "hover:text-[#0f172a] hover:bg-slate-100/70"
-                  }`}
+                  className={`inline-flex items-center gap-1 px-3 py-1.5 rounded-lg transition-all cursor-pointer ${isActive("/solutions")
+                    ? "bg-blue-50/80 text-[#0f172a] font-bold border border-blue-200/60 shadow-2xs backdrop-blur-xs"
+                    : "hover:text-[#0f172a] hover:bg-slate-100/70"
+                    }`}
                 >
                   <span>Solutions</span>
                   <ChevronDown className="w-3.5 h-3.5 opacity-75" />
@@ -174,33 +171,30 @@ const Navbar = () => {
 
               <Link
                 to="/insights"
-                className={`px-3 py-1.5 rounded-lg transition-all ${
-                  isActive("/insights")
-                    ? "bg-blue-50/80 text-[#0f172a] font-bold border border-blue-200/60 shadow-2xs backdrop-blur-xs"
-                    : "hover:text-[#0f172a] hover:bg-slate-100/70"
-                }`}
+                className={`px-3 py-1.5 rounded-lg transition-all ${isActive("/insights")
+                  ? "bg-blue-50/80 text-[#0f172a] font-bold border border-blue-200/60 shadow-2xs backdrop-blur-xs"
+                  : "hover:text-[#0f172a] hover:bg-slate-100/70"
+                  }`}
               >
                 Insights &amp; Resources
               </Link>
 
               <Link
                 to="/about"
-                className={`px-3 py-1.5 rounded-lg transition-all ${
-                  isActive("/about")
-                    ? "bg-blue-50/80 text-[#0f172a] font-bold border border-blue-200/60 shadow-2xs backdrop-blur-xs"
-                    : "hover:text-[#0f172a] hover:bg-slate-100/70"
-                }`}
+                className={`px-3 py-1.5 rounded-lg transition-all ${isActive("/about")
+                  ? "bg-blue-50/80 text-[#0f172a] font-bold border border-blue-200/60 shadow-2xs backdrop-blur-xs"
+                  : "hover:text-[#0f172a] hover:bg-slate-100/70"
+                  }`}
               >
                 About
               </Link>
 
               <Link
                 to="/contact"
-                className={`px-3 py-1.5 rounded-lg transition-all ${
-                  isActive("/contact")
-                    ? "bg-blue-50/80 text-[#0f172a] font-bold border border-blue-200/60 shadow-2xs backdrop-blur-xs"
-                    : "hover:text-[#0f172a] hover:bg-slate-100/70"
-                }`}
+                className={`px-3 py-1.5 rounded-lg transition-all ${isActive("/contact")
+                  ? "bg-blue-50/80 text-[#0f172a] font-bold border border-blue-200/60 shadow-2xs backdrop-blur-xs"
+                  : "hover:text-[#0f172a] hover:bg-slate-100/70"
+                  }`}
               >
                 Contact Us
               </Link>
@@ -353,11 +347,10 @@ const Navbar = () => {
       <nav className="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-xl backdrop-saturate-150 border-t border-slate-200/60 py-1.5 px-3 flex items-center justify-around shadow-[0_-8px_25px_rgba(0,0,0,0.06)] supports-[backdrop-filter]:bg-white/75">
         <Link
           to="/products"
-          className={`flex flex-col items-center gap-0.5 text-[9.5px] font-mono-tech font-bold uppercase transition-colors ${
-            isActive("/products")
-              ? "text-[#d97706]"
-              : "text-slate-600 hover:text-slate-900"
-          }`}
+          className={`flex flex-col items-center gap-0.5 text-[9.5px] font-mono-tech font-bold uppercase transition-colors ${isActive("/products")
+            ? "text-[#d97706]"
+            : "text-slate-600 hover:text-slate-900"
+            }`}
         >
           <Package className="w-5 h-5" />
           <span>PRODUCTS</span>
@@ -365,11 +358,10 @@ const Navbar = () => {
 
         <Link
           to="/solutions/find-machinery"
-          className={`flex flex-col items-center gap-0.5 text-[9.5px] font-mono-tech font-bold uppercase transition-colors ${
-            isActive("/solutions")
-              ? "text-[#d97706]"
-              : "text-slate-600 hover:text-slate-900"
-          }`}
+          className={`flex flex-col items-center gap-0.5 text-[9.5px] font-mono-tech font-bold uppercase transition-colors ${isActive("/solutions")
+            ? "text-[#d97706]"
+            : "text-slate-600 hover:text-slate-900"
+            }`}
         >
           <Sliders className="w-5 h-5" />
           <span>SOLUTIONS</span>
@@ -386,11 +378,10 @@ const Navbar = () => {
 
         <Link
           to="/contact"
-          className={`flex flex-col items-center gap-0.5 text-[9.5px] font-mono-tech font-bold uppercase transition-colors ${
-            isActive("/contact")
-              ? "text-[#d97706]"
-              : "text-slate-600 hover:text-slate-900"
-          }`}
+          className={`flex flex-col items-center gap-0.5 text-[9.5px] font-mono-tech font-bold uppercase transition-colors ${isActive("/contact")
+            ? "text-[#d97706]"
+            : "text-slate-600 hover:text-slate-900"
+            }`}
         >
           <Headphones className="w-5 h-5" />
           <span>CONTACT</span>
@@ -463,11 +454,10 @@ const Navbar = () => {
                 <button
                   type="button"
                   onClick={handleCopyPhone}
-                  className={`w-full h-12 rounded-xl font-mono-tech font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2.5 transition-all shadow-sm cursor-pointer ${
-                    copiedPhone
-                      ? "bg-emerald-600 text-white"
-                      : "bg-[#0f172a] hover:bg-slate-800 text-white"
-                  }`}
+                  className={`w-full h-12 rounded-xl font-mono-tech font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2.5 transition-all shadow-sm cursor-pointer ${copiedPhone
+                    ? "bg-emerald-600 text-white"
+                    : "bg-[#0f172a] hover:bg-slate-800 text-white"
+                    }`}
                 >
                   {copiedPhone ? (
                     <>
