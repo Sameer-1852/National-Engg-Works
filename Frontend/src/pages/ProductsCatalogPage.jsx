@@ -361,8 +361,8 @@ const ProductsCatalogPage = () => {
                     type="button"
                     onClick={() => setSelectedCategory(cat.name)}
                     className={`text-[10.5px] font-mono-tech font-bold px-2.5 py-1 rounded-md transition-colors cursor-pointer ${selectedCategory === cat.name
-                        ? "bg-[#0d1829] text-white"
-                        : "bg-[#f1f6fd] text-slate-700"
+                      ? "bg-[#0d1829] text-white"
+                      : "bg-[#f1f6fd] text-slate-700"
                       }`}
                   >
                     {cat.name}
@@ -405,7 +405,7 @@ const ProductsCatalogPage = () => {
         )}
 
         {/* 3. Horizontal Category Filter Pills */}
-        <div className="px-3 pt-2.5 pb-1 flex items-center gap-2 overflow-x-auto no-scrollbar">
+        {/* <div className="px-3 pt-2.5 pb-1 flex items-center gap-2 overflow-x-auto no-scrollbar">
           {MOBILE_CATEGORIES.map((cat) => {
             const active = selectedCategory === cat.name;
             return (
@@ -422,7 +422,7 @@ const ProductsCatalogPage = () => {
               </button>
             );
           })}
-        </div>
+        </div> */}
 
         {/* 4. Three Metric Stat Summary Cards */}
         <div className="mx-3 mt-3 bg-white border border-slate-200/90 rounded-xl p-3 shadow-2xs grid grid-cols-3 divide-x divide-slate-100 text-center">
