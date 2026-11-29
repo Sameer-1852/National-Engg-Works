@@ -571,7 +571,7 @@ const ProductsCatalogPage = () => {
         </div>
 
         {/* 6. Turnkey Plant Integration Callout Card */}
-        <div className="mx-3 mt-4 mb-4 bg-[#0d1829] rounded-2xl p-5 text-white border border-slate-800 space-y-3.5">
+        {/* <div className="mx-3 mt-4 mb-4 bg-[#0d1829] rounded-2xl p-5 text-white border border-slate-800 space-y-3.5">
           <div className="flex items-center gap-2">
             <div className="w-7 h-7 rounded-lg bg-[#d97706]/20 border border-[#d97706]/40 flex items-center justify-center text-[#d97706]">
               <Wrench className="w-4 h-4" />
@@ -600,7 +600,7 @@ const ProductsCatalogPage = () => {
               <ArrowRight className="w-3.5 h-3.5" />
             </button>
           </div>
-        </div>
+        </div> */}
       </div>
 
       {/* ============================================================== */}
