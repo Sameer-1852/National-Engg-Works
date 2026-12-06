@@ -154,7 +154,7 @@ const HomePage = () => {
             <button
               type="button"
               onClick={() => openQuoteModal()}
-              className="w-full h-11 bg-[#dbeafe] hover:bg-[#bfdbfe] text-[#1e40af] font-bold text-xs rounded-md flex items-center justify-center gap-2 transition-colors cursor-pointer"
+              className="hidden md:flex w-full h-11 bg-[#dbeafe] hover:bg-[#bfdbfe] text-[#1e40af] font-bold text-xs rounded-md items-center justify-center gap-2 transition-colors cursor-pointer"
             >
               <Headphones className="w-4 h-4" />
               <span>Consult Plant Engineer</span>

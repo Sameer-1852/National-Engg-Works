@@ -1,4 +1,4 @@
-import React, { useState, useMemo, useEffect } from "react";
+import React, { useState, useMemo, useEffect, useRef } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import {
   Search,
@@ -200,6 +200,7 @@ const ProductsCatalogPage = () => {
   ]);
   const [selectedDrives, setSelectedDrives] = useState([...DRIVE_OPTIONS]);
   const [showMobileFilters, setShowMobileFilters] = useState(false);
+  const catalogRef = useRef(null);
 
   useEffect(() => {
     const catParam = searchParams.get("category");
@@ -290,8 +291,123 @@ const ProductsCatalogPage = () => {
     return "bg-[#d97706] text-white";
   };
 
+  useEffect(() => {
+    const root = catalogRef.current;
+    if (!root) return;
+
+    const elements = Array.from(root.querySelectorAll("[data-catalog-motion]"));
+    if (elements.length === 0) return;
+
+    if (typeof IntersectionObserver === "undefined") {
+      elements.forEach((el) => el.classList.add("catalog-in-view"));
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("catalog-in-view");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      {
+        threshold: 0.02,
+        rootMargin: "0px 0px 40px 0px",
+      }
+    );
+
+    const rafId = requestAnimationFrame(() => {
+      elements.forEach((el) => {
+        const rect = el.getBoundingClientRect();
+        if (rect.width > 0 && rect.height > 0 && rect.top < window.innerHeight + 40) {
+          el.classList.add("catalog-in-view");
+        } else {
+          observer.observe(el);
+        }
+      });
+    });
+
+    return () => {
+      cancelAnimationFrame(rafId);
+      observer.disconnect();
+    };
+  }, [filteredMachinery, selectedCategory, searchQuery]);
+
   return (
-    <div className="w-full bg-[#eef4fc]">
+    <div ref={catalogRef} className="w-full bg-[#eef4fc] catalog-motion-scope">
+      <style>{`
+        .catalog-motion-scope [data-catalog-motion] {
+          opacity: 0;
+          will-change: opacity, transform;
+          transition-property: opacity, transform;
+          transition-duration: 0.65s;
+          transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+          transition-delay: var(--motion-delay, 0ms);
+        }
+
+        .catalog-motion-scope [data-catalog-motion="fade-up"] {
+          transform: translate3d(0, 26px, 0);
+        }
+
+        .catalog-motion-scope [data-catalog-motion="fade-left"] {
+          transform: translate3d(-26px, 0, 0);
+        }
+
+        .catalog-motion-scope [data-catalog-motion="fade-right"] {
+          transform: translate3d(26px, 0, 0);
+        }
+
+        .catalog-motion-scope [data-catalog-motion="zoom-up"] {
+          transform: translate3d(0, 22px, 0) scale(0.97);
+        }
+
+        .catalog-motion-scope [data-catalog-motion].catalog-in-view {
+          opacity: 1;
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+
+        .catalog-motion-scope .catalog-card-motion {
+          transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                      box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                      border-color 0.3s ease,
+                      opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .catalog-motion-scope .catalog-card-motion.catalog-in-view:hover {
+          transition-delay: 0ms;
+          transform: translate3d(0, -6px, 0) scale(1);
+          box-shadow: 0 18px 34px -12px rgba(13, 24, 41, 0.16);
+          border-color: rgba(217, 119, 6, 0.45);
+        }
+
+        @keyframes catalogDrawerDrop {
+          from {
+            opacity: 0;
+            transform: translate3d(0, -10px, 0) scale(0.985);
+          }
+          to {
+            opacity: 1;
+            transform: translate3d(0, 0, 0) scale(1);
+          }
+        }
+
+        .catalog-drawer-enter {
+          animation: catalogDrawerDrop 0.28s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .catalog-motion-scope [data-catalog-motion],
+          .catalog-motion-scope .catalog-card-motion,
+          .catalog-drawer-enter {
+            opacity: 1 !important;
+            transform: none !important;
+            transition: none !important;
+            animation: none !important;
+          }
+        }
+      `}</style>
       {/* ============================================================== */}
       {/* MOBILE DEVICE LAYOUT (MATCHING SCREENSHOT)                    */}
       {/* ============================================================== */}
@@ -313,7 +429,11 @@ const ProductsCatalogPage = () => {
         </div>
 
         {/* 2. Mobile Search & Filter Bar */}
-        <div className="px-3 pt-3 flex items-center gap-2">
+        <div
+          data-catalog-motion="fade-up"
+          style={{ "--motion-delay": "40ms" }}
+          className="px-3 pt-3 flex items-center gap-2"
+        >
           <div className="relative flex-1">
             <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
             <input
@@ -321,22 +441,22 @@ const ProductsCatalogPage = () => {
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Search Model (e.g. AB-SM250), ..."
-              className="w-full h-10 pl-9 pr-3 rounded-lg bg-white border border-blue-200/80 text-xs text-slate-800 placeholder:text-slate-400 focus:outline-none focus:border-[#0d1829]"
+              className="w-full h-10 pl-9 pr-3 rounded-lg bg-white border border-blue-200/80 text-xs text-slate-800 placeholder:text-slate-400 focus:outline-none focus:border-[#0d1829] transition-colors"
             />
           </div>
           <button
             type="button"
             onClick={() => setShowMobileFilters(!showMobileFilters)}
-            className="h-10 px-3.5 bg-[#dce8f8] hover:bg-[#c9ddf5] text-[#334e68] border border-blue-200/80 rounded-lg flex items-center gap-1.5 font-mono-tech font-bold text-[11px] uppercase tracking-wider shrink-0 cursor-pointer"
+            className="h-10 px-3.5 bg-[#dce8f8] hover:bg-[#c9ddf5] active:scale-95 text-[#334e68] border border-blue-200/80 rounded-lg flex items-center gap-1.5 font-mono-tech font-bold text-[11px] uppercase tracking-wider shrink-0 cursor-pointer transition-all"
           >
-            <SlidersHorizontal className="w-3.5 h-3.5" />
+            <SlidersHorizontal className={`w-3.5 h-3.5 transition-transform duration-300 ${showMobileFilters ? "rotate-90" : ""}`} />
             <span>FILTERS</span>
           </button>
         </div>
 
         {/* Collapsible Mobile Filters Drawer */}
         {showMobileFilters && (
-          <div className="mx-3 mt-2.5 p-4 bg-white rounded-xl border border-slate-200 shadow-md space-y-4 animate-in fade-in duration-150">
+          <div className="mx-3 mt-2.5 p-4 bg-white rounded-xl border border-slate-200 shadow-md space-y-4 catalog-drawer-enter">
             <div className="flex items-center justify-between pb-2 border-b border-slate-100">
               <span className="text-xs font-mono-tech font-bold uppercase text-[#0f172a]">
                 FILTER SPECIFICATIONS
@@ -425,7 +545,11 @@ const ProductsCatalogPage = () => {
         </div> */}
 
         {/* 4. Three Metric Stat Summary Cards */}
-        <div className="mx-3 mt-3 bg-white border border-slate-200/90 rounded-xl p-3 shadow-2xs grid grid-cols-3 divide-x divide-slate-100 text-center">
+        <div
+          data-catalog-motion="fade-up"
+          style={{ "--motion-delay": "90ms" }}
+          className="mx-3 mt-3 bg-white border border-slate-200/90 rounded-xl p-3 shadow-2xs grid grid-cols-3 divide-x divide-slate-100 text-center"
+        >
           <div className="px-1">
             <div className="text-[9px] font-mono-tech uppercase font-bold text-slate-400 tracking-wider">
               CATALOG UNITS
@@ -468,19 +592,21 @@ const ProductsCatalogPage = () => {
               </button>
             </div>
           ) : (
-            filteredMachinery.map((item) => {
+            filteredMachinery.map((item, idx) => {
               const m = getMobileCardDetails(item);
               return (
                 <div
                   key={item._id || item.modelCode}
-                  className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs"
+                  data-catalog-motion="zoom-up"
+                  style={{ "--motion-delay": `${Math.min(idx * 70, 280)}ms` }}
+                  className="group bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs active:scale-[0.99] transition-transform"
                 >
                   {/* Machine Image with Badges and Overlay */}
                   <div className="relative h-56 bg-slate-100 overflow-hidden">
                     <img
                       src={m.image}
                       alt={m.displayTitle}
-                      className="w-full h-full object-cover"
+                      className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
                     />
 
                     {/* Top Badges */}
@@ -558,10 +684,10 @@ const ProductsCatalogPage = () => {
                   <div className="px-3 pb-3">
                     <Link
                       to={`/products/${item.modelCode}`}
-                      className="w-full h-10 bg-[#f1f6fd] hover:bg-[#dce8f8] text-[#334e68] hover:text-[#0f172a] font-mono-tech font-bold text-xs uppercase tracking-wider rounded-lg border border-slate-200/80 flex items-center justify-center gap-1.5 transition-colors"
+                      className="group/btn w-full h-10 bg-[#f1f6fd] hover:bg-[#dce8f8] active:scale-[0.98] text-[#334e68] hover:text-[#0f172a] font-mono-tech font-bold text-xs uppercase tracking-wider rounded-lg border border-slate-200/80 flex items-center justify-center gap-1.5 transition-all"
                     >
                       <span>View Full Technical Specs</span>
-                      <ArrowRight className="w-3.5 h-3.5" />
+                      <ArrowRight className="w-3.5 h-3.5 transition-transform duration-300 group-hover/btn:translate-x-1" />
                     </Link>
                   </div>
                 </div>
@@ -609,8 +735,12 @@ const ProductsCatalogPage = () => {
       <div className="hidden md:block">
         {/* Page Header & Breadcrumb */}
         <div className="max-w-[1240px] mx-auto px-4 sm:px-8 pt-7 pb-8">
-          <div className="text-xs font-mono-tech text-slate-500 flex items-center gap-1.5 mb-4">
-            <Link to="/" className="hover:text-slate-900">
+          <div
+            data-catalog-motion="fade-up"
+            style={{ "--motion-delay": "0ms" }}
+            className="text-xs font-mono-tech text-slate-500 flex items-center gap-1.5 mb-4"
+          >
+            <Link to="/" className="hover:text-slate-900 transition-colors">
               Home
             </Link>
             <span>&gt;</span>
@@ -620,7 +750,7 @@ const ProductsCatalogPage = () => {
           </div>
 
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
-            <div>
+            <div data-catalog-motion="fade-up" style={{ "--motion-delay": "60ms" }}>
               <h1 className="text-3xl sm:text-4xl font-extrabold text-[#0f172a] tracking-tight uppercase">
                 OUR BAKERY MACHINERY
               </h1>
@@ -629,8 +759,12 @@ const ProductsCatalogPage = () => {
               </p>
             </div>
 
-            <div className="flex items-center gap-3 shrink-0">
-              <div className="bg-white border border-slate-200 rounded-lg px-4 py-3 shadow-2xs">
+            <div
+              data-catalog-motion="fade-right"
+              style={{ "--motion-delay": "120ms" }}
+              className="flex items-center gap-3 shrink-0"
+            >
+              <div className="bg-white border border-slate-200 hover:border-[#d97706]/40 hover:-translate-y-0.5 hover:shadow-md transition-all duration-300 rounded-lg px-4 py-3 shadow-2xs">
                 <div className="text-[10px] font-mono-tech text-slate-500 uppercase tracking-wider">
                   ACTIVE MODELS
                 </div>
@@ -639,7 +773,7 @@ const ProductsCatalogPage = () => {
                 </div>
               </div>
 
-              <div className="bg-white border border-slate-200 rounded-lg px-4 py-3 shadow-2xs">
+              <div className="bg-white border border-slate-200 hover:border-[#d97706]/40 hover:-translate-y-0.5 hover:shadow-md transition-all duration-300 rounded-lg px-4 py-3 shadow-2xs">
                 <div className="text-[10px] font-mono-tech text-slate-500 uppercase tracking-wider">
                   STANDARD LEAD
                 </div>
@@ -653,7 +787,11 @@ const ProductsCatalogPage = () => {
         <div className="max-w-[1240px] mx-auto px-4 sm:px-8 pb-20">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-7 items-start">
             {/* LEFT SIDEBAR */}
-            <aside className="lg:col-span-3 space-y-5">
+            <aside
+              data-catalog-motion="fade-left"
+              style={{ "--motion-delay": "100ms" }}
+              className="lg:col-span-3 space-y-5"
+            >
               {/* Search Box */}
               <div className="bg-white rounded-xl p-5 border border-slate-200/80 shadow-2xs">
                 <div className="text-xs font-extrabold text-[#0f172a] uppercase tracking-wider mb-3">
@@ -695,9 +833,9 @@ const ProductsCatalogPage = () => {
                         key={cat.name}
                         type="button"
                         onClick={() => setSelectedCategory(cat.name)}
-                        className={`w-full flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-xs transition-colors cursor-pointer ${active
-                          ? "bg-[#dce8f8] text-[#0f172a] font-bold"
-                          : "text-slate-600 hover:bg-slate-50 font-medium"
+                        className={`w-full flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-xs transition-all duration-200 active:scale-[0.98] cursor-pointer ${active
+                          ? "bg-[#dce8f8] text-[#0f172a] font-bold translate-x-0.5 shadow-2xs"
+                          : "text-slate-600 hover:bg-slate-50 hover:translate-x-1 font-medium"
                           }`}
                       >
                         <Icon className="w-4 h-4 shrink-0 text-slate-700" />
@@ -797,10 +935,10 @@ const ProductsCatalogPage = () => {
                 </p>
                 <Link
                   to="/contact"
-                  className="inline-flex items-center gap-1.5 text-[11px] font-mono-tech font-bold text-[#0f172a] hover:text-[#d97706] uppercase mt-3 transition-colors"
+                  className="group/link inline-flex items-center gap-1.5 text-[11px] font-mono-tech font-bold text-[#0f172a] hover:text-[#d97706] uppercase mt-3 transition-colors"
                 >
                   <span>SPEAK TO PROJECT ENGINEER</span>
-                  <ArrowRight className="w-3.5 h-3.5" />
+                  <ArrowRight className="w-3.5 h-3.5 transition-transform duration-300 group-hover/link:translate-x-1" />
                 </Link>
               </div>
             </aside>
@@ -822,10 +960,12 @@ const ProductsCatalogPage = () => {
                 </div>
               ) : (
                 <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
-                  {filteredMachinery.map((item) => (
+                  {filteredMachinery.map((item, idx) => (
                     <div
                       key={item._id || item.modelCode}
-                      className="bg-white rounded-lg overflow-hidden border border-slate-200/90 shadow-2xs hover:shadow-md transition-all flex flex-col justify-between"
+                      data-catalog-motion="zoom-up"
+                      style={{ "--motion-delay": `${(idx % 3) * 85}ms` }}
+                      className="group catalog-card-motion bg-white rounded-lg overflow-hidden border border-slate-200/90 shadow-2xs flex flex-col justify-between"
                     >
                       <div>
                         {/* Image with Top Model Pill & Bottom Spec Overlay */}
@@ -833,7 +973,7 @@ const ProductsCatalogPage = () => {
                           <img
                             src={item.catalogImage || item.homeImage || "/images/cat-sm250s.png"}
                             alt={item.machineryName}
-                            className="w-full h-full object-cover"
+                            className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
                           />
 
                           {/* Top Left Badges */}
@@ -890,10 +1030,10 @@ const ProductsCatalogPage = () => {
                       <div className="p-5 pt-2">
                         <Link
                           to={`/products/${item.modelCode}`}
-                          className="w-full inline-flex items-center justify-center gap-1.5 bg-[#f1f6fd] hover:bg-[#dce8f8] text-[#0f172a] font-bold text-xs py-2.5 rounded border border-slate-200/80 transition-colors"
+                          className="group/btn w-full inline-flex items-center justify-center gap-1.5 bg-[#f1f6fd] hover:bg-[#0d1829] text-[#0f172a] hover:text-white font-bold text-xs py-2.5 rounded border border-slate-200/80 hover:border-[#0d1829] active:scale-[0.98] transition-all duration-300"
                         >
                           <span>View Full Technical Specs</span>
-                          <ArrowRight className="w-3.5 h-3.5" />
+                          <ArrowRight className="w-3.5 h-3.5 transition-transform duration-300 group-hover/btn:translate-x-1" />
                         </Link>
                       </div>
                     </div>
@@ -908,7 +1048,7 @@ const ProductsCatalogPage = () => {
         <section className="bg-white border-t border-slate-200 py-8">
           <div className="max-w-[1240px] mx-auto px-4 sm:px-8">
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-              <div>
+              <div data-catalog-motion="fade-up" style={{ "--motion-delay": "0ms" }}>
                 <div className="text-[10px] font-mono-tech text-[#334e68] uppercase tracking-wider">
                   MATERIAL STANDARD
                 </div>
@@ -920,7 +1060,7 @@ const ProductsCatalogPage = () => {
                 </div>
               </div>
 
-              <div>
+              <div data-catalog-motion="fade-up" style={{ "--motion-delay": "80ms" }}>
                 <div className="text-[10px] font-mono-tech text-[#334e68] uppercase tracking-wider">
                   ELECTRICAL STANDARD
                 </div>
@@ -932,7 +1072,7 @@ const ProductsCatalogPage = () => {
                 </div>
               </div>
 
-              <div>
+              <div data-catalog-motion="fade-up" style={{ "--motion-delay": "160ms" }}>
                 <div className="text-[10px] font-mono-tech text-[#334e68] uppercase tracking-wider">
                   WARRANTY ASSURANCE
                 </div>
@@ -944,7 +1084,7 @@ const ProductsCatalogPage = () => {
                 </div>
               </div>
 
-              <div>
+              <div data-catalog-motion="fade-up" style={{ "--motion-delay": "240ms" }}>
                 <div className="text-[10px] font-mono-tech text-[#334e68] uppercase tracking-wider">
                   SPARE PARTS DESK
                 </div>
@@ -962,7 +1102,11 @@ const ProductsCatalogPage = () => {
         {/* Dark Navy Turnkey Engineering Division Banner */}
         <section className="bg-[#0d1829] py-14 text-white border-t border-slate-800">
           <div className="max-w-[1240px] mx-auto px-4 sm:px-8 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
-            <div className="max-w-2xl space-y-3">
+            <div
+              data-catalog-motion="fade-left"
+              style={{ "--motion-delay": "60ms" }}
+              className="max-w-2xl space-y-3"
+            >
               <div className="inline-flex items-center gap-1.5 text-[11px] font-mono-tech text-[#f59e0b] uppercase tracking-widest">
                 <Wrench className="w-3.5 h-3.5" />
                 <span>TURNKEY ENGINEERING DIVISION</span>
@@ -979,11 +1123,15 @@ const ProductsCatalogPage = () => {
               </p>
             </div>
 
-            <div className="shrink-0">
+            <div
+              data-catalog-motion="fade-right"
+              style={{ "--motion-delay": "140ms" }}
+              className="shrink-0"
+            >
               <button
                 type="button"
                 onClick={() => openQuoteModal()}
-                className="bg-white hover:bg-slate-100 text-[#0f172a] font-extrabold text-xs uppercase tracking-wider px-10 py-5 rounded shadow-lg transition-colors cursor-pointer"
+                className="bg-white hover:bg-slate-100 hover:-translate-y-0.5 hover:shadow-xl active:scale-95 text-[#0f172a] font-extrabold text-xs uppercase tracking-wider px-10 py-5 rounded shadow-lg transition-all duration-300 cursor-pointer"
               >
                 DIRECT DISPATCH CALL
               </button>

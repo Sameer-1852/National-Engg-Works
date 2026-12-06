@@ -107,7 +107,65 @@ const HomeScrollAnimationWrapper = ({ children }) => {
 
   return (
     <main className={`flex-1 ${isHomePage ? "home-scroll-active" : ""}`}>
-      {children}
+      <style>{`
+        @keyframes pageSwitchEnter {
+          0% {
+            opacity: 0;
+            transform: translate3d(0, 18px, 0) scale(0.992);
+          }
+          100% {
+            opacity: 1;
+            transform: none;
+          }
+        }
+
+        @keyframes pageSwitchBar {
+          0% {
+            transform: scaleX(0);
+            opacity: 1;
+          }
+          70% {
+            transform: scaleX(1);
+            opacity: 1;
+          }
+          100% {
+            transform: scaleX(1);
+            opacity: 0;
+          }
+        }
+
+        .page-switch-motion {
+          animation: pageSwitchEnter 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .page-switch-bar {
+          position: fixed;
+          top: 0;
+          left: 0;
+          right: 0;
+          height: 3px;
+          z-index: 60;
+          pointer-events: none;
+          transform-origin: left center;
+          background: linear-gradient(90deg, #d97706 0%, #f59e0b 65%, #fbbf24 100%);
+          box-shadow: 0 0 10px rgba(245, 158, 11, 0.55);
+          animation: pageSwitchBar 0.48s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .page-switch-motion,
+          .page-switch-bar {
+            animation: none !important;
+          }
+          .page-switch-bar {
+            display: none;
+          }
+        }
+      `}</style>
+      <div key={`bar-${pathname}`} className="page-switch-bar" aria-hidden="true" />
+      <div key={pathname} className="page-switch-motion">
+        {children}
+      </div>
     </main>
   );
 };
