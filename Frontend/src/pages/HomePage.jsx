@@ -670,34 +670,6 @@ const HomePage = () => {
             </a>
           </div>
         </section>
-
-        {/* 6. FLOATING STICKY BATCH NOTIFIER (MOBILE ONLY) */}
-        <div className="fixed bottom-14 left-3 right-3 z-40">
-          <div className="bg-[#0d1829] text-white rounded-xl p-2.5 px-3 flex items-center justify-between shadow-2xl border border-slate-700/80">
-            <div className="flex items-center gap-2.5 min-w-0">
-              <span className="w-6 h-6 rounded bg-[#d97706] text-white font-black text-xs flex items-center justify-center shrink-0">
-                1
-              </span>
-              <div className="truncate">
-                <div className="text-[10.5px] font-mono-tech font-bold text-slate-200 truncate">
-                  RFQ SPEC BATCH
-                </div>
-                <div className="text-[9.5px] text-slate-400 truncate">
-                  1 Item Selected: Heavy Spiral...
-                </div>
-              </div>
-            </div>
-
-            <button
-              type="button"
-              onClick={() => openQuoteModal()}
-              className="bg-[#fef3c7] hover:bg-amber-100 text-[#92400e] text-[11px] font-mono-tech font-extrabold px-3 py-1.5 rounded flex items-center gap-1 shrink-0 ml-2 transition-colors cursor-pointer"
-            >
-              <span>Proceed</span>
-              <ArrowRight className="w-3 h-3" />
-            </button>
-          </div>
-        </div>
       </div>
 
       {/* ========================================================================= */}
