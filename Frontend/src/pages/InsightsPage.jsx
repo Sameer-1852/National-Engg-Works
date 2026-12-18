@@ -16,68 +16,68 @@ import { useApp } from "../context/AppContext";
 
 const INSIGHT_CATEGORIES = [
   "ALL INSIGHTS",
-  "BAKERY INDUSTRY NEWS",
+  "PRINTING INDUSTRY NEWS",
   "MACHINERY GUIDES",
   "PRODUCT KNOWLEDGE",
   "MAINTENANCE TIPS",
-  "BAKING TECHNOLOGY",
+  "PRINTING TECHNOLOGY",
   "BUSINESS INSIGHTS",
 ];
 
 const ARCHIVE_ARTICLES = [
   {
-    id: "SOP-DS-04",
+    id: "SOP-OF-04",
     category: "MAINTENANCE TIPS",
     badgeColor: "bg-[#0d1829]",
     date: "SEP 28, 2024",
     readTime: "6 MIN",
-    title: "Preventative Maintenance Checklist for Industrial Dough Sheeters & Reversible Belts",
+    title: "Preventative Maintenance Checklist for Sheetfed Offset Printing Machines",
     summary:
-      "Actionable inspection schedules for scraper blade tension, belt tracking alignment tolerances, bearing lubrications with NSF H1 food-grade grease, and roller gap calibration.",
+      "Practical inspection schedules for feeder alignment, gripper bar maintenance, roller lubrication, and cylinder care to keep printing presses running reliably.",
     image: "/images/insight-1.png",
   },
   {
     id: "ROI-CALC-88",
-    category: "BAKING TECHNOLOGY",
+    category: "PRINTING TECHNOLOGY",
     badgeColor: "bg-[#d97706]",
     date: "SEP 15, 2024",
     readTime: "10 MIN",
-    title: "PLC Automation vs Manual Controls: Calculating ROI for Commercial Planetary Mixers",
+    title: "Evaluating Efficiency & Automation in Modern Printing Press Operations",
     summary:
-      "A quantitative financial model analyzing energy demand curtailment, ingredient batch repeatability, cycle-time reductions, and scrap elimination across 3-shift plants.",
+      "An operational guide examining job setup repeatability, reduced sheet waste, consistent print quality, and productivity improvements across commercial pressrooms.",
     image: "/images/insight-2.png",
   },
   {
     id: "IND-REP-2025",
-    category: "BAKERY INDUSTRY NEWS",
+    category: "PRINTING INDUSTRY NEWS",
     badgeColor: "bg-[#0d1829]",
     date: "AUG 30, 2024",
     readTime: "7 MIN",
-    title: "Global B2B Bakery Equipment Trends: Cleanability, CIP Standards, and Energy Reduction",
+    title: "Commercial Printing Equipment Trends: Precision, Reliability, and Workflow Efficiency",
     summary:
-      "How European EHEDG protocols and US FSMA mandates are redefining stainless conveyor fabrication, tool-less teardown geometry, and washdown enclosures.",
+      "How modern printing businesses are prioritizing dependable sheetfed offset printing presses, simplified maintenance access, and consistent registration control.",
     image: "/images/insight-3.png",
   },
   {
-    id: "MET-SPEC-316",
+    id: "ENG-CYL-316",
     category: "PRODUCT KNOWLEDGE",
     badgeColor: "bg-[#0d1829]",
     date: "AUG 12, 2024",
     readTime: "5 MIN",
-    title: "Selecting the Correct Stainless Steel Grade: SUS304 vs SUS316 in Food Processing Machinery",
+    title: "Understanding Core Components: Cylinders, Rollers, and Structural Frames",
     summary:
-      "Metallurgical comparison highlighting pitting resistance equivalent numbers (PREN), caustic sanitation chemical reactions, and salt-brine sourdough longevity.",
+      "An overview of how precision-machined cylinders, balanced rollers, and rigid machine frames contribute to consistent print quality and long service life.",
     image: "/images/insight-4.png",
   },
   {
-    id: "ENG-SLC-120",
+    id: "ENG-SH-120",
     category: "MACHINERY GUIDES",
     badgeColor: "bg-[#d97706]",
     date: "JUL 24, 2024",
     readTime: "9 MIN",
-    title: "Precision Slicing Technology: Minimizing Crumb Waste in High-Speed Toast Lines",
+    title: "Efficient Sheet Handling: Minimizing Paper Waste in Offset Printing Presses",
     summary:
-      "Engineering analysis of blade pitch, micro-serration tooth profiles, oil mist lubrication systems, and internal crumb loss ratios in high-output bread slicers.",
+      "Engineering considerations for accurate feeder calibration, smooth sheet transfer, and stable delivery systems across varied paper stocks.",
     image: "/images/insight-5.png",
   },
   {
@@ -86,33 +86,33 @@ const ARCHIVE_ARTICLES = [
     badgeColor: "bg-[#0d1829]",
     date: "JUL 05, 2024",
     readTime: "11 MIN",
-    title: "Scaling from Artisan Production to Semi-Automated Lines: A Plant Director's Blueprint",
+    title: "Scaling from a Small Print Shop to Industrial Production: A Practical Guide",
     summary:
-      "Key transition phases from batch artisan handling to modular continuous systems without degrading loaf crumb structure, crust blister, or fermentation aroma.",
+      "Key planning stages when expanding printing press capacity, organizing pressroom floor layouts, and selecting reliable sheetfed offset machinery.",
     image: "/images/insight-6.png",
   },
 ];
 
 const BLUEPRINTS = [
   {
-    tag: "CAD / BIM PACK",
-    title: "Continuous Tunnel Oven Series TX-900 Layout Schematics",
-    desc: "Full 3D envelope models, floor load deflection calculations, utility tie-in coordinates (Gas, Electric, Exhaust), and foundation anchoring specs.",
-    formats: [".STEP", ".DWG", ".REVIT"],
-    btnLabel: "DOWNLOAD ENGINEERING PACK",
+    tag: "TECHNICAL GUIDE",
+    title: "Sheetfed Offset Printing Machine Layout & Installation Overview",
+    desc: "General pressroom spacing guidance, foundation considerations, and utility planning notes for installing sheetfed offset printing equipment.",
+    formats: ["PDF", "GUIDE"],
+    btnLabel: "DOWNLOAD TECHNICAL GUIDE",
   },
   {
     tag: "WHITE PAPER",
-    title: "Industrial Thermal Heat Recovery in Commercial Baking Lines",
-    desc: "Comprehensive report on flume gas heat exchange units reducing boiler fuel consumption by up to 26.4% in high-volume flatbread production facilities.",
-    formats: ["ISO 50001", "PEER-REVIEWED"],
+    title: "Improving Print Consistency & Pressroom Efficiency",
+    desc: "Practical insights on maintaining registration accuracy, roller calibration, and scheduled preventative maintenance in commercial printing facilities.",
+    formats: ["TECHNICAL", "OVERVIEW"],
     btnLabel: "DOWNLOAD WHITE PAPER",
   },
   {
-    tag: "COMPLIANCE & CERT",
-    title: "EHEDG Hygienic Engineering Declarations & Materials Dossier",
-    desc: "Complete certificates of compliance for SUS316 stainless welds, FDA food-contact synthetic belt elastomer validations, and IP69K washdown ratings.",
-    formats: ["EHEDG DOC 8", "FDA CFR 21"],
+    tag: "QUALITY & CARE",
+    title: "Machine Maintenance & Inspection Checklist Dossier",
+    desc: "Reference checklists for routine lubrication, mechanical inspection, safety verification, and long-term care of printing press machinery.",
+    formats: ["CHECKLIST", "SOP"],
     btnLabel: "DOWNLOAD DOSSIER",
   },
 ];
@@ -127,7 +127,7 @@ const InsightsPage = () => {
 
   const [bulletinEmail, setBulletinEmail] = useState("");
   const [bulletinInterest, setBulletinInterest] = useState(
-    "Industrial Mixing & Spiral Kneading"
+    "Sheetfed Offset Printing Machines"
   );
   const [submitting, setSubmitting] = useState(false);
 
@@ -167,7 +167,7 @@ const InsightsPage = () => {
         engineeringDiscipline: bulletinInterest,
         message: `Subscribed to Monthly Technical Digest (${bulletinInterest})`,
       });
-      showToast("Subscribed to the ApexBake Technical Bulletin!");
+      showToast("Subscribed to the National Engineering Works Technical Bulletin!");
       setBulletinEmail("");
     } catch (err) {
       showToast("Failed to subscribe. Please try again.", "error");
@@ -185,14 +185,14 @@ const InsightsPage = () => {
           <div className="flex flex-wrap items-center justify-between gap-2 text-[10.5px] font-mono-tech text-slate-500 mb-5">
             <div className="flex items-center gap-2 text-[#334e68] font-bold">
               <span className="w-2 h-2 rounded-full bg-[#d97706]" />
-              <span>APEXBAKE KNOWLEDGE BASE // REPOSITORY REV 4.2</span>
+              <span>NATIONAL ENGINEERING WORKS // KNOWLEDGE BASE</span>
             </div>
             <div className="flex items-center gap-3">
-              <span>INDEXED ENTRIES: 148</span>
+              <span>TECHNICAL RESOURCES</span>
               <span>/</span>
-              <span>WHITE PAPERS: 24</span>
+              <span>ENGINEERING GUIDES</span>
               <span>/</span>
-              <span>UPDATED: OCT 2024</span>
+              <span>NEW</span>
             </div>
           </div>
 
@@ -202,7 +202,7 @@ const InsightsPage = () => {
                 INSIGHTS &amp; RESOURCES
               </h1>
               <p className="text-slate-600 text-sm sm:text-base mt-2 leading-relaxed">
-                Engineering guides, technical bakery whitepapers, maintenance best practices, and international bakery production trends.
+                Engineering guides, printing machinery insights, maintenance best practices, and industrial production resources from National Engineering Works.
               </p>
             </div>
 
@@ -253,7 +253,7 @@ const InsightsPage = () => {
             <div className="lg:col-span-7 relative min-h-[340px] bg-slate-900">
               <img
                 src="/images/insight-featured.png"
-                alt="Optimizing Dough Rheology and Hydration Control"
+                alt="Precision Sheetfed Offset Printing Machine Engineering"
                 className="w-full h-full object-cover"
               />
             </div>
@@ -265,23 +265,23 @@ const InsightsPage = () => {
                   MACHINERY GUIDES
                 </div>
                 <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0f172a] mt-2 leading-tight uppercase">
-                  OPTIMIZING DOUGH RHEOLOGY AND HYDRATION CONTROL IN AUTOMATED SPIRAL MIXING LINES
+                  OPTIMIZING SHEET REGISTRATION AND CONSISTENCY IN SHEETFED OFFSET PRINTING
                 </h2>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed mt-4">
-                  A deep dive into how bowl RPM, spiral geometry, and temperature-controlled stainless jackets prevent thermal dough stress in 24/7 continuous industrial bread plants. Includes real-time sensor feedback integration diagrams and gluten matrix optimization formulas.
+                  An engineering overview exploring how precision cylinder alignment, stable sheet feeding, and consistent maintenance help commercial printing presses deliver dependable print quality and efficient production runs.
                 </p>
 
                 {/* Author Card */}
                 <div className="mt-6 bg-[#eff5fc] rounded-lg p-3.5 flex items-center gap-3">
                   <div className="w-10 h-10 rounded bg-[#0d1829] text-white font-mono-tech font-bold text-xs flex items-center justify-center shrink-0">
-                    CAE
+                    NEW
                   </div>
                   <div>
                     <div className="text-xs font-extrabold text-[#0f172a]">
-                      Chief Automation Engineer
+                      Engineering &amp; Technical Desk
                     </div>
                     <div className="text-[10.5px] font-mono-tech text-[#334e68]">
-                      ApexBake Applied Rheology Center
+                      National Engineering Works
                     </div>
                   </div>
                 </div>
@@ -292,12 +292,12 @@ const InsightsPage = () => {
                   type="button"
                   onClick={() =>
                     setActiveArticleModal({
-                      id: "APX-710",
+                      id: "NEW-101",
                       category: "MACHINERY GUIDES",
                       title:
-                        "OPTIMIZING DOUGH RHEOLOGY AND HYDRATION CONTROL IN AUTOMATED SPIRAL MIXING LINES",
+                        "OPTIMIZING SHEET REGISTRATION AND CONSISTENCY IN SHEETFED OFFSET PRINTING",
                       summary:
-                        "Full engineering guide covering bowl RPM ratios (105/210 RPM spiral to 12/24 RPM bowl), glycol jacket cooling calculations, and inline infrared temperature feedback loops for 24/7 industrial bread plants.",
+                        "Practical engineering overview covering feeder setup, cylinder and roller alignment, routine lubrication, and preventative inspection practices to maintain reliable print registration in sheetfed offset printing presses.",
                     })
                   }
                   className="flex-1 h-12 bg-[#d97706] hover:bg-[#b45309] text-white font-bold text-xs uppercase tracking-wider rounded flex items-center justify-center gap-2 shadow-sm transition-colors cursor-pointer"
@@ -383,7 +383,7 @@ const InsightsPage = () => {
           <div className="mt-12 pt-6 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4">
             <div className="text-xs font-mono-tech text-slate-500">
               SHOWING <strong className="text-[#0f172a]">{filteredArticles.length}</strong> OF{" "}
-              <strong className="text-[#0f172a]">48</strong> TECHNICAL PAPERS
+              <strong className="text-[#0f172a]">{ARCHIVE_ARTICLES.length}</strong> TECHNICAL ARTICLES
             </div>
 
             <div className="flex items-center gap-1.5 font-mono-tech text-xs">
@@ -427,15 +427,15 @@ const InsightsPage = () => {
             <div className="lg:col-span-7 space-y-4">
               <div className="inline-flex items-center gap-1.5 text-[11px] font-mono-tech text-[#f59e0b] uppercase tracking-widest font-semibold">
                 <Bell className="w-3.5 h-3.5" />
-                <span>APEXBAKE INDUSTRIAL DISPATCH // MONTHLY TECHNICAL DIGEST</span>
+                <span>NATIONAL ENGINEERING WORKS // TECHNICAL DIGEST</span>
               </div>
               <h2 className="text-3xl sm:text-4xl font-extrabold text-white uppercase leading-tight">
-                STAY AHEAD OF BAKERY
+                STAY AHEAD IN PRINTING
                 <br />
-                PROCESSING INNOVATIONS
+                MACHINERY INNOVATION
               </h2>
               <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-xl">
-                Quarterly peer-reviewed automation case studies, dough rheology whitepapers, preventative maintenance benchmarks, and regulatory compliance updates directly from our engineering team.
+                Receive practical engineering insights, printing machinery maintenance tips, pressroom workflow guides, and product updates directly from National Engineering Works.
               </p>
 
               <div className="flex flex-wrap items-center gap-5 pt-2 text-[11px] font-mono-tech text-slate-300">
@@ -466,7 +466,7 @@ const InsightsPage = () => {
                       required
                       value={bulletinEmail}
                       onChange={(e) => setBulletinEmail(e.target.value)}
-                      placeholder="p.manager@bakerygroup.com"
+                      placeholder="manager@printingpress.com"
                       className="w-full h-11 px-3.5 rounded bg-[#eff5fc] border border-blue-100 text-xs focus:outline-none focus:border-[#d97706]"
                     />
                   </div>
@@ -480,10 +480,10 @@ const InsightsPage = () => {
                       onChange={(e) => setBulletinInterest(e.target.value)}
                       className="w-full h-11 px-3.5 rounded bg-[#eff5fc] border border-blue-100 text-xs font-semibold"
                     >
-                      <option>Industrial Mixing &amp; Spiral Kneading</option>
-                      <option>Lamination &amp; Dough Sheeting Lines</option>
-                      <option>Thermal Tunnel Ovens &amp; Proofing</option>
-                      <option>High-Speed Slicing &amp; Packaging</option>
+                      <option>Sheetfed Offset Printing Machines</option>
+                      <option>Printing Press Machinery</option>
+                      <option>Printing Machine Components</option>
+                      <option>Customized Machinery Solutions</option>
                     </select>
                   </div>
 
@@ -534,9 +534,9 @@ const InsightsPage = () => {
                 {activeArticleModal.summary}
               </p>
               <div className="bg-[#eff5fc] p-4 rounded-lg text-xs text-slate-700 space-y-2 font-mono-tech">
-                <div>• Standard Reference: ISO 9001:2015 / EHEDG Doc 8</div>
-                <div>• Validated Equipment: ApexBake AB-SM250S, AB-DS650, AB-TS300</div>
-                <div>• Engineering Contact: rfq@apexbake-industrial.com</div>
+                <div>• Publisher: National Engineering Works (NEW)</div>
+                <div>• Focus Area: Sheetfed Offset Printing Machinery</div>
+                <div>• Engineering Contact: info@nationalengineeringworks.com</div>
               </div>
               <div className="flex justify-end pt-2">
                 <button

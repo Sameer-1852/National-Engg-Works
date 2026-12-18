@@ -98,7 +98,7 @@ const QuoteModal = () => {
               required
               value={fullName}
               onChange={(e) => setFullName(e.target.value)}
-              placeholder="e.g. Robert Vance"
+              placeholder="e.g. Rajesh Sharma"
               className="w-full h-11 px-3.5 rounded bg-[#f8fafc] border border-slate-200 text-sm text-slate-900 focus:outline-none focus:border-[#d97706] focus:bg-white transition-colors"
             />
           </div>
@@ -118,7 +118,7 @@ const QuoteModal = () => {
               required
               value={mobileNumber}
               onChange={(e) => setMobileNumber(e.target.value)}
-              placeholder="e.g. +1 (312) 555-0188"
+              placeholder="e.g. +91 98765 43210"
               className="w-full h-11 px-3.5 rounded bg-[#f8fafc] border border-slate-200 text-sm text-slate-900 focus:outline-none focus:border-[#d97706] focus:bg-white transition-colors"
             />
           </div>
@@ -135,7 +135,7 @@ const QuoteModal = () => {
               type="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="e.g. manager@bakeryplant.com"
+              placeholder="e.g. manager@printingpress.com"
               className="w-full h-11 px-3.5 rounded bg-[#f8fafc] border border-slate-200 text-sm text-slate-900 focus:outline-none focus:border-[#d97706] focus:bg-white transition-colors"
             />
           </div>

@@ -165,10 +165,10 @@ const ContactPage = () => {
               Home
             </Link>{" "}
             / Global Support /{" "}
-            <strong className="text-[#0f172a]">Contact ApexBake Engineering</strong>
+            <strong className="text-[#0f172a]">Contact National Engineering Works</strong>
           </div>
           <div className="text-[10.5px] text-[#334e68] font-bold">
-            ISO 9001:2015 AUDITED SUPPORT • 24/7 HOTLINE
+            NATIONAL ENGINEERING WORKS • TECHNICAL SUPPORT
           </div>
         </div>
       </div>
@@ -181,12 +181,12 @@ const ContactPage = () => {
               — GLOBAL DIRECTORY &amp; TECHNICAL INQUIRIES
             </div>
             <h1 className="text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-[#0f172a] mt-1 leading-tight">
-              Connect with ApexBake
+              Let&apos;s Discuss Your Printing
               <br />
-              Engineering &amp; Global Support
+              Machinery Requirements
             </h1>
             <p className="text-slate-600 text-sm sm:text-base mt-2.5 leading-relaxed">
-              Whether planning a greenfield automated bakery, requesting immediate field service, ordering critical OEM spare parts, or scheduling a visit to our Chicago manufacturing campus, our technical applications engineers are ready to assist.
+              Connect with National Engineering Works for product enquiries, technical information, and industrial printing machinery solutions.
             </p>
 
             <div className="flex flex-wrap gap-2 mt-5">
@@ -322,7 +322,7 @@ const ContactPage = () => {
                         onChange={(e) =>
                           setForm({ ...form, customerName: e.target.value })
                         }
-                        placeholder="e.g. Henrik Lindqvist"
+                        placeholder="e.g. Rajesh Sharma"
                         className="w-full h-10 px-3 rounded bg-[#eff5fc] border border-blue-100 text-xs focus:outline-none focus:border-[#d97706]"
                       />
                     </div>
@@ -357,7 +357,7 @@ const ContactPage = () => {
                         required
                         value={form.email}
                         onChange={(e) => setForm({ ...form, email: e.target.value })}
-                        placeholder="h.lindqvist@commercialbakery.com"
+                        placeholder="manager@printingpress.com"
                         className="w-full h-10 px-3 rounded bg-[#eff5fc] border border-blue-100 text-xs focus:outline-none focus:border-[#d97706]"
                       />
                     </div>
@@ -369,7 +369,7 @@ const ContactPage = () => {
                         type="tel"
                         value={form.phone}
                         onChange={(e) => setForm({ ...form, phone: e.target.value })}
-                        placeholder="+1 (312) 000-0000"
+                        placeholder="+91 98765 43210"
                         className="w-full h-10 px-3 rounded bg-[#eff5fc] border border-blue-100 text-xs focus:outline-none focus:border-[#d97706]"
                       />
                     </div>
@@ -378,7 +378,7 @@ const ContactPage = () => {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
                       <label className="block text-xs font-bold text-[#0f172a] mb-1">
-                        Company / Bakery Name
+                        Company / Printing Press Name
                       </label>
                       <input
                         type="text"
@@ -386,7 +386,7 @@ const ContactPage = () => {
                         onChange={(e) =>
                           setForm({ ...form, companyName: e.target.value })
                         }
-                        placeholder="e.g. Continental Food Group"
+                        placeholder="e.g. Modern Print Solutions"
                         className="w-full h-10 px-3 rounded bg-[#eff5fc] border border-blue-100 text-xs focus:outline-none focus:border-[#d97706]"
                       />
                     </div>
@@ -400,7 +400,7 @@ const ContactPage = () => {
                         onChange={(e) =>
                           setForm({ ...form, facilityLocation: e.target.value })
                         }
-                        placeholder="e.g. Rotterdam, Netherlands (Port of RTM)"
+                        placeholder="e.g. Industrial Estate, City, Country"
                         className="w-full h-10 px-3 rounded bg-[#eff5fc] border border-blue-100 text-xs focus:outline-none focus:border-[#d97706]"
                       />
                     </div>
@@ -428,32 +428,17 @@ const ContactPage = () => {
                         ))
                       ) : (
                         <>
-                          <option value="AB-SM250S — Industrial Spiral Mixer (Stainless Steel)">
-                            AB-SM250S — Industrial Spiral Mixer (Stainless Steel)
+                          <option value="Sheetfed Offset Printing Machines">
+                            Sheetfed Offset Printing Machines
                           </option>
-                          <option value="AB-SM130 — Commercial Spiral Mixer">
-                            AB-SM130 — Commercial Spiral Mixer
+                          <option value="Printing Press Machinery">
+                            Printing Press Machinery
                           </option>
-                          <option value="AB-PM80 — Industrial Planetary Mixer">
-                            AB-PM80 — Industrial Planetary Mixer
+                          <option value="Printing Machine Components">
+                            Printing Machine Components
                           </option>
-                          <option value="AB-KM100 — Heavy-Density Khari Mixer">
-                            AB-KM100 — Heavy-Density Khari Mixer
-                          </option>
-                          <option value="AB-DS650 — Reversible Precision Dough Sheeter">
-                            AB-DS650 — Reversible Precision Dough Sheeter
-                          </option>
-                          <option value="AB-BS450 — High-Speed Bread Slicer">
-                            AB-BS450 — High-Speed Bread Slicer
-                          </option>
-                          <option value="AB-TS300 — Continuous Toast Slicer">
-                            AB-TS300 — Continuous Toast Slicer
-                          </option>
-                          <option value="AB-PF24 — Precision Climate Proofer Chamber">
-                            AB-PF24 — Precision Climate Proofer Chamber
-                          </option>
-                          <option value="AB-FS500 — Rotary Flour Sieving Machine">
-                            AB-FS500 — Rotary Flour Sieving Machine
+                          <option value="Customized Machinery Solutions">
+                            Customized Machinery Solutions
                           </option>
                         </>
                       )}
@@ -469,7 +454,7 @@ const ContactPage = () => {
                       required
                       value={form.message}
                       onChange={(e) => setForm({ ...form, message: e.target.value })}
-                      placeholder="Please detail target batch volume (kg/hr), dough hydration/viscosity, daily operating cycles, line integration parameters, or existing machinery serial numbers for spare parts."
+                      placeholder="Please share details about your printing machinery requirements, sheetfed offset machine needs, production goals, or component enquiries."
                       className="w-full p-3 rounded bg-[#eff5fc] border border-blue-100 text-xs focus:outline-none focus:border-[#d97706]"
                     />
                     <div className="text-[10px] font-mono-tech text-slate-500 mt-1">
@@ -502,7 +487,7 @@ const ContactPage = () => {
                         className="mt-0.5 rounded border-slate-300 text-[#d97706]"
                       />
                       <span>
-                        Send electronic copy of the <strong>2024 ApexBake Industrial Machinery Spec Book</strong> (18MB Engineering PDF).
+                        Send electronic copy of the <strong>National Engineering Works Machinery Brochure</strong>.
                       </span>
                     </label>
                   </div>
@@ -606,10 +591,10 @@ const ContactPage = () => {
                     DIRECT PARTS DESK:
                   </div>
                   <div className="font-bold text-[#0f172a] mt-0.5">
-                    parts@apexbake-industrial.com
+                    parts@nationalengineeringworks.com
                   </div>
                   <div className="text-[10.5px] text-slate-500 mt-1">
-                    Drive belts, planetary seals, heating coils &amp; PLC cards.
+                    Rollers, cylinders, gears, grippers &amp; press components.
                   </div>
                 </div>
               </div>
@@ -630,7 +615,7 @@ const ContactPage = () => {
                 Worldwide Facilities &amp; Engineering Hubs
               </h2>
               <p className="text-xs sm:text-sm text-slate-600 mt-1">
-                Strategically located heavy production plants, testing centers, and regional spare parts depots servicing commercial bakeries across 45+ countries.
+                Supporting commercial printing presses and industrial production facilities with dependable sheetfed offset printing machinery and engineering service.
               </p>
             </div>
 
@@ -683,7 +668,7 @@ const ContactPage = () => {
                 </div>
                 <div className="flex justify-between">
                   <span className="text-slate-500">Desk:</span>
-                  <strong className="text-[#0f172a]">chicago-hq@apexbake.com</strong>
+                  <strong className="text-[#0f172a]">info@nationalengineeringworks.com</strong>
                 </div>
               </div>
             </div>
@@ -714,7 +699,7 @@ const ContactPage = () => {
                   <div className="flex items-start gap-2">
                     <Building2 className="w-4 h-4 text-[#334e68] shrink-0 mt-0.5" />
                     <span>
-                      CE &amp; EHEDG Compliance Center, Central European Spares, Field Service Fleet
+                      Technical Support Center, Spares Assistance, and Field Service Coordination
                     </span>
                   </div>
                   <div className="flex items-start gap-2 font-mono-tech text-[11px]">
@@ -731,7 +716,7 @@ const ContactPage = () => {
                 </div>
                 <div className="flex justify-between">
                   <span className="text-slate-500">Desk:</span>
-                  <strong className="text-[#0f172a]">emea-hub@apexbake.com</strong>
+                  <strong className="text-[#0f172a]">sales@nationalengineeringworks.com</strong>
                 </div>
               </div>
             </div>
@@ -779,7 +764,7 @@ const ContactPage = () => {
                 </div>
                 <div className="flex justify-between">
                   <span className="text-slate-500">Desk:</span>
-                  <strong className="text-[#0f172a]">apac-service@apexbake.com</strong>
+                  <strong className="text-[#0f172a]">support@nationalengineeringworks.com</strong>
                 </div>
               </div>
             </div>
@@ -899,7 +884,7 @@ const ContactPage = () => {
                 </h3>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed pl-6">
-                For rapid turnkey sizing, please have your desired production throughput (loaves, buns, or kg/hr), dough formulation hydration percentages, facility electrical specifications (voltage, frequency, phase), and floor ceiling clearances ready.
+                For rapid machinery guidance, please share your general printing workflow, desired machine type (such as sheetfed offset printing machines), available workspace, and installation timeline.
               </p>
             </div>
 
@@ -923,7 +908,7 @@ const ContactPage = () => {
                 </h3>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed pl-6">
-                Yes. Every industrial machinery system undergoes rigorous Factory Acceptance Testing (FAT) in Chicago. Your engineering team is invited to run live batch trials with your actual flour raw materials before crating and export packaging.
+                Yes. We welcome discussions regarding inspection and operational demonstration of our printing machinery prior to dispatch so you can verify performance and build quality with confidence.
               </p>
             </div>
 
@@ -935,7 +920,7 @@ const ContactPage = () => {
                 </h3>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed pl-6">
-                All ApexBake machinery is engineered on open-architecture Rockwell Automation (Allen-Bradley) ControlLogix or Siemens S7-1500 platforms with PackML compliance, allowing native SCADA/MES connectivity out-of-the-box.
+                National Engineering Works designs printing machinery with dependable industrial electrical controls and operator-friendly panels suited for practical commercial pressroom operation.
               </p>
             </div>
           </div>

@@ -21,40 +21,40 @@ import {
 import { useApp } from "../context/AppContext";
 
 const CATEGORIES = [
-  { name: "All Machinery", icon: LayoutGrid },
-  { name: "Mixing Machines", icon: Cog },
-  { name: "Dough Processing", icon: Layers },
-  { name: "Slicing Systems", icon: Scissors },
-  { name: "Baking Support", icon: Thermometer },
-  { name: "Flour & Material Prep", icon: Filter },
+  { name: "All Machinery", label: "All Machinery", icon: LayoutGrid },
+  { name: "Mixing Machines", label: "Sheetfed Offset Printing Machines", icon: Cog },
+  { name: "Dough Processing", label: "Printing Press Machinery", icon: Layers },
+  { name: "Slicing Systems", label: "Sheet Handling & Finishing", icon: Scissors },
+  { name: "Baking Support", label: "Printing Machine Components", icon: Thermometer },
+  { name: "Flour & Material Prep", label: "Customized Machinery Solutions", icon: Filter },
 ];
 
 const MOBILE_CATEGORIES = [
   { name: "All Machinery", label: "ALL MACHINERY" },
-  { name: "Mixing Machines", label: "MIXING MACHINES" },
-  { name: "Dough Processing", label: "DOUGH PROCESS..." },
-  { name: "Slicing Systems", label: "SLICING SYSTEMS" },
-  { name: "Baking Support", label: "BAKING SUPPORT" },
-  { name: "Flour & Material Prep", label: "FLOUR PREP" },
+  { name: "Mixing Machines", label: "OFFSET PRESSES" },
+  { name: "Dough Processing", label: "PRESS MACHINERY" },
+  { name: "Slicing Systems", label: "SHEET HANDLING" },
+  { name: "Baking Support", label: "COMPONENTS" },
+  { name: "Flour & Material Prep", label: "CUSTOM SOLUTIONS" },
 ];
 
 const CAPACITY_OPTIONS = [
-  "Under 50 kg Batch",
-  "50 kg - 150 kg Batch",
-  "150 kg - 300 kg Batch",
-  "Continuous Industrial Flow",
+  "Small Scale Pressroom",
+  "Medium Commercial Print",
+  "High-Volume Industrial",
+  "Custom Production Setup",
 ];
 
 const ALLOY_OPTIONS = [
-  "SUS304 Food-Contact Stainless",
-  "Heavy Cast Iron Transmission Frame",
-  "SUS316 Acid-Resistant Sourdough Spec",
+  "Heavy-Duty Cast Iron Frame",
+  "Precision Machined Steel",
+  "Hardened Alloy Cylinders",
 ];
 
 const DRIVE_OPTIONS = [
   "Variable Frequency Drive (VFD)",
-  "Dual-Speed Electromechanical",
-  "Heavy-Duty Double-Belt / Chain Drive",
+  "Precision Gear Transmission",
+  "Industrial Motor Drive",
 ];
 
 const getMobileCardDetails = (item) => {
@@ -64,125 +64,125 @@ const getMobileCardDetails = (item) => {
   if (code.includes("SM250") || name.includes("SPIRAL MIXER (STAINLESS")) {
     return {
       modelBadge: "AB-SM250",
-      categoryTag: "MIXING",
-      statusBadge: "READY TO SHIP",
+      categoryTag: "OFFSET PRESS",
+      statusBadge: "AVAILABLE",
       statusType: "ready",
-      displayTitle: "Industrial Spiral Kneader",
+      displayTitle: "Sheetfed Offset Printing Machine",
       image: item.homeImage || item.catalogImage || "/images/home-mach-1.png",
-      overlayCapacity: "150KG BOWL",
+      overlayCapacity: "SHEETFED OFFSET",
       specs: [
-        { label: "FLOUR CAP.", value: "150 kg" },
-        { label: "DRIVE TYPE", value: "Dual Inverter" },
-        { label: "POWER SPEC.", value: "11.0 kW 3Ph" },
+        { label: "CATEGORY", value: "Offset Press" },
+        { label: "BUILD", value: "Industrial" },
+        { label: "SUPPORT", value: "NEW OEM" },
       ],
-      pills: ["AISI 304 Stainless", "Hydraulic Bowl Tilt", "Dual Auto Timers"],
+      pills: ["Precision Registration", "Efficient Sheet Handling", "Rigid Frame"],
     };
   }
 
   if (code.includes("SM130") || code.includes("SM160") || name.includes("SPIRAL MIXER")) {
     return {
       modelBadge: "AB-SM160",
-      categoryTag: "MIXING",
+      categoryTag: "OFFSET PRESS",
       statusBadge: "BUILT TO ORDER",
       statusType: "order",
-      displayTitle: "Commercial Spiral Mixer",
+      displayTitle: "Commercial Sheetfed Offset Press",
       image: item.homeImage || item.catalogImage || "/images/home-mach-2.png",
-      overlayCapacity: "160L BOWL",
+      overlayCapacity: "OFFSET SERIES",
       specs: [
-        { label: "FLOUR CAP.", value: "80 kg" },
-        { label: "DOUGH YIELD", value: "130 kg max" },
-        { label: "MOTOR", value: "5.5 kW 2-Spd" },
+        { label: "CATEGORY", value: "Commercial" },
+        { label: "HANDLING", value: "Sheetfed" },
+        { label: "QUALITY", value: "Inspected" },
       ],
-      pills: ["Asymmetric Bowl", "Helical Drive Gear", "CE Certified"],
+      pills: ["Smooth Feeding", "Heavy-Duty Gears", "Operator Friendly"],
     };
   }
 
   if (code.includes("PM80") || code.includes("PM60") || name.includes("PLANETARY")) {
     return {
       modelBadge: "AB-PM60",
-      categoryTag: "PASTRY / MIXING",
-      statusBadge: "READY TO SHIP",
+      categoryTag: "PRESS MACHINERY",
+      statusBadge: "AVAILABLE",
       statusType: "ready",
-      displayTitle: "Industrial Planetary Mixer",
+      displayTitle: "Industrial Printing Press Unit",
       image: item.homeImage || item.catalogImage || "/images/home-mach-3.png",
-      overlayCapacity: "60L CAP.",
+      overlayCapacity: "PRESS UNIT",
       specs: [
-        { label: "ATTACHMENTS", value: "3 Heavy SS" },
-        { label: "SPEEDS", value: "4 Preset Synchro" },
-        { label: "POWER", value: "4.0 kW Oil-Bath" },
+        { label: "TYPE", value: "Press Unit" },
+        { label: "FRAME", value: "Heavy Duty" },
+        { label: "CONTROL", value: "Precision" },
       ],
-      pills: ["Pneumatic Bowl Lift", "Hardened Alloy Gears", "Emergency Guard Stop"],
+      pills: ["Durable Construction", "Consistent Output", "Easy Maintenance"],
     };
   }
 
   if (code.includes("KM100") || name.includes("KHARI")) {
     return {
       modelBadge: "AB-KM100",
-      categoryTag: "PASTRY / HEAVY",
-      statusBadge: "2 WKS DELIVERY",
+      categoryTag: "PRESS MACHINERY",
+      statusBadge: "ON ENQUIRY",
       statusType: "delivery",
-      displayTitle: "Khari Pastry Heavy Mixer",
+      displayTitle: "Heavy-Duty Printing Press System",
       image: item.homeImage || item.catalogImage || "/images/home-mach-4.png",
-      overlayCapacity: "100KG DOUGH",
+      overlayCapacity: "INDUSTRIAL SPEC",
       specs: [
-        { label: "BATCH YIELD", value: "100 kg / 18m" },
-        { label: "LID TYPE", value: "Twin-Jacket" },
-        { label: "2-ARM TORQUE", value: "7.5 kW Turbo" },
+        { label: "BUILD", value: "Reinforced" },
+        { label: "FINISH", value: "Precision" },
+        { label: "SERVICE", value: "NEW OEM" },
       ],
-      pills: ["Water Heavy Jacket", "Hydraulic Chassis Tilt", "High-Gluten Profile"],
+      pills: ["Stable Impression", "Precision Rollers", "Industrial Grade"],
     };
   }
 
   if (code.includes("DS650") || name.includes("SHEETER")) {
     return {
       modelBadge: "AB-DS650",
-      categoryTag: "DOUGH LAMINATING",
-      statusBadge: "READY TO SHIP",
+      categoryTag: "SHEET HANDLING",
+      statusBadge: "AVAILABLE",
       statusType: "ready",
-      displayTitle: "Motorized Precision Sheeter",
+      displayTitle: "Precision Sheet Handling Unit",
       image: item.homeImage || item.catalogImage || "/images/home-mach-5.png",
-      overlayCapacity: "650 x 1400mm BELT",
+      overlayCapacity: "SHEET HANDLING",
       specs: [
-        { label: "ROLLER GAP", value: "0.2 - 50 mm" },
-        { label: "ROLLER TECH", value: "Hard Chrome" },
-        { label: "REVERSIBLE", value: "Foot & Joystick" },
+        { label: "FEEDING", value: "Aligned" },
+        { label: "ROLLERS", value: "Balanced" },
+        { label: "QUALITY", value: "Inspected" },
       ],
-      pills: ["Foldable Upright Wings", "Scraper Blades Quick-Release", "Synthetic Food-Grade Belts"],
+      pills: ["Accurate Alignment", "Smooth Transfer", "Dependable Build"],
     };
   }
 
   if (code.includes("BS450") || code.includes("TS300") || code.includes("TS450") || name.includes("SLICER")) {
     return {
       modelBadge: "AB-TS450",
-      categoryTag: "LOAF SLICING",
-      statusBadge: "READY TO SHIP",
+      categoryTag: "FINISHING",
+      statusBadge: "AVAILABLE",
       statusType: "ready",
-      displayTitle: "Continuous Loaf Slicer",
+      displayTitle: "Printing Press Finishing Unit",
       image: item.homeImage || item.catalogImage || "/images/home-mach-6.png",
-      overlayCapacity: "450 LOAVES/HR",
+      overlayCapacity: "FINISHING UNIT",
       specs: [
-        { label: "THROUGHPUT", value: "600 LPH" },
-        { label: "SLICE PITCH", value: "12mm / 14mm" },
-        { label: "FEED MODE", value: "Gravity & Belt" },
+        { label: "TYPE", value: "Finishing" },
+        { label: "ACCURACY", value: "Precision" },
+        { label: "SUPPORT", value: "NEW OEM" },
       ],
-      pills: ["Teflon Coated Blades", "Integrated Crumb Collector", "Bag Blower Ready"],
+      pills: ["Clean Finishing", "Low Vibration", "Long Service Life"],
     };
   }
 
   return {
-    modelBadge: item.modelCode || "AB-LINE",
-    categoryTag: (item.category || "EQUIPMENT").toUpperCase(),
-    statusBadge: "READY TO SHIP",
+    modelBadge: item.modelCode || "NEW-LINE",
+    categoryTag: "PRINTING MACHINERY",
+    statusBadge: "AVAILABLE",
     statusType: "ready",
-    displayTitle: item.homeTitle || item.machineryName || "Industrial Bakery Unit",
+    displayTitle: item.homeTitle || item.machineryName || "Industrial Printing Unit",
     image: item.homeImage || item.catalogImage || "/images/cat-sm250s.png",
-    overlayCapacity: item.imageSpecOverlay || "HEAVY SPEC",
+    overlayCapacity: "INDUSTRIAL SPEC",
     specs: [
-      { label: "CAPACITY", value: item.capacityRating ? item.capacityRating.split(" ")[0] : "Heavy Duty" },
-      { label: "ALLOY", value: item.sanitaryAlloy ? item.sanitaryAlloy.split(" ")[0] : "SUS304" },
-      { label: "DRIVE", value: item.driveTransmission ? item.driveTransmission.split(" ")[0] : "Industrial" },
+      { label: "CATEGORY", value: "Printing" },
+      { label: "BUILD", value: "Industrial" },
+      { label: "QUALITY", value: "Inspected" },
     ],
-    pills: item.featurePills?.slice(0, 3) || ["AISI 304 Stainless", "CE Certified", "24/7 Heavy Duty"],
+    pills: ["Precision Engineering", "Reliable Performance", "Industrial Grade"],
   };
 };
 
@@ -193,11 +193,7 @@ const ProductsCatalogPage = () => {
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedCategory, setSelectedCategory] = useState("All Machinery");
   const [selectedCapacities, setSelectedCapacities] = useState([...CAPACITY_OPTIONS]);
-  const [selectedAlloys, setSelectedAlloys] = useState([
-    "SUS304 Food-Contact Stainless",
-    "Heavy Cast Iron Transmission Frame",
-    "SUS316 Acid-Resistant Sourdough Spec",
-  ]);
+  const [selectedAlloys, setSelectedAlloys] = useState([...ALLOY_OPTIONS]);
   const [selectedDrives, setSelectedDrives] = useState([...DRIVE_OPTIONS]);
   const [showMobileFilters, setShowMobileFilters] = useState(false);
   const catalogRef = useRef(null);
@@ -417,13 +413,13 @@ const ProductsCatalogPage = () => {
           <div className="flex items-center gap-2">
             <span className="w-1.5 h-1.5 rounded-full bg-[#f59e0b]"></span>
             <span className="font-bold tracking-wider text-slate-200">
-              APEXBAKE INDUSTRIAL LINE
+              NATIONAL ENGINEERING WORKS
             </span>
           </div>
           <div className="flex items-center gap-2">
             <span className="w-1.5 h-1.5 rounded-full bg-[#f59e0b]"></span>
             <span className="font-bold tracking-wider text-slate-200">
-              ISO 9001:2015
+              PRINTING MACHINERY
             </span>
           </div>
         </div>
@@ -440,7 +436,7 @@ const ProductsCatalogPage = () => {
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Search Model (e.g. AB-SM250), ..."
+              placeholder="Search printing machinery..."
               className="w-full h-10 pl-9 pr-3 rounded-lg bg-white border border-blue-200/80 text-xs text-slate-800 placeholder:text-slate-400 focus:outline-none focus:border-[#0d1829] transition-colors"
             />
           </div>
@@ -485,7 +481,7 @@ const ProductsCatalogPage = () => {
                       : "bg-[#f1f6fd] text-slate-700"
                       }`}
                   >
-                    {cat.name}
+                    {cat.label}
                   </button>
                 ))}
               </div>
@@ -752,10 +748,10 @@ const ProductsCatalogPage = () => {
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
             <div data-catalog-motion="fade-up" style={{ "--motion-delay": "60ms" }}>
               <h1 className="text-3xl sm:text-4xl font-extrabold text-[#0f172a] tracking-tight uppercase">
-                OUR BAKERY MACHINERY
+                OUR INDUSTRIAL PRINTING MACHINERY
               </h1>
               <p className="text-slate-600 text-sm sm:text-base max-w-2xl mt-2 leading-relaxed">
-                Explore our range of reliable and high-performance bakery machinery for commercial and industrial applications. Precision engineered for high-throughput bakeries and industrial food manufacturing plants.
+                Explore our range of printing machinery designed to support modern printing operations and industrial production requirements.
               </p>
             </div>
 
@@ -775,9 +771,9 @@ const ProductsCatalogPage = () => {
 
               <div className="bg-white border border-slate-200 hover:border-[#d97706]/40 hover:-translate-y-0.5 hover:shadow-md transition-all duration-300 rounded-lg px-4 py-3 shadow-2xs">
                 <div className="text-[10px] font-mono-tech text-slate-500 uppercase tracking-wider">
-                  STANDARD LEAD
+                  SPECIALIZATION
                 </div>
-                <div className="text-xl font-extrabold text-[#0f172a] mt-0.5">14–21 Days</div>
+                <div className="text-xl font-extrabold text-[#0f172a] mt-0.5">Sheetfed Offset</div>
               </div>
             </div>
           </div>
@@ -839,7 +835,7 @@ const ProductsCatalogPage = () => {
                           }`}
                       >
                         <Icon className="w-4 h-4 shrink-0 text-slate-700" />
-                        <span>{cat.name}</span>
+                        <span>{cat.label}</span>
                       </button>
                     );
                   })}
@@ -875,9 +871,9 @@ const ProductsCatalogPage = () => {
 
                 {/* Sanitary Alloy / Build */}
                 <div>
-                  <div className="text-xs font-extrabold text-[#0f172a] uppercase tracking-wider pb-2 mb-3 border-b border-slate-100">
-                    SANITARY ALLOY / BUILD
-                  </div>
+                <div className="text-xs font-extrabold text-[#0f172a] uppercase tracking-wider pb-2 mb-3 border-b border-slate-100">
+                  CONSTRUCTION / BUILD
+                </div>
                   <div className="space-y-2">
                     {ALLOY_OPTIONS.map((alloy) => (
                       <label
@@ -931,7 +927,7 @@ const ProductsCatalogPage = () => {
                   <span>LINE INTEGRATION</span>
                 </div>
                 <p className="text-xs text-slate-700 leading-relaxed mt-2">
-                  Planning a multi-station line with mixers, proofers, and continuous slicing conveyors? Our application engineers offer facility CAD layout reviews.
+                  Planning a new pressroom or looking for customized machinery solutions? Connect with our engineering team to discuss your printing production needs.
                 </p>
                 <Link
                   to="/contact"
@@ -1004,7 +1000,7 @@ const ProductsCatalogPage = () => {
                         <div className="p-5 pb-3">
                           <div className="flex items-center justify-between text-[10px] font-mono-tech">
                             <span className="text-slate-500 uppercase tracking-wider font-semibold">
-                              {item.categoryLabel || "MIXING SYSTEMS"}
+                              {item.categoryLabel || "PRINTING MACHINERY"}
                             </span>
                             <span
                               className={`inline-flex items-center gap-1 font-semibold ${item.stockStatus === "Out of Stock"
@@ -1050,49 +1046,49 @@ const ProductsCatalogPage = () => {
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
               <div data-catalog-motion="fade-up" style={{ "--motion-delay": "0ms" }}>
                 <div className="text-[10px] font-mono-tech text-[#334e68] uppercase tracking-wider">
-                  MATERIAL STANDARD
+                  BUILD QUALITY
                 </div>
                 <div className="text-base font-extrabold text-[#0f172a] mt-0.5">
-                  100% AISI SUS304
+                  Industrial-Grade Frame
                 </div>
                 <div className="text-xs text-slate-500 mt-0.5">
-                  Non-corrosive food contact cert
+                  Rigid construction for print stability
                 </div>
               </div>
 
               <div data-catalog-motion="fade-up" style={{ "--motion-delay": "80ms" }}>
                 <div className="text-[10px] font-mono-tech text-[#334e68] uppercase tracking-wider">
-                  ELECTRICAL STANDARD
+                  CORE SPECIALTY
                 </div>
                 <div className="text-base font-extrabold text-[#0f172a] mt-0.5">
-                  CE &amp; UL Certified
+                  Sheetfed Offset Presses
                 </div>
                 <div className="text-xs text-slate-500 mt-0.5">
-                  Schneider &amp; Siemens switchgear
+                  Precision-engineered printing machines
                 </div>
               </div>
 
               <div data-catalog-motion="fade-up" style={{ "--motion-delay": "160ms" }}>
                 <div className="text-[10px] font-mono-tech text-[#334e68] uppercase tracking-wider">
-                  WARRANTY ASSURANCE
+                  QUALITY CONTROL
                 </div>
                 <div className="text-base font-extrabold text-[#0f172a] mt-0.5">
-                  36–Month Warranty
+                  Inspected Assemblies
                 </div>
                 <div className="text-xs text-slate-500 mt-0.5">
-                  Gearboxes &amp; structural chassis
+                  Tested for dependable operation
                 </div>
               </div>
 
               <div data-catalog-motion="fade-up" style={{ "--motion-delay": "240ms" }}>
                 <div className="text-[10px] font-mono-tech text-[#334e68] uppercase tracking-wider">
-                  SPARE PARTS DESK
+                  PARTS &amp; SERVICE
                 </div>
                 <div className="text-base font-extrabold text-[#0f172a] mt-0.5">
-                  48–Hr Global Dispatch
+                  Dedicated OEM Support
                 </div>
                 <div className="text-xs text-slate-500 mt-0.5">
-                  OEM belts, bearings &amp; motors
+                  Components &amp; technical assistance
                 </div>
               </div>
             </div>
@@ -1112,14 +1108,14 @@ const ProductsCatalogPage = () => {
                 <span>TURNKEY ENGINEERING DIVISION</span>
               </div>
               <h2 className="text-3xl sm:text-4xl font-extrabold text-white uppercase leading-tight">
-                NEED A CUSTOMIZED BAKERY LINE?
+                NEED A CUSTOMIZED PRINTING
                 <br />
-                TALK WITH AN EQUIPMENT
+                MACHINERY SOLUTION?
                 <br />
-                SPECIALIST.
+                TALK WITH OUR TEAM.
               </h2>
               <p className="text-slate-300 text-sm leading-relaxed pt-1">
-                From custom flour handling pneumatic transport to high-speed automated slicing and packaging transfers, our industrial engineering team customizes complete multi-machine plants tailored to your square footage and throughput metrics.
+                From sheetfed offset printing machines and press machinery to specialized components, our engineering team is ready to discuss customized solutions tailored to your printing facility requirements.
               </p>
             </div>
 

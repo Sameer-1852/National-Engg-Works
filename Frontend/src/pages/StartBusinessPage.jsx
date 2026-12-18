@@ -28,67 +28,67 @@ import { useApp } from "../context/AppContext";
 
 const STARTUP_PROFILES = [
   {
-    code: "PROFILE A // HIGH-VALUE ARTISAN",
-    outputLabel: "200 – 600\nkg/day",
-    title: "Artisan Sourdough & Crusty Rustic Breads",
+    code: "PROFILE A // COMMERCIAL PRINT SHOP",
+    outputLabel: "Small to\nMedium Scale",
+    title: "Commercial Brochures, Flyers & Stationery",
     description:
-      "Designed for high-hydration sourdough formulas (72–84%), extended cold-retardation, and stone-baked blistered crusts.",
-    minFootprint: "1,200 sq ft",
-    powerSupply: "3-Phase 40A",
-    dailyCapacity: "~450 Loaves",
-    leadTime: "8 Weeks",
+      "Designed for new commercial printing shops focused on consistent sheetfed offset printing for everyday business materials and general print runs.",
+    minFootprint: "Compact",
+    powerSupply: "Industrial",
+    dailyCapacity: "Commercial",
+    leadTime: "On Enquiry",
     machines: [
-      { name: "AB-SM130 Spiral", sub: "130kg bowl, dual timer" },
-      { name: "AB-RP20 Retarder", sub: "2-door, 40-tray controlled" },
-      { name: "AB-DK4 Modular", sub: "4-Deck stone hearth oven" },
+      { name: "Sheetfed Offset Press", sub: "Core precision printing unit" },
+      { name: "Sheet Handling Unit", sub: "Smooth feeder & alignment" },
+      { name: "Press Components", sub: "Essential OEM spare parts" },
     ],
   },
   {
-    code: "PROFILE B // WHOLESALE COMMISSARY",
-    outputLabel: "800 – 2,500\nloaves/shift",
-    title: "Commercial Sandwich Bread & Buns",
+    code: "PROFILE B // PUBLICATION & BOOKS",
+    outputLabel: "Medium\nScale",
+    title: "Books, Catalogs & Publication Printing",
     description:
-      "Engineered for continuous institutional loaves, soft hamburger buns, and uniform pan-baked sliced products for grocery chains.",
-    minFootprint: "2,800 sq ft",
-    powerSupply: "3-Phase 80A",
-    dailyCapacity: "~2,500 Loaves",
-    leadTime: "10 Weeks",
+      "Engineered for steady, reliable impression quality and efficient sheet handling across booklets, catalogs, and multi-page print runs.",
+    minFootprint: "Standard",
+    powerSupply: "Industrial",
+    dailyCapacity: "Medium Runs",
+    leadTime: "On Enquiry",
     machines: [
-      { name: "AB-SM250S Heavy", sub: "Hydraulic tilt-over mixer" },
-      { name: "AB-VD600 Divider", sub: "Oil-free precision rounder" },
-      { name: "AB-TS300 Toast Slicer", sub: "High-speed blade matrix" },
+      { name: "Sheetfed Offset Press", sub: "Dependable print registration" },
+      { name: "Printing Press Machinery", sub: "Consistent run stability" },
+      { name: "Finishing Support", sub: "Organized sheet delivery" },
     ],
   },
   {
-    code: "PROFILE C // HIGH-MARGIN PASTRY",
-    outputLabel: "1,500 – 4,000\nunits/shift",
-    title: "Laminated Pastry, Croissant & Viennoiserie",
+    code: "PROFILE C // PACKAGING & CARTONS",
+    outputLabel: "Commercial &\nIndustrial",
+    title: "Packaging, Cartons & Paperboard Printing",
     description:
-      "Precise dough-butter layer preservation. Calibrated micro-thickness reduction without tearing delicate laminated butter sheets.",
-    minFootprint: "1,800 sq ft",
-    powerSupply: "3-Phase 50A",
-    dailyCapacity: "~3,500 Croissants",
-    leadTime: "8 Weeks",
+      "Suited for folding carton and paperboard printing businesses requiring rigid construction, steady impression pressure, and accurate registration.",
+    minFootprint: "Industrial",
+    powerSupply: "Industrial",
+    dailyCapacity: "High Focus",
+    leadTime: "On Enquiry",
     machines: [
-      { name: "AB-DS650 Reversible", sub: "Digital motorized gap roller" },
-      { name: "AB-PM80 Planetary", sub: "80L cream & brioche mixer" },
-      { name: "AB-BF20 Shock Freezer", sub: "-40°C blast preservation" },
+      { name: "Industrial Offset Press", sub: "Reinforced structural frame" },
+      { name: "Press Components", sub: "Balanced rollers & cylinders" },
+      { name: "Custom Solutions", sub: "Tailored press configuration" },
     ],
   },
   {
-    code: "PROFILE D // ETHNIC & FLATBREAD",
-    outputLabel: "500 – 1,500\nkg/day",
-    title: "Flatbread, Pita, Lavash & Pizza Bases",
+    code: "PROFILE D // CUSTOM PRODUCTION",
+    outputLabel: "Tailored\nSetup",
+    title: "Customized Printing & Industrial Operations",
     description:
-      "High-throughput rolling, sheeting, and continuous direct-flame or high-heat radiant tunnel baking for thin unleavened doughs.",
-    minFootprint: "2,400 sq ft",
-    powerSupply: "3-Phase 70A + Gas",
-    dailyCapacity: "~6,000 Pitas/day",
-    leadTime: "12 Weeks",
+      "For printing businesses with specialized workflow, workspace, or production needs requiring customized machinery consultation and support.",
+    minFootprint: "Custom",
+    powerSupply: "Industrial",
+    dailyCapacity: "Scalable",
+    leadTime: "On Enquiry",
     machines: [
-      { name: "AB-KM100 Mixer", sub: "Heavy stiff-dough dual arm" },
-      { name: "AB-FS500 Rotary", sub: "Continuous flour sifter & feed" },
-      { name: "AB-TO8 Tunnel", sub: "8m gas high-temp tunnel" },
+      { name: "Custom Machinery", sub: "Engineered to requirements" },
+      { name: "Sheetfed Offset Press", sub: "Core printing press unit" },
+      { name: "Technical Support", sub: "Direct OEM guidance" },
     ],
   },
 ];
@@ -135,43 +135,43 @@ const StartBusinessPage = () => {
     }
   };
 
-  // Interactive Quick Bakery Utility Sizing Calculator State
-  const [calcProduct, setCalcProduct] = useState("Artisan Sourdough & Rustic Bread");
-  const [calcOutput, setCalcOutput] = useState("400 – 800 kg / day");
-  const [calcSpace, setCalcSpace] = useState("1,800 – 3,500 sq ft");
-  const [calcDate, setCalcDate] = useState("Standard (60–90 Days)");
+  // Interactive Quick Pressroom Planning Estimator State
+  const [calcProduct, setCalcProduct] = useState("Commercial Brochures & Flyers");
+  const [calcOutput, setCalcOutput] = useState("Medium Commercial Scale");
+  const [calcSpace, setCalcSpace] = useState("Standard Pressroom Space");
+  const [calcDate, setCalcDate] = useState("Within 3 Months");
 
   // Dynamic Calculator Results
   const getCalculatorOutput = () => {
-    if (calcProduct.includes("Sandwich")) {
+    if (calcProduct.includes("Packaging")) {
       return {
-        load: "72 kW / 110A",
-        units: "5 Machines",
-        oven: "Rotary Rack + Proofer",
-        mixer: "250 kg Spiral",
+        load: "Industrial 3-Phase",
+        units: "On Consultation",
+        oven: "Sheetfed Offset Press",
+        mixer: "Heavy-Duty Frame",
       };
     }
-    if (calcProduct.includes("Pastry") || calcProduct.includes("Croissant")) {
+    if (calcProduct.includes("Books")) {
       return {
-        load: "54 kW / 85A",
-        units: "4 Machines",
-        oven: "Convection 10-Tray",
-        mixer: "80L Planetary + Sheeter",
+        load: "Industrial 3-Phase",
+        units: "On Consultation",
+        oven: "Printing Press Machinery",
+        mixer: "Aligned Sheet Feed",
       };
     }
-    if (calcProduct.includes("Flatbread") || calcProduct.includes("Pizza")) {
+    if (calcProduct.includes("Custom")) {
       return {
-        load: "64 kW / 95A",
-        units: "4 Machines",
-        oven: "8m Gas Tunnel Oven",
-        mixer: "100 kg Khari / Stiff",
+        load: "As Required",
+        units: "Custom Setup",
+        oven: "Customized Solution",
+        mixer: "Tailored Press Unit",
       };
     }
     return {
-      load: "48 kW / 75A",
-      units: "4 Machines",
-      oven: "Stone Deck 4–Chamber",
-      mixer: "130 kg Spiral",
+      load: "Industrial Power",
+      units: "On Consultation",
+      oven: "Sheetfed Offset Press",
+      mixer: "Compact Press Setup",
     };
   };
 
@@ -184,7 +184,7 @@ const StartBusinessPage = () => {
     email: "",
     phone: "",
     facilityLocation: "",
-    targetOutput: "500 – 1,500 kg / day",
+    targetOutput: "Medium Commercial Scale",
     message: "",
     ndaRequested: true,
   });
@@ -205,7 +205,7 @@ const StartBusinessPage = () => {
     setIntakeForm((prev) => ({
       ...prev,
       targetOutput: calcOutput,
-      message: `Utility Sizing Calculator Assessment — Product: ${calcProduct}, Output: ${calcOutput}, Floor Space: ${calcSpace}, Target Launch: ${calcDate}. Estimated 3-Phase Load: ${calcResult.load}, Core Units: ${calcResult.units}, Recommended Oven: ${calcResult.oven}, Est. Mixer: ${calcResult.mixer}.`,
+      message: `Pressroom Planning Estimate — Application: ${calcProduct}, Scale: ${calcOutput}, Workspace: ${calcSpace}, Target Timeline: ${calcDate}. Suggested Focus: ${calcResult.oven} (${calcResult.mixer}).`,
     }));
     showToast("Transferred utility sizing assessment to Advisory Intake Form!");
     formRef.current?.scrollIntoView({ behavior: "smooth" });
@@ -230,7 +230,7 @@ const StartBusinessPage = () => {
         email: "",
         phone: "",
         facilityLocation: "",
-        targetOutput: "500 – 1,500 kg / day",
+        targetOutput: "Medium Commercial Scale",
         message: "",
         ndaRequested: true,
       });
@@ -265,20 +265,20 @@ const StartBusinessPage = () => {
               <div className="inline-flex items-center gap-2 bg-[#eff5fc] border border-blue-200/80 px-3 py-1 rounded text-[10.5px] font-mono-tech text-[#0f172a] font-semibold">
                 <span className="w-2 h-2 rounded-full bg-[#d97706]" />
                 <span>
-                  // STAGE 01 // VENTURE ONBOARDING &amp; COMMISSARY ADVISORY // ZERO-OBLIGATION CONSULTATION
+                  // STAGE 01 // NEW PRINTING BUSINESS ADVISORY // ZERO-OBLIGATION CONSULTATION
                 </span>
               </div>
 
               <h1 className="text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-[#0f172a] leading-[1.15]">
-                Start Your Bakery Business: Expert
+                Start Your Printing Business: Expert
                 <br />
-                Guidance on Products, Opportunities &amp;
+                Guidance on Machinery, Setup &amp;
                 <br />
-                Machinery
+                Production
               </h1>
 
               <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-                Turning commercial baking concepts into profitable, compliant, and high-throughput realities. We partner with culinary entrepreneurs, regional commissary planners, and business investors to evaluate product viability, calculate utility sizing, and select the right machinery from day one.
+                Turning commercial printing plans into reliable, productive operations. National Engineering Works partners with new printing business owners and entrepreneurs to discuss print applications, pressroom planning, and choosing the right sheetfed offset printing machinery from day one.
               </p>
 
               <div className="pt-2">
@@ -306,20 +306,20 @@ const StartBusinessPage = () => {
                 </div>
 
                 <h3 className="text-base font-extrabold text-[#0f172a]">
-                  Meet with a Senior Systems Engineer
+                  Meet with Our Engineering Team
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  Avoid costly CapEx mistakes. We verify recipe hydration levels, daily volume throughput, and facility 3-phase drops prior to issuing machine quotes.
+                  Plan your pressroom confidently. We discuss your printing applications, workspace layout, and machinery goals before recommending equipment.
                 </p>
 
                 <div className="space-y-2 pt-1 text-xs font-mono-tech text-[#334e68]">
                   <div className="flex items-center gap-2">
                     <Clock className="w-4 h-4 text-[#d97706]" />
-                    <span>Avg Response Speed: &lt; 2 Hours</span>
+                    <span>Direct Engineering Consultation</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4 text-[#d97706]" />
-                    <span>ASME &amp; EHEDG Certified Advisory Staff</span>
+                    <span>National Engineering Works (NEW)</span>
                   </div>
                 </div>
 
@@ -342,32 +342,32 @@ const StartBusinessPage = () => {
             <div className="bg-[#eff5fc] rounded-xl p-5 border border-blue-100 flex items-center gap-4">
               <Store className="w-6 h-6 text-[#d97706] shrink-0" />
               <div>
-                <div className="text-2xl font-extrabold text-[#0f172a]">350+</div>
-                <div className="text-xs text-slate-600">New Bakeries Launched</div>
+                <div className="text-2xl font-extrabold text-[#0f172a]">OEM</div>
+                <div className="text-xs text-slate-600">Direct Factory Guidance</div>
               </div>
             </div>
 
             <div className="bg-[#eff5fc] rounded-xl p-5 border border-blue-100 flex items-center gap-4">
               <Compass className="w-6 h-6 text-[#d97706] shrink-0" />
               <div>
-                <div className="text-2xl font-extrabold text-[#0f172a]">100% Free</div>
-                <div className="text-xs text-slate-600">2D CAD &amp; Utility Layouts</div>
+                <div className="text-2xl font-extrabold text-[#0f172a]">Free</div>
+                <div className="text-xs text-slate-600">Initial Setup Consultation</div>
               </div>
             </div>
 
             <div className="bg-[#eff5fc] rounded-xl p-5 border border-blue-100 flex items-center gap-4">
               <FlaskConical className="w-6 h-6 text-[#d97706] shrink-0" />
               <div>
-                <div className="text-2xl font-extrabold text-[#0f172a]">Guaranteed</div>
-                <div className="text-xs text-slate-600">Rheology &amp; Hydration Match</div>
+                <div className="text-2xl font-extrabold text-[#0f172a]">Tailored</div>
+                <div className="text-xs text-slate-600">Press Selection Advice</div>
               </div>
             </div>
 
             <div className="bg-[#eff5fc] rounded-xl p-5 border border-blue-100 flex items-center gap-4">
               <Truck className="w-6 h-6 text-[#d97706] shrink-0" />
               <div>
-                <div className="text-2xl font-extrabold text-[#0f172a]">60–90 Days</div>
-                <div className="text-xs text-slate-600">Turnkey Staged Delivery</div>
+                <div className="text-2xl font-extrabold text-[#0f172a]">Support</div>
+                <div className="text-xs text-slate-600">Ongoing Technical Help</div>
               </div>
             </div>
           </div>
@@ -382,12 +382,12 @@ const StartBusinessPage = () => {
               // THE ADVISORY FOUNDATION
             </div>
             <h2 className="text-3xl font-extrabold text-[#0f172a] mt-1 leading-tight">
-              Three Critical Pillars of a Successful Commercial
+              Three Key Pillars of a Successful Commercial
               <br />
-              Bakery Launch
+              Printing Launch
             </h2>
             <p className="text-xs sm:text-sm text-slate-600 leading-relaxed mt-2">
-              Over 68% of commercial bakery failures originate from improper machine sizing, mismatched hydration capabilities, or under-engineered utility drops. Our engineering team addresses each vector systematically before you purchase any equipment.
+              Careful planning around your print applications, market focus, and pressroom layout makes all the difference when launching a new printing business. Our engineering team helps you evaluate each step before investing in machinery.
             </p>
           </div>
 
@@ -402,38 +402,38 @@ const StartBusinessPage = () => {
                   PILLAR 01
                 </div>
                 <h3 className="text-lg font-extrabold text-[#0f172a] mt-1">
-                  1. Choosing the Right Bakery Products &amp; Recipes
+                  1. Defining Your Printing Applications
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed mt-2">
-                  We analyze dough rheology, target shelf-life, crust hardness, crumb aeration, and unit margin profiles to establish the ideal SKU lineup.
+                  Clarify the core print products you plan to offer so your machinery matches your substrates, quality goals, and everyday workflow.
                 </p>
 
                 <div className="space-y-3 mt-5 text-xs text-slate-700">
                   <div className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-[#d97706] shrink-0 mt-0.5" />
                     <span>
-                      <strong>Hydration Profiling:</strong> Exact mixer bowl speed adaptation for low (55%) to ultra-high (82%+) hydration artisan formulations.
+                      <strong>Commercial Print:</strong> Brochures, flyers, stationery, and everyday business printing needs.
                     </span>
                   </div>
                   <div className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-[#d97706] shrink-0 mt-0.5" />
                     <span>
-                      <strong>Fermentation Timelines:</strong> Sizing proofing chambers and retarder systems for cold-ferment vs. rapid commercial bread yeasts.
+                      <strong>Publications &amp; Books:</strong> Catalogs, booklets, and multi-page runs requiring consistent impression quality.
                     </span>
                   </div>
                   <div className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-[#d97706] shrink-0 mt-0.5" />
                     <span>
-                      <strong>Portioning Tolerances:</strong> Precision volumetric divider recommendations to limit raw material giveaway to under 1.5 grams/unit.
+                      <strong>Packaging &amp; Cartons:</strong> Paperboard and carton printing requiring steady registration and durable presses.
                     </span>
                   </div>
                 </div>
               </div>
 
               <div className="mt-6 bg-[#eff5fc] rounded-lg p-3 flex items-center justify-between text-[11px] font-mono-tech">
-                <span className="text-slate-500">KEY SKUS:</span>
+                <span className="text-slate-500">KEY FOCUS:</span>
                 <span className="font-bold text-[#0f172a]">
-                  Artisan / Pullman / Buns / Croissants
+                  Commercial / Print / Packaging
                 </span>
               </div>
             </div>
@@ -448,38 +448,38 @@ const StartBusinessPage = () => {
                   PILLAR 02
                 </div>
                 <h3 className="text-lg font-extrabold text-[#0f172a] mt-1">
-                  2. Evaluating Market Opportunities &amp; Business Models
+                  2. Planning Workflow &amp; Growth Stage
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed mt-2">
-                  Every production setup must align with your distribution channel: local retail storefront, hub-and-spoke satellite delivery, or automated wholesale contracts.
+                  Align your initial press setup with your target customers, expected job volume, and future expansion plans.
                 </p>
 
                 <div className="space-y-3 mt-5 text-xs text-slate-700">
                   <div className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-[#d97706] shrink-0 mt-0.5" />
                     <span>
-                      <strong>Wholesale vs. Commissary:</strong> Evaluating high-volume blast freezing requirements vs. daily fresh dispatch schedules.
+                      <strong>Right-Sized Investment:</strong> Choose dependable machinery suited for your launch stage without unnecessary complexity.
                     </span>
                   </div>
                   <div className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-[#d97706] shrink-0 mt-0.5" />
                     <span>
-                      <strong>CapEx Break-Even Modeling:</strong> Projecting daily kilograms needed to cover commercial lease, payroll, and power inputs.
+                      <strong>Consistent Quality:</strong> Build customer trust with accurate sheet handling and reliable sheetfed offset output.
                     </span>
                   </div>
                   <div className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-[#d97706] shrink-0 mt-0.5" />
                     <span>
-                      <strong>Labor Reduction Ratios:</strong> Automated divider-rounders &amp; reversible sheeters that replace 3.5 manual labor shifts.
+                      <strong>Room to Scale:</strong> Plan your pressroom so additional presses and upgrades can be added smoothly later.
                     </span>
                   </div>
                 </div>
               </div>
 
               <div className="mt-6 bg-[#eff5fc] rounded-lg p-3 flex items-center justify-between text-[11px] font-mono-tech">
-                <span className="text-slate-500">FINANCIAL TARGET:</span>
+                <span className="text-slate-500">GOAL:</span>
                 <span className="font-bold text-[#0f172a]">
-                  14-22 Month CapEx Recapture
+                  Sustainable Business Growth
                 </span>
               </div>
             </div>
@@ -494,38 +494,38 @@ const StartBusinessPage = () => {
                   PILLAR 03
                 </div>
                 <h3 className="text-lg font-extrabold text-[#0f172a] mt-1">
-                  3. Precision Machinery &amp; Utility Sizing
+                  3. Selecting Reliable Printing Machinery
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed mt-2">
-                  Machinery footprint is only half the equation. We calculate industrial phase amp requirements, water softeners, ventilation CFM, and floor loads.
+                  Choose precision-engineered equipment backed by straightforward maintenance access, spare parts, and direct manufacturer support.
                 </p>
 
                 <div className="space-y-3 mt-5 text-xs text-slate-700">
                   <div className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-[#d97706] shrink-0 mt-0.5" />
                     <span>
-                      <strong>Starter Machinery Configuration:</strong> Dual-speed spiral mixers (AB-SM series), heavy reversible sheeters, and deck chambers.
+                      <strong>Core Printing Press:</strong> Sheetfed offset printing machines built for precision and industrial reliability.
                     </span>
                   </div>
                   <div className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-[#d97706] shrink-0 mt-0.5" />
                     <span>
-                      <strong>Electrical &amp; Utility Sizing:</strong> Calculating 208V, 380V or 480V 3-phase amperage, steam injection bar ratings, and floor PSI.
+                      <strong>Space &amp; Utility Planning:</strong> Discussing floor layout, electrical requirements, and operator clearance.
                     </span>
                   </div>
                   <div className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-[#d97706] shrink-0 mt-0.5" />
                     <span>
-                      <strong>Sanitary Compliance:</strong> NSF/ANSI 8 sanitation, EHEDG hygienic washdown protocols, CE marking, and OSHA safety interlocks.
+                      <strong>After-Sales Support:</strong> Genuine printing machine components and responsive technical assistance from NEW.
                     </span>
                   </div>
                 </div>
               </div>
 
               <div className="mt-6 bg-[#eff5fc] rounded-lg p-3 flex items-center justify-between text-[11px] font-mono-tech">
-                <span className="text-slate-500">COMPLIANCE:</span>
+                <span className="text-slate-500">PARTNER:</span>
                 <span className="font-bold text-[#0f172a]">
-                  NSF • EHEDG • CE • ASME
+                  National Engineering Works
                 </span>
               </div>
             </div>
@@ -653,95 +653,95 @@ const StartBusinessPage = () => {
                     // ESTIMATION ENGINE
                   </div>
                   <h3 className="text-2xl sm:text-3xl font-extrabold text-white mt-1">
-                    Quick Bakery Utility Sizing Calculator
+                    Quick Pressroom Planning Estimator
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-300 mt-1.5 leading-relaxed">
-                    Select your intended production metrics to immediately estimate required 3-phase electrical load, floor space requirements, and starter machinery count.
+                    Select your intended printing focus and workspace details to prepare an initial overview for our engineering consultation team.
                   </p>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
                   <div>
                     <label className="block text-[10px] font-mono-tech text-slate-400 uppercase mb-1.5">
-                      PRIMARY PRODUCT TYPE
+                      PRIMARY PRINTING APPLICATION
                     </label>
                     <select
                       value={calcProduct}
                       onChange={(e) => setCalcProduct(e.target.value)}
                       className="w-full h-11 px-3 rounded bg-white text-[#0f172a] text-xs font-semibold"
                     >
-                      <option>Artisan Sourdough &amp; Rustic Bread</option>
-                      <option>Commercial Sandwich Bread &amp; Buns</option>
-                      <option>Laminated Pastry &amp; Croissants</option>
-                      <option>Flatbread, Pita &amp; Pizza Bases</option>
+                      <option>Commercial Brochures &amp; Flyers</option>
+                      <option>Books, Catalogs &amp; Publications</option>
+                      <option>Packaging &amp; Folding Cartons</option>
+                      <option>Custom &amp; Specialty Printing</option>
                     </select>
                   </div>
 
                   <div>
                     <label className="block text-[10px] font-mono-tech text-slate-400 uppercase mb-1.5">
-                      PLANNED DAILY OUTPUT (KG DOUGH)
+                      PLANNED PRODUCTION SCALE
                     </label>
                     <select
                       value={calcOutput}
                       onChange={(e) => setCalcOutput(e.target.value)}
                       className="w-full h-11 px-3 rounded bg-white text-[#0f172a] text-xs font-semibold"
                     >
-                      <option>200 – 400 kg / day</option>
-                      <option>400 – 800 kg / day</option>
-                      <option>800 – 2,000 kg / day</option>
-                      <option>2,500+ kg / day (Industrial)</option>
+                      <option>Small Print Shop</option>
+                      <option>Medium Commercial Scale</option>
+                      <option>High-Volume Industrial</option>
+                      <option>Custom Production Setup</option>
                     </select>
                   </div>
 
                   <div>
                     <label className="block text-[10px] font-mono-tech text-slate-400 uppercase mb-1.5">
-                      AVAILABLE FLOOR SPACE
+                      AVAILABLE WORKSPACE
                     </label>
                     <select
                       value={calcSpace}
                       onChange={(e) => setCalcSpace(e.target.value)}
                       className="w-full h-11 px-3 rounded bg-white text-[#0f172a] text-xs font-semibold"
                     >
-                      <option>1,000 – 1,800 sq ft</option>
-                      <option>1,800 – 3,500 sq ft</option>
-                      <option>3,500 – 7,000 sq ft</option>
-                      <option>7,000+ sq ft</option>
+                      <option>Compact Workshop</option>
+                      <option>Standard Pressroom Space</option>
+                      <option>Large Industrial Hall</option>
+                      <option>Planning / Not Finalized</option>
                     </select>
                   </div>
 
                   <div>
                     <label className="block text-[10px] font-mono-tech text-slate-400 uppercase mb-1.5">
-                      TARGET COMMISSIONING DATE
+                      TARGET LAUNCH TIMELINE
                     </label>
                     <select
                       value={calcDate}
                       onChange={(e) => setCalcDate(e.target.value)}
                       className="w-full h-11 px-3 rounded bg-white text-[#0f172a] text-xs font-semibold"
                     >
-                      <option>Urgent (30–45 Days)</option>
-                      <option>Standard (60–90 Days)</option>
-                      <option>Q3 / Q4 Greenfield Planning</option>
+                      <option>Immediate / Urgent</option>
+                      <option>Within 3 Months</option>
+                      <option>Future Planning (3–6+ Months)</option>
                     </select>
                   </div>
                 </div>
               </div>
 
-              {/* Right 5 Cols: Projected Specifications */}
+              {/* Right 5 Cols: Planning Summary */}
               <div className="lg:col-span-5">
                 <div className="bg-[#162235] rounded-xl p-6 border border-slate-700/80 space-y-5">
                   <div className="flex items-center justify-between">
                     <span className="text-[10.5px] font-mono-tech text-[#f59e0b] uppercase font-semibold">
-                      PROJECTED SPECIFICATIONS
+                      PLANNING SUMMARY
                     </span>
                     <span className="bg-[#d97706] text-white text-[9.5px] font-mono-tech font-bold px-2 py-0.5 rounded-xs">
-                      PRE-AUDIT
+                      OVERVIEW
                     </span>
                   </div>
 
                   <div className="grid grid-cols-2 gap-4">
                     <div>
                       <div className="text-[10px] font-mono-tech text-slate-400 uppercase">
-                        EST. 3-PHASE LOAD
+                        POWER SETUP
                       </div>
                       <div className="text-xl font-extrabold text-white mt-0.5">
                         {calcResult.load}
@@ -749,7 +749,7 @@ const StartBusinessPage = () => {
                     </div>
                     <div>
                       <div className="text-[10px] font-mono-tech text-slate-400 uppercase">
-                        CORE UNITS NEEDED
+                        EST. CONFIGURATION
                       </div>
                       <div className="text-xl font-extrabold text-white mt-0.5">
                         {calcResult.units}
@@ -757,7 +757,7 @@ const StartBusinessPage = () => {
                     </div>
                     <div>
                       <div className="text-[10px] font-mono-tech text-slate-400 uppercase">
-                        RECOMMENDED OVEN
+                        RECOMMENDED FOCUS
                       </div>
                       <div className="text-sm font-bold text-white mt-0.5">
                         {calcResult.oven}
@@ -765,7 +765,7 @@ const StartBusinessPage = () => {
                     </div>
                     <div>
                       <div className="text-[10px] font-mono-tech text-slate-400 uppercase">
-                        EST. MIXER BOWL
+                        BUILD PROFILE
                       </div>
                       <div className="text-sm font-bold text-white mt-0.5">
                         {calcResult.mixer}
@@ -776,7 +776,7 @@ const StartBusinessPage = () => {
                   <div className="bg-slate-800/80 rounded p-3 flex items-start gap-2 text-[11px] font-mono-tech text-slate-300">
                     <Info className="w-4 h-4 text-[#f59e0b] shrink-0 mt-0.5" />
                     <span>
-                      Based on 8-hour shift output standard. Values confirmed during technical CAD drafting.
+                      Exact machine specifications and electrical details are confirmed during direct consultation with our engineering team.
                     </span>
                   </div>
 
@@ -805,12 +805,12 @@ const StartBusinessPage = () => {
                   // ZERO-OBLIGATION CONSULTATION
                 </div>
                 <h2 className="text-3xl font-extrabold text-[#0f172a] mt-1 leading-tight">
-                  Request Your Free Bakery
+                  Request Your Free Printing
                   <br />
                   Business Advisory Call
                 </h2>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed mt-2">
-                  Connect directly with an ApexBake application engineer. We review your menu concept, product volumes, electrical hookups, and floor dimensions before advising on machinery.
+                  Connect directly with a National Engineering Works engineer. We review your printing applications, workspace setup, and production goals before advising on machinery.
                 </p>
               </div>
 
@@ -819,10 +819,10 @@ const StartBusinessPage = () => {
                   <Lock className="w-4 h-4 text-[#d97706] shrink-0 mt-1" />
                   <div>
                     <div className="text-xs font-extrabold text-[#0f172a]">
-                      Strict Mutual NDA Protected
+                      Confidential Consultation
                     </div>
                     <p className="text-xs text-slate-600 mt-0.5">
-                      Your secret recipes, proprietary formulations, and geographic launch territories remain 100% confidential.
+                      Your business plans, printing requirements, and project details are treated with full confidentiality.
                     </p>
                   </div>
                 </div>
@@ -834,7 +834,7 @@ const StartBusinessPage = () => {
                       Direct Technical Advisory
                     </div>
                     <p className="text-xs text-slate-600 mt-0.5">
-                      You talk directly with sizing engineers with real bakery plant experience—not commissioned retail salespeople.
+                      Speak directly with knowledgeable engineering staff experienced in industrial printing machinery.
                     </p>
                   </div>
                 </div>
@@ -843,10 +843,10 @@ const StartBusinessPage = () => {
                   <Clock className="w-4 h-4 text-[#d97706] shrink-0 mt-1" />
                   <div>
                     <div className="text-xs font-extrabold text-[#0f172a]">
-                      Rapid Initial Blueprinting
+                      Practical Setup Guidance
                     </div>
                     <p className="text-xs text-slate-600 mt-0.5">
-                      Complimentary preliminary 2D equipment placement layout generated within 72 hours of consultation.
+                      Helpful advice on pressroom spacing, sheetfed offset machine selection, and installation planning.
                     </p>
                   </div>
                 </div>
@@ -915,7 +915,7 @@ const StartBusinessPage = () => {
                         onChange={(e) =>
                           setIntakeForm({ ...intakeForm, customerName: e.target.value })
                         }
-                        placeholder="e.g. Marcus Vance"
+                        placeholder="e.g. Rajesh Sharma"
                         className="w-full h-10 px-3 rounded bg-[#eff5fc] border border-blue-100 text-xs focus:outline-none focus:border-[#d97706]"
                       />
                     </div>
@@ -930,7 +930,7 @@ const StartBusinessPage = () => {
                         onChange={(e) =>
                           setIntakeForm({ ...intakeForm, companyName: e.target.value })
                         }
-                        placeholder="e.g. Heritage Artisan Baking Co."
+                        placeholder="e.g. Modern Print Solutions"
                         className="w-full h-10 px-3 rounded bg-[#eff5fc] border border-blue-100 text-xs focus:outline-none focus:border-[#d97706]"
                       />
                     </div>
@@ -948,7 +948,7 @@ const StartBusinessPage = () => {
                         onChange={(e) =>
                           setIntakeForm({ ...intakeForm, email: e.target.value })
                         }
-                        placeholder="mvance@heritagebaking.com"
+                        placeholder="manager@printingpress.com"
                         className="w-full h-10 px-3 rounded bg-[#eff5fc] border border-blue-100 text-xs focus:outline-none focus:border-[#d97706]"
                       />
                     </div>
@@ -963,7 +963,7 @@ const StartBusinessPage = () => {
                         onChange={(e) =>
                           setIntakeForm({ ...intakeForm, phone: e.target.value })
                         }
-                        placeholder="+1 (312) 890-4412"
+                        placeholder="+91 98765 43210"
                         className="w-full h-10 px-3 rounded bg-[#eff5fc] border border-blue-100 text-xs focus:outline-none focus:border-[#d97706]"
                       />
                     </div>
@@ -981,7 +981,7 @@ const StartBusinessPage = () => {
                         onChange={(e) =>
                           setIntakeForm({ ...intakeForm, facilityLocation: e.target.value })
                         }
-                        placeholder="e.g. Austin, TX, United States"
+                        placeholder="e.g. City, Country"
                         className="w-full h-10 px-3 rounded bg-[#eff5fc] border border-blue-100 text-xs focus:outline-none focus:border-[#d97706]"
                       />
                     </div>
@@ -1002,7 +1002,7 @@ const StartBusinessPage = () => {
 
                   <div>
                     <label className="block text-xs font-bold text-[#0f172a] mb-1">
-                      Bakery Concept, Target Products &amp; Current Space Status
+                      Printing Business Concept, Target Jobs &amp; Workspace Status
                     </label>
                     <textarea
                       rows={3}
@@ -1010,7 +1010,7 @@ const StartBusinessPage = () => {
                       onChange={(e) =>
                         setIntakeForm({ ...intakeForm, message: e.target.value })
                       }
-                      placeholder="Describe your primary baked goods (e.g. baguettes, brioche buns, croissants), current facility stage (signed lease, looking for building), and any specific questions regarding 3-phase power or gas connections..."
+                      placeholder="Describe the primary print jobs you plan to handle (e.g. brochures, books, cartons), your current workspace status, and any questions about sheetfed offset printing machinery..."
                       className="w-full p-3 rounded bg-[#eff5fc] border border-blue-100 text-xs focus:outline-none focus:border-[#d97706]"
                     />
                   </div>
@@ -1024,7 +1024,7 @@ const StartBusinessPage = () => {
                       }
                       className="rounded border-slate-300 text-blue-600"
                     />
-                    <span>Apply ApexBake Standard Mutual Engineering NDA to this submission.</span>
+                    <span>Apply National Engineering Works confidentiality terms to this submission.</span>
                   </label>
 
                   <button
@@ -1041,7 +1041,7 @@ const StartBusinessPage = () => {
                   </button>
 
                   <div className="text-center text-[10px] font-mono-tech text-slate-500">
-                    Confidential transmission • No unsolicited marketing • Assigned to an ApexBake Application Engineer
+                    Confidential transmission • No unsolicited marketing • Assigned to a National Engineering Works Engineer
                   </div>
                 </form>
               </div>
@@ -1058,12 +1058,12 @@ const StartBusinessPage = () => {
               // CLARITY &amp; PROTOCOL
             </div>
             <h2 className="text-3xl font-extrabold text-[#0f172a] mt-1 leading-tight">
-              Frequently Asked Questions by New Bakery
+              Frequently Asked Questions by New Printing
               <br />
-              Entrepreneurs
+              Business Owners
             </h2>
             <p className="text-xs sm:text-sm text-slate-600 mt-1.5">
-              Common queries regarding electrical permits, machinery scaling, financing options, and industrial formulation adaptation.
+              Common queries regarding pressroom setup, machinery selection, installation guidance, and support from National Engineering Works.
             </p>
           </div>
 
@@ -1072,11 +1072,11 @@ const StartBusinessPage = () => {
               <div className="flex items-start gap-2.5">
                 <HelpCircle className="w-4 h-4 text-[#d97706] shrink-0 mt-0.5" />
                 <h3 className="text-sm font-extrabold text-[#0f172a]">
-                  What is the realistic minimum CapEx required to outfit a commercial bakery?
+                  How do I get started choosing machinery for a new printing business?
                 </h3>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed pl-6">
-                A standard artisanal wholesale startup (200-500 kg daily capacity) typically requires between $45,000 to $95,000 in heavy core equipment (heavy spiral mixer, retarder proofer chamber, and multi-deck hearth oven). Larger automated wholesale bun or bread lines with automatic dividers scale from $120,000 to $280,000. ApexBake offers modular purchasing paths so you only buy what you need for Year 1.
+                Begin by identifying your primary printing applications, target run sizes, and available workspace. Book a free consultation or send an enquiry, and our engineering team will guide you toward suitable sheetfed offset printing machinery for your stage.
               </p>
             </div>
 
@@ -1084,11 +1084,11 @@ const StartBusinessPage = () => {
               <div className="flex items-start gap-2.5">
                 <HelpCircle className="w-4 h-4 text-[#d97706] shrink-0 mt-0.5" />
                 <h3 className="text-sm font-extrabold text-[#0f172a]">
-                  Can our artisan or home recipes scale directly into ApexBake industrial spiral mixers?
+                  What printing applications can sheetfed offset printing machines handle?
                 </h3>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed pl-6">
-                Yes, but scaling requires mathematical hydration compensation. Because industrial spiral kneaders generate friction heat during high-speed gluten development, our bakery technologists convert your baker's percentages to use chilled jacketed water (3°C to 5°C) to maintain target dough temperature (24°C - 26°C) at final mix.
+                Sheetfed offset printing machines are widely used for commercial brochures, flyers, books, catalogs, corporate stationery, labels, and packaging cartons where consistent print quality and dependable sheet handling are essential.
               </p>
             </div>
 
@@ -1096,11 +1096,11 @@ const StartBusinessPage = () => {
               <div className="flex items-start gap-2.5">
                 <HelpCircle className="w-4 h-4 text-[#d97706] shrink-0 mt-0.5" />
                 <h3 className="text-sm font-extrabold text-[#0f172a]">
-                  Does ApexBake assist with municipal health, fire, and electrical permits?
+                  Does National Engineering Works provide pressroom layout and setup guidance?
                 </h3>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed pl-6">
-                Yes. We furnish certified submittal packages including full 2D AutoCAD equipment footprints, utility connection schedules (water, drainage, gas BTU ratings, and 3-phase 208V/380V/480V amp drawings), along with verified NSF and CE compliance sheets to hand directly to your city inspectors and mechanical engineers.
+                Yes. Our team can discuss general machine placement, workspace clearance, and electrical setup requirements so you can prepare your pressroom smoothly before machine delivery.
               </p>
             </div>
 
@@ -1108,11 +1108,11 @@ const StartBusinessPage = () => {
               <div className="flex items-start gap-2.5">
                 <HelpCircle className="w-4 h-4 text-[#d97706] shrink-0 mt-0.5" />
                 <h3 className="text-sm font-extrabold text-[#0f172a]">
-                  Are equipment leasing and staged payment milestones available?
+                  Are spare parts and technical support available after installation?
                 </h3>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed pl-6">
-                ApexBake partners with leading industrial food equipment financing groups to offer 24- to 60-month lease-to-own programs with deferred payment structures during facility construction. Standard machinery orders follow structured milestones: 30% upon engineering confirmation, 50% upon live dough FAT runoff, and 20% post-commissioning.
+                Yes. National Engineering Works supplies printing machine components and provides ongoing technical assistance to help keep your printing operations running reliably.
               </p>
             </div>
           </div>
@@ -1152,7 +1152,7 @@ const StartBusinessPage = () => {
             </div>
 
             <p className="text-xs text-slate-600 mb-5 leading-relaxed">
-              Speak directly with our senior bakery engineering team. We'll evaluate your recipes, production volume, and machinery requirements.
+              Speak directly with our printing machinery engineering team. We&apos;ll discuss your printing applications, workspace, and machinery requirements.
             </p>
 
             {sessionSuccess ? (

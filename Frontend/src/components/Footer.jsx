@@ -19,32 +19,32 @@ const Footer = () => {
               </div>
               <div>
                 <div className="text-white font-extrabold tracking-wider text-base leading-tight">
-                  APEXBAKE <span className="text-[#d97706]">• NEW</span>
+                  National Engineering Works <span className="text-[#d97706]">• NEW</span>
                 </div>
                 <div className="text-[10px] font-mono-tech text-slate-400 tracking-widest uppercase">
-                  HEAVY MACHINERY MANUFACTURING
+                  PRINTING MACHINERY MANUFACTURING
                 </div>
               </div>
             </div>
 
             <p className="text-slate-400 text-[13px] leading-relaxed">
-              Engineered durability, continuous high-throughput thermal processing, and robotic automated batch handling for commercial industrial bakeries globally.
+              Engineering reliable printing machinery with a focus on quality, precision, and industrial performance.
             </p>
 
             <div className="space-y-2.5 text-xs font-mono-tech text-slate-300">
               <div className="flex items-start gap-2.5">
                 <Mail className="w-4 h-4 text-[#d97706] shrink-0 mt-0.5" />
-                <span>rfq@apexbake-industrial.com</span>
+                <span>info@nationalengineeringworks.com</span>
               </div>
               <div className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-[#d97706] shrink-0 mt-0.5" />
                 <span>
-                  Advanced Production Plant: 4800 Industrial Parkway, Sector 9, Chicago, IL 60638
+                  National Engineering Works — Industrial Machinery Manufacturing Facility
                 </span>
               </div>
               <div className="flex items-start gap-2.5">
                 <ShieldCheck className="w-4 h-4 text-[#d97706] shrink-0 mt-0.5" />
-                <span>ASME Sec VIII, CE Marking, EHEDG Hygienic Compliant</span>
+                <span>Precision Engineering &amp; Industrial Quality Standards</span>
               </div>
             </div>
           </div>
@@ -59,32 +59,32 @@ const Footer = () => {
             <ul className="space-y-2.5 text-[13px] text-slate-400">
               <li>
                 <Link to="/products?category=Mixing+Machines" className="hover:text-white transition-colors">
-                  Continuous Mixing Units
+                  Sheetfed Offset Printing Machines
                 </Link>
               </li>
               <li>
                 <Link to="/products?category=Dough+Processing" className="hover:text-white transition-colors">
-                  Automated Dough Processing
+                  Printing Press Machinery
                 </Link>
               </li>
               <li>
                 <Link to="/products?category=Slicing+Systems" className="hover:text-white transition-colors">
-                  High-Speed Slicing Systems
+                  Sheet Handling &amp; Finishing Systems
                 </Link>
               </li>
               <li>
                 <Link to="/solutions/upgrade-scale" className="hover:text-white transition-colors">
-                  Multi-Deck Tunnel Ovens
+                  Production Upgrade Solutions
                 </Link>
               </li>
               <li>
                 <Link to="/products?category=Baking+Support" className="hover:text-white transition-colors">
-                  Precision Proofer Chambers
+                  Printing Machine Components
                 </Link>
               </li>
               <li>
                 <Link to="/solutions/find-machinery" className="hover:text-white transition-colors">
-                  Cooling Spiral Conveyors
+                  Customized Machinery Solutions
                 </Link>
               </li>
             </ul>
@@ -100,59 +100,59 @@ const Footer = () => {
             <ul className="space-y-2.5 text-[13px] text-slate-400">
               <li>
                 <Link to="/insights" className="hover:text-white transition-colors">
-                  CAD & BIM Models Download
+                  Technical Documentation
                 </Link>
               </li>
               <li>
                 <Link to="/insights" className="hover:text-white transition-colors">
-                  Plant Integration Blueprints
+                  Pressroom Planning Guides
                 </Link>
               </li>
               <li>
                 <Link to="/insights" className="hover:text-white transition-colors">
-                  Sanitary Cleaning SOPs
+                  Maintenance &amp; Care Guides
                 </Link>
               </li>
               <li>
                 <Link to="/solutions/start-your-business" className="hover:text-white transition-colors">
-                  Throughput Capacity Calculators
+                  Start Your Printing Business
                 </Link>
               </li>
               <li>
                 <Link to="/insights" className="hover:text-white transition-colors">
-                  Preventative Maintenance Logs
+                  Machine Inspection Resources
                 </Link>
               </li>
               <li>
                 <Link to="/contact" className="hover:text-white transition-colors">
-                  Custom Line Design Inquiry
+                  Custom Machinery Inquiry
                 </Link>
               </li>
             </ul>
           </div>
 
-          {/* Column 4: Global Hubs */}
+          {/* Column 4: Quick Links */}
           <div className="lg:col-span-2 space-y-4">
             <h4 className="text-white font-mono-tech text-sm font-semibold tracking-wider uppercase">
-              GLOBAL HUBS
+              COMPANY
             </h4>
             <div className="space-y-4 text-xs font-mono-tech">
               <div>
-                <div className="text-white font-semibold">North America HQ</div>
+                <div className="text-white font-semibold">Sales &amp; Enquiries</div>
                 <div className="text-slate-400 mt-0.5">
-                  Chicago, IL • +1 (800) 492-7325
+                  +91 98765 43210
                 </div>
               </div>
               <div>
-                <div className="text-white font-semibold">EMEA Regional Hub</div>
+                <div className="text-white font-semibold">Engineering Support</div>
                 <div className="text-slate-400 mt-0.5">
-                  Frankfurt, Germany • +49 69 900 120
+                  Technical Assistance &amp; Service
                 </div>
               </div>
               <div>
-                <div className="text-white font-semibold">APAC Logistics Center</div>
+                <div className="text-white font-semibold">Manufacturing Unit</div>
                 <div className="text-slate-400 mt-0.5">
-                  Singapore • +65 6712 8800
+                  National Engineering Works (NEW)
                 </div>
               </div>
             </div>
@@ -162,7 +162,7 @@ const Footer = () => {
         {/* Bottom Legal Bar */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
           <div>
-            © 2026 NEW – National Engineering Works & ApexBake Industrial Machinery Corporation. All engineering rights reserved.
+            © 2026 National Engineering Works (NEW). All rights reserved.
           </div>
           <div className="flex flex-wrap items-center gap-6 font-mono-tech">
             <Link to="/about" className="hover:text-slate-300 transition-colors">
@@ -172,7 +172,7 @@ const Footer = () => {
               Terms of Industrial Supply
             </Link>
             <Link to="/about" className="hover:text-slate-300 transition-colors">
-              Hygienic Certifications
+              Quality Standards
             </Link>
             <Link to="/products" className="hover:text-slate-300 transition-colors">
               Site Map

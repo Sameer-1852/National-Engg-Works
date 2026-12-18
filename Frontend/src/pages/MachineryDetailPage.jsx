@@ -135,22 +135,22 @@ const MachineryDetailPage = () => {
 
   const currentMachine = item || machinery[0] || {
     modelCode: "AB-SM250S",
-    machineryName: "SPIRAL MIXER (STAINLESS STEEL)",
-    detailTitle: "Industrial Spiral Mixer – Full Stainless Steel Series",
+    machineryName: "Sheetfed Offset Printing Machine",
+    detailTitle: "Sheetfed Offset Printing Machine",
     detailSubtitle:
-      "Engineered for high-volume commercial and industrial bakeries demanding non-stop 24/7 dough production with minimal dough friction and negligible temperature rise (≤ 1.2°C / batch).",
+      "Designed for professional printing operations, our sheetfed offset printing machinery focuses on precision, efficient sheet handling, and dependable production performance.",
     detailMainImage: "/images/detail-main.png",
     keySpecsGrid: [
-      { label: "DOUGH BATCH CAPACITY", value: "250", unit: "kg / batch", sub: "Max flour load: 150 kg" },
-      { label: "BOWL TOTAL VOLUME", value: "380", unit: "Liters", sub: "Heavy gauge SUS304" },
-      { label: "CYCLE MIXING TIME", value: "8 – 12", unit: "min", sub: "Two-speed automatic shift" },
-      { label: "NET MACHINE MASS", value: "1,280", unit: "kg", sub: "Solid cast-base dampener" },
+      { label: "MACHINE TYPE", value: "Offset", unit: "Sheetfed", sub: "Industrial printing press" },
+      { label: "CONSTRUCTION", value: "Heavy", unit: "Duty", sub: "Rigid structural frame" },
+      { label: "SHEET HANDLING", value: "Aligned", unit: "Feed", sub: "Precision registration" },
+      { label: "MANUFACTURER", value: "NEW", unit: "OEM", sub: "National Engineering Works" },
     ],
     featurePills: [
-      "FOOD-GRADE SUS304 BODY",
-      "DIGITAL TOUCHSCREEN PLC",
-      "DUAL TIMER AUTO SHIFT",
-      "HYDRAULIC BOWL LIFT OPTION",
+      "SHEETFED OFFSET PRINTING",
+      "PRECISION REGISTRATION",
+      "RIGID INDUSTRIAL FRAME",
+      "EFFICIENT SHEET HANDLING",
     ],
     specifications: [],
   };
@@ -330,7 +330,7 @@ const MachineryDetailPage = () => {
             ENGINEERING SPECIFICATION ARCHITECTURE
           </div>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0f172a] mt-1 mb-6">
-            Detailed Technical Information
+            Technical Specifications
           </h2>
 
           <div className="overflow-x-auto rounded-lg border border-slate-200 shadow-2xs">
@@ -376,15 +376,15 @@ const MachineryDetailPage = () => {
             <div className="lg:col-span-7 space-y-6">
               <div>
                 <div className="text-[11px] font-mono-tech text-[#334e68] uppercase tracking-widest font-semibold">
-                  THERMAL FRICTION MITIGATION
+                  ENGINEERING OVERVIEW
                 </div>
                 <h2 className="text-3xl font-extrabold text-[#0f172a] mt-1 leading-tight">
-                  Engineered For Non–Stop Kneading Without
+                  Engineered For Precision, Stability &amp;
                   <br />
-                  Dough Overheating
+                  Dependable Printing
                 </h2>
                 <p className="text-slate-600 text-sm leading-relaxed mt-3">
-                  The {currentMachine.modelCode} addresses the central failure point of high-capacity commercial bakeries: gluten destruction through thermal runaway. Featuring an engineered three-curve spiral arm profile calibrated to the parabolic inner contour of the 380L bowl, dough is rolled smoothly upwards through the mixing zone without shear compaction.
+                  Designed for professional printing operations, our {currentMachine.modelCode} printing machinery focuses on precision, efficient sheet handling, and dependable production performance. Built with a rigid industrial structure and carefully aligned mechanical assemblies to support consistent print quality.
                 </p>
               </div>
 
@@ -392,57 +392,57 @@ const MachineryDetailPage = () => {
                 <div className="bg-[#eef4fc] rounded-xl p-5 border border-blue-100">
                   <div className="flex items-center gap-2 text-sm font-extrabold text-[#0f172a]">
                     <Gauge className="w-4 h-4 text-[#334e68]" />
-                    <span>Dual–Speed Transition</span>
+                    <span>Smooth Sheet Feeding</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed mt-2">
-                    Automatic smooth ramping from slow incorporation (105 RPM spiral / 12 RPM bowl) to high-speed development (210 RPM spiral / 24 RPM bowl) under digital timing loops.
+                    Carefully engineered sheet feeding and alignment mechanisms help maintain steady, accurate sheet transfer during every print run.
                   </p>
                 </div>
 
                 <div className="bg-[#eef4fc] rounded-xl p-5 border border-blue-100">
                   <div className="flex items-center gap-2 text-sm font-extrabold text-[#0f172a]">
                     <Droplets className="w-4 h-4 text-[#334e68]" />
-                    <span>Automated Dosing Ready</span>
+                    <span>Consistent Ink Distribution</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed mt-2">
-                    Integrated dust hood features a top pneumatic inlet port designed for direct connection to industrial automated water and liquid yeast dosing silos.
+                    Balanced roller geometry and precision cylinder contact support uniform coverage and clean impression quality across sheets.
                   </p>
                 </div>
 
                 <div className="bg-[#eef4fc] rounded-xl p-5 border border-blue-100">
                   <div className="flex items-center gap-2 text-sm font-extrabold text-[#0f172a]">
                     <Shield className="w-4 h-4 text-[#334e68]" />
-                    <span>Hermetic Bearing Seals</span>
+                    <span>Durable Mechanical Build</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed mt-2">
-                    Machined SKF dual tapered bearings sealed with food-grade fluorosilicone o-rings prevent fine flour ingress and eliminate lubricant cross-contamination entirely.
+                    Precision-machined bearings, gears, and hardened components engineered for reliable, long-term commercial pressroom service.
                   </p>
                 </div>
 
                 <div className="bg-[#eef4fc] rounded-xl p-5 border border-blue-100">
                   <div className="flex items-center gap-2 text-sm font-extrabold text-[#0f172a]">
                     <Volume2 className="w-4 h-4 text-[#334e68]" />
-                    <span>Silent Belt Transmission</span>
+                    <span>Stable Drive Transmission</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed mt-2">
-                    Multi-groove Poly-V heavy tension industrial drive belts deliver silent 68 dB operation, dampening sudden torque spikes caused by frozen butter or cold dough additions.
+                    Industrial drive transmission designed for smooth motion, low vibration, and dependable operation throughout daily shifts.
                   </p>
                 </div>
               </div>
             </div>
 
-            {/* Right 5 Columns: Dark Navy Certified Industrial Applications Card */}
+            {/* Right 5 Columns: Dark Navy Industrial Applications Card */}
             <div className="lg:col-span-5">
               <div className="bg-[#0d1829] text-white rounded-xl p-7 shadow-xl border border-slate-800 space-y-5">
                 <div>
                   <div className="text-[10.5px] font-mono-tech text-[#f59e0b] uppercase tracking-widest font-semibold">
-                    • PRODUCTION LINE COMPATIBILITY
+                    • PRINTING APPLICATIONS
                   </div>
                   <h3 className="text-xl font-extrabold text-white mt-1">
-                    Certified Industrial Applications
+                    Industrial Printing Applications
                   </h3>
                   <p className="text-xs text-slate-400 leading-relaxed mt-1.5">
-                    Validated across high-throughput commercial processing lines supplying supermarkets, QSR chains, and cold-chain frozen distribution networks:
+                    Well suited for commercial printing presses and industrial production facilities serving diverse printing requirements:
                   </p>
                 </div>
 
@@ -450,9 +450,9 @@ const MachineryDetailPage = () => {
                   <div className="flex items-start gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
                     <div>
-                      <div className="font-bold text-white">Artisan Baguettes &amp; Sourdough</div>
+                      <div className="font-bold text-white">Commercial Brochures &amp; Flyers</div>
                       <div className="text-slate-400 mt-0.5">
-                        Gentle stretching maintains open alveoli crumb structure at up to 78% hydration.
+                        Crisp, reliable sheetfed offset printing for everyday commercial marketing and business materials.
                       </div>
                     </div>
                   </div>
@@ -460,9 +460,9 @@ const MachineryDetailPage = () => {
                   <div className="flex items-start gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
                     <div>
-                      <div className="font-bold text-white">High-Speed Pan Loaves &amp; Toast Bread</div>
+                      <div className="font-bold text-white">Books &amp; Publications</div>
                       <div className="text-slate-400 mt-0.5">
-                        Rapid gluten network development for tight, uniform slice density and shelf freshness.
+                        Consistent impression quality and efficient sheet handling for catalogs, booklets, and publications.
                       </div>
                     </div>
                   </div>
@@ -470,9 +470,9 @@ const MachineryDetailPage = () => {
                   <div className="flex items-start gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
                     <div>
-                      <div className="font-bold text-white">Croissant &amp; Laminated Pastry Blocks</div>
+                      <div className="font-bold text-white">Packaging &amp; Cartons</div>
                       <div className="text-slate-400 mt-0.5">
-                        Uniform mixing prevents premature gluten tightening prior to the sheeting lamination stage.
+                        Dependable sheet registration supporting folding cartons and printed paperboard packaging.
                       </div>
                     </div>
                   </div>
@@ -480,9 +480,9 @@ const MachineryDetailPage = () => {
                   <div className="flex items-start gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
                     <div>
-                      <div className="font-bold text-white">Industrial Pizza Bases &amp; Flatbreads</div>
+                      <div className="font-bold text-white">Corporate Stationery &amp; Forms</div>
                       <div className="text-slate-400 mt-0.5">
-                        High-torque capability effortlessly kneads stiff, low-water dough formulations without motor stall.
+                        Accurate alignment and smooth delivery for letterheads, manuals, and general office print runs.
                       </div>
                     </div>
                   </div>
@@ -490,18 +490,18 @@ const MachineryDetailPage = () => {
                   <div className="flex items-start gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
                     <div>
-                      <div className="font-bold text-white">Par-Baked &amp; Blast Frozen Dough</div>
+                      <div className="font-bold text-white">Labels &amp; Specialty Paper</div>
                       <div className="text-slate-400 mt-0.5">
-                        Strict cell temperature control ensures stable shelf life and reliable bake-off lift after thaw.
+                        Versatile press performance for paper label printing and customized commercial print jobs.
                       </div>
                     </div>
                   </div>
                 </div>
 
                 <div className="pt-4 border-t border-slate-800 flex items-center justify-between text-[10px] font-mono-tech">
-                  <span className="text-slate-400">PLANT AUDIT COMPLIANT:</span>
+                  <span className="text-slate-400">QUALITY STANDARD:</span>
                   <span className="text-[#f59e0b] font-semibold">
-                    FDA 21 CFR • CE MD 2006/42/EC
+                    NATIONAL ENGINEERING WORKS QA
                   </span>
                 </div>
               </div>
@@ -531,14 +531,14 @@ const MachineryDetailPage = () => {
                   <ArrowLeftRight className="w-5 h-5 text-[#334e68]" />
                 </div>
                 <h3 className="text-sm font-extrabold text-[#0f172a]">
-                  Two–Speed Bidirectional Drive
+                  Precision Cylinder Alignment
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed mt-2">
-                  Independent motor controls allow bowl reverse rotation during slow kneading, ensuring zero dead spots and homogenous dispersion of micro-ingredients.
+                  Accurately machined and aligned cylinders support uniform impression pressure and consistent registration across every printed sheet.
                 </p>
               </div>
               <div className="mt-4 pt-3 border-t border-slate-100 text-[10.5px] font-mono-tech text-[#334e68] font-semibold">
-                Reversible Bowl: ±12 / ±24 RPM
+                Consistent Print Quality
               </div>
             </div>
 
@@ -548,14 +548,14 @@ const MachineryDetailPage = () => {
                   <Minimize2 className="w-5 h-5 text-[#334e68]" />
                 </div>
                 <h3 className="text-sm font-extrabold text-[#0f172a]">
-                  Ergonomic Hydraulic Bowl Clamp
+                  Rigid Structural Chassis
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed mt-2">
-                  Optional quick-release hydraulic locking clamps secure mobile bowls firmly to the heavy vibration-dampening machine chassis during vigorous high-load mixing.
+                  Heavy-duty structural framing absorbs operational vibration to protect moving assemblies and maintain stable press accuracy.
                 </p>
               </div>
               <div className="mt-4 pt-3 border-t border-slate-100 text-[10.5px] font-mono-tech text-[#334e68] font-semibold">
-                Clamping Force: 2,400 kgf
+                Industrial-Grade Build
               </div>
             </div>
 
@@ -565,14 +565,14 @@ const MachineryDetailPage = () => {
                   <Volume2 className="w-5 h-5 text-[#334e68]" />
                 </div>
                 <h3 className="text-sm font-extrabold text-[#0f172a]">
-                  Heavy–Duty Poly–V Belt Drive
+                  Smooth Drive System
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed mt-2">
-                  Eliminates high-maintenance oil gearboxes. Engineered belt system absorbs abrupt load shocks while maintaining quiet operator floor conditions below 70 dB.
+                  Dependable gear and drive transmission engineered for quiet, steady motion and straightforward routine maintenance access.
                 </p>
               </div>
               <div className="mt-4 pt-3 border-t border-slate-100 text-[10.5px] font-mono-tech text-[#334e68] font-semibold">
-                Service Interval: 12,000 Hours
+                Low-Maintenance Design
               </div>
             </div>
 
@@ -582,14 +582,14 @@ const MachineryDetailPage = () => {
                   <Cpu className="w-5 h-5 text-[#334e68]" />
                 </div>
                 <h3 className="text-sm font-extrabold text-[#0f172a]">
-                  IP65 Washdown Electrical Box
+                  Protected Electrical Controls
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed mt-2">
-                  Stainless control console and power housing rated for daily high-pressure chemical washdowns (CIP protocol), safeguarding delicate logic boards against steam and moisture.
+                  Enclosed industrial control panel engineered for operator convenience, electrical safety, and reliable everyday pressroom use.
                 </p>
               </div>
               <div className="mt-4 pt-3 border-t border-slate-100 text-[10.5px] font-mono-tech text-[#334e68] font-semibold">
-                NEMA 4X / IP65 Certified
+                Operator-Friendly Panel
               </div>
             </div>
           </div>
@@ -612,36 +612,36 @@ const MachineryDetailPage = () => {
                   Machinery Quotation
                 </h2>
                 <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                  Receive engineering CAD drawings, plant footprint recommendations, unit price breaks, and freight schedules directly from ApexBake mechanical engineers within 24 business hours.
+                  Connect with National Engineering Works to request product pricing, technical details, and machinery recommendations directly from our engineering team.
                 </p>
 
                 <div className="space-y-3 pt-2 text-xs text-slate-200">
                   <div className="flex items-center gap-3">
                     <Clock className="w-4 h-4 text-[#f59e0b] shrink-0" />
-                    <span>Guaranteed 24-Hour Bid Pack Response</span>
+                    <span>Prompt Engineering Desk Response</span>
                   </div>
                   <div className="flex items-center gap-3">
                     <Wrench className="w-4 h-4 text-[#f59e0b] shrink-0" />
-                    <span>Custom Hopper &amp; Voltage Customization Available</span>
+                    <span>Customized Machinery Solutions Available</span>
                   </div>
                   <div className="flex items-center gap-3">
                     <Send className="w-4 h-4 text-[#f59e0b] shrink-0" />
-                    <span>Direct Export to Over 85 Countries</span>
+                    <span>Direct Manufacturer Support &amp; Guidance</span>
                   </div>
                 </div>
               </div>
 
               <div className="mt-8 pt-6 border-t border-slate-800 space-y-3">
                 <div className="text-[10.5px] font-mono-tech text-slate-400 uppercase">
-                  URGENT LINE INTEGRATION OR SPARES?
+                  DIRECT ENQUIRIES OR SPARE PARTS?
                 </div>
                 <div className="flex items-center justify-between text-xs font-mono-tech">
-                  <span className="text-slate-300">Americas Desk:</span>
-                  <span className="text-[#f59e0b] font-bold">+1 (800) 555-BAKE</span>
+                  <span className="text-slate-300">Sales Desk:</span>
+                  <span className="text-[#f59e0b] font-bold">+91 98765 43210</span>
                 </div>
                 <div className="flex items-center justify-between text-xs font-mono-tech">
-                  <span className="text-slate-300">Europe Desk:</span>
-                  <span className="text-[#f59e0b] font-bold">+44 20 7946 0912</span>
+                  <span className="text-slate-300">Email:</span>
+                  <span className="text-[#f59e0b] font-bold">info@nationalengineeringworks.com</span>
                 </div>
                 <a
                   href="https://wa.me/13125552253"
@@ -670,13 +670,13 @@ const MachineryDetailPage = () => {
                       onChange={(e) =>
                         setRfqForm({ ...rfqForm, customerName: e.target.value })
                       }
-                      placeholder="e.g. Marcus Vance, Plant Operations Dir."
+                      placeholder="e.g. Rajesh Sharma, Operations Manager"
                       className="w-full h-10 px-3 rounded border border-slate-200 text-xs focus:outline-none focus:border-[#d97706]"
                     />
                   </div>
                   <div>
                     <label className="block text-xs font-bold text-[#0f172a] mb-1">
-                      Bakery Facility / Company Name *
+                      Printing Press / Company Name *
                     </label>
                     <input
                       type="text"
@@ -685,7 +685,7 @@ const MachineryDetailPage = () => {
                       onChange={(e) =>
                         setRfqForm({ ...rfqForm, companyName: e.target.value })
                       }
-                      placeholder="e.g. Continental Baking Group LLC"
+                      placeholder="e.g. Modern Print Solutions"
                       className="w-full h-10 px-3 rounded border border-slate-200 text-xs focus:outline-none focus:border-[#d97706]"
                     />
                   </div>
@@ -701,7 +701,7 @@ const MachineryDetailPage = () => {
                       required
                       value={rfqForm.email}
                       onChange={(e) => setRfqForm({ ...rfqForm, email: e.target.value })}
-                      placeholder="m.vance@continentalbakery.com"
+                      placeholder="manager@printingpress.com"
                       className="w-full h-10 px-3 rounded border border-slate-200 text-xs focus:outline-none focus:border-[#d97706]"
                     />
                   </div>
@@ -714,7 +714,7 @@ const MachineryDetailPage = () => {
                       required
                       value={rfqForm.phone}
                       onChange={(e) => setRfqForm({ ...rfqForm, phone: e.target.value })}
-                      placeholder="+1 (312) 555-0188"
+                      placeholder="+91 98765 43210"
                       className="w-full h-10 px-3 rounded border border-slate-200 text-xs focus:outline-none focus:border-[#d97706]"
                     />
                   </div>
@@ -754,13 +754,13 @@ const MachineryDetailPage = () => {
 
                 <div>
                   <label className="block text-xs font-bold text-[#0f172a] mb-1">
-                    Target Daily Dough Volume &amp; Plant Electrical Notes
+                    Printing Requirements &amp; Facility Notes
                   </label>
                   <textarea
                     rows={3}
                     value={rfqForm.message}
                     onChange={(e) => setRfqForm({ ...rfqForm, message: e.target.value })}
-                    placeholder="Please specify your target loaves per hour, dough types (e.g. ciabatta, tin loaf), factory electrical voltage (e.g. 480V 60Hz), or if an automated bowl tipper elevator is required..."
+                    placeholder="Please share details about your printing applications, pressroom workspace, electrical setup, or specific machinery questions..."
                     className="w-full p-3 rounded border border-slate-200 text-xs focus:outline-none focus:border-[#d97706]"
                   />
                 </div>
@@ -775,7 +775,7 @@ const MachineryDetailPage = () => {
                       }
                       className="mt-0.5 rounded border-slate-300 text-blue-600"
                     />
-                    <span>Include 2D/3D BIM layout files in the bid packet</span>
+                    <span>Include technical brochure and layout notes with my quotation</span>
                   </label>
 
                   <button
@@ -790,7 +790,7 @@ const MachineryDetailPage = () => {
                 </div>
 
                 <div className="text-[10px] font-mono-tech text-slate-400 pt-2">
-                  * Non-disclosure agreement (NDA) honored automatically for all proprietary flour batch formulations.
+                  * All client enquiries and project specifications are handled confidentially by National Engineering Works.
                 </div>
               </form>
             </div>
@@ -815,7 +815,7 @@ const MachineryDetailPage = () => {
               to="/products"
               className="inline-flex items-center gap-1.5 text-xs font-mono-tech font-bold text-[#334e68] hover:text-[#d97706]"
             >
-              <span>View All 42 Production Line Units</span>
+              <span>View All Our Products</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
@@ -827,19 +827,19 @@ const MachineryDetailPage = () => {
                 <div className="relative h-52 bg-slate-100">
                   <img
                     src="/images/detail-comp-1.png"
-                    alt="Automated Reversible Dough Sheeter"
+                    alt="Printing Press Machinery"
                     className="w-full h-full object-cover"
                   />
                 </div>
                 <div className="p-6 pb-4">
                   <div className="text-[10.5px] font-mono-tech text-[#334e68] uppercase font-semibold">
-                    POST-MIXING FORMATION
+                    PRESS MACHINERY
                   </div>
                   <h3 className="text-lg font-extrabold text-[#0f172a] mt-1">
-                    Automated Reversible Dough Sheeter
+                    Printing Press Machinery
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed mt-2">
-                    Micro-adjustable stainless steel rollers for laminating laminated pastry blocks, yeast doughs, and thin bakery sheets.
+                    Precision-engineered press equipment designed for dependable commercial printing and consistent output.
                   </p>
                 </div>
               </div>
@@ -848,7 +848,7 @@ const MachineryDetailPage = () => {
                   to="/products/AB-DS650"
                   className="text-xs font-bold text-[#334e68] hover:text-[#d97706] inline-flex items-center gap-1"
                 >
-                  <span>View Product &gt;</span>
+                  <span>View Machine Details &gt;</span>
                 </Link>
               </div>
             </div>
@@ -859,19 +859,19 @@ const MachineryDetailPage = () => {
                 <div className="relative h-52 bg-slate-100">
                   <img
                     src="/images/detail-comp-2.png"
-                    alt="Precision Climate Industrial Proofer"
+                    alt="Printing Machine Components"
                     className="w-full h-full object-cover"
                   />
                 </div>
                 <div className="p-6 pb-4">
                   <div className="text-[10.5px] font-mono-tech text-[#334e68] uppercase font-semibold">
-                    FERMENTATION &amp; PROOFING
+                    COMPONENTS &amp; PARTS
                   </div>
                   <h3 className="text-lg font-extrabold text-[#0f172a] mt-1">
-                    Precision Climate Industrial Proofer
+                    Printing Machine Components
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed mt-2">
-                    Steam-injected micro-climate air control system regulating humidity (±2% RH) and thermal staging for uniform proofing.
+                    Durable rollers, cylinders, gears, and precision-machined spare parts built for long-lasting press performance.
                   </p>
                 </div>
               </div>
@@ -880,7 +880,7 @@ const MachineryDetailPage = () => {
                   to="/products/AB-PF24"
                   className="text-xs font-bold text-[#334e68] hover:text-[#d97706] inline-flex items-center gap-1"
                 >
-                  <span>View Product &gt;</span>
+                  <span>View Machine Details &gt;</span>
                 </Link>
               </div>
             </div>
@@ -891,19 +891,19 @@ const MachineryDetailPage = () => {
                 <div className="relative h-52 bg-slate-100">
                   <img
                     src="/images/detail-comp-3.png"
-                    alt="Continuous High-Speed Bread Slicer"
+                    alt="Customized Machinery Solutions"
                     className="w-full h-full object-cover"
                   />
                 </div>
                 <div className="p-6 pb-4">
                   <div className="text-[10.5px] font-mono-tech text-[#334e68] uppercase font-semibold">
-                    FINAL PACKAGING &amp; FINISHING
+                    CUSTOM ENGINEERING
                   </div>
                   <h3 className="text-lg font-extrabold text-[#0f172a] mt-1">
-                    Continuous High–Speed Bread Slicer
+                    Customized Machinery Solutions
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed mt-2">
-                    Teflon-coated harmonic blades capable of slicing warm artisan sandwich loaves with zero tearing, crumbing, or compression.
+                    Tailored industrial printing machinery configurations and pressroom support engineered to match your requirements.
                   </p>
                 </div>
               </div>
@@ -912,7 +912,7 @@ const MachineryDetailPage = () => {
                   to="/products/AB-BS450"
                   className="text-xs font-bold text-[#334e68] hover:text-[#d97706] inline-flex items-center gap-1"
                 >
-                  <span>View Product &gt;</span>
+                  <span>View Machine Details &gt;</span>
                 </Link>
               </div>
             </div>
@@ -976,7 +976,7 @@ const MachineryDetailPage = () => {
                     {isCallActive ? "Call Active & Connecting" : "Company Contact Hotline"}
                   </h3>
                   <p className="text-[11px] font-mono-tech text-slate-400">
-                    National Engineering Works (ApexBake)
+                    National Engineering Works (NEW)
                   </p>
                 </div>
               </div>

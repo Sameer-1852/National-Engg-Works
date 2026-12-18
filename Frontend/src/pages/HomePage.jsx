@@ -41,15 +41,15 @@ const HomePage = () => {
     customerName: "",
     email: "",
     companyName: "",
-    machineryModel: "Spiral Mixers (250kg / 120kg)",
+    machineryModel: "Sheetfed Offset Printing Machines",
     message: "",
   });
   const [submitting, setSubmitting] = useState(false);
 
   // Mobile RFQ Form State (Matching Screenshot)
-  const [mobileCapacity, setMobileCapacity] = useState("< 1,000 kg/h");
-  const [mobileCategory, setMobileCategory] = useState("Heavy Spiral & Tilting Mixers");
-  const [mobilePhone, setMobilePhone] = useState("+1 (555) 019-2834");
+  const [mobileCapacity, setMobileCapacity] = useState("Small Scale");
+  const [mobileCategory, setMobileCategory] = useState("Sheetfed Offset Printing Machines");
+  const [mobilePhone, setMobilePhone] = useState("+91 98765 43210");
   const [mobileSubmitting, setMobileSubmitting] = useState(false);
   const [mobileUnitsTab, setMobileUnitsTab] = useState("ALL");
 
@@ -75,7 +75,7 @@ const HomePage = () => {
         customerName: "",
         email: "",
         companyName: "",
-        machineryModel: "Spiral Mixers (250kg / 120kg)",
+        machineryModel: "Sheetfed Offset Printing Machines",
         message: "",
       });
     } catch (err) {
@@ -122,22 +122,22 @@ const HomePage = () => {
           <div className="flex flex-wrap items-center gap-2 mb-3">
             <span className="inline-flex items-center gap-1.5 bg-[#dbeafe] text-[#1e40af] border border-blue-200 text-[10.5px] font-mono-tech font-extrabold px-2.5 py-1 rounded">
               <Sparkles className="w-3 h-3 text-[#d97706]" />
-              <span>SERIES 1988 • INDUSTRIAL GRADE</span>
+              <span>NATIONAL ENGINEERING WORKS • NEW</span>
             </span>
             <span className="inline-flex items-center bg-[#ffedd5] text-[#9a3412] text-[10.5px] font-mono-tech font-extrabold px-2.5 py-1 rounded">
-              APEXBAKE OEM
+              PRINTING MACHINERY
             </span>
           </div>
 
           {/* Big Bold Headline */}
           <h1 className="text-[27px] font-extrabold text-[#0f172a] leading-[1.18] tracking-tight">
-            Powering Industrial Baking{" "}
-            <span className="text-[#d97706]">Since 1988</span>
+            Engineering Excellence in{" "}
+            <span className="text-[#d97706]">Printing Technology</span>
           </h1>
 
           {/* Description */}
           <p className="text-slate-600 text-[12.5px] leading-relaxed mt-2.5">
-            High-throughput dough processors, precision spiral mixers, and automated plant lines built with cast-iron resonance and EHEDG sanitary standards.
+            Delivering Precision-Engineered Sheetfed Offset Printing Machinery for Modern Printing Businesses.
           </p>
 
           {/* Hero Action Buttons */}
@@ -164,21 +164,21 @@ const HomePage = () => {
           {/* Stats Bar */}
           <div className="mt-4 bg-white rounded-lg border border-slate-200 shadow-2xs py-3 px-2 grid grid-cols-3 divide-x divide-slate-200 text-center">
             <div className="px-1">
-              <div className="text-lg font-black text-[#0f172a]">36+</div>
+              <div className="text-lg font-black text-[#0f172a]">NEW</div>
               <div className="text-[9px] font-mono-tech text-slate-500 uppercase font-bold tracking-wider mt-0.5">
-                YEARS OEM
+                OEM FACTORY
               </div>
             </div>
             <div className="px-1">
-              <div className="text-lg font-black text-[#0f172a]">45+</div>
+              <div className="text-lg font-black text-[#0f172a]">OFFSET</div>
               <div className="text-[9px] font-mono-tech text-slate-500 uppercase font-bold tracking-wider mt-0.5">
-                COUNTRIES
+                SHEETFED PRESS
               </div>
             </div>
             <div className="px-1">
-              <div className="text-lg font-black text-[#0f172a]">1.2K+</div>
+              <div className="text-lg font-black text-[#0f172a]">QUALITY</div>
               <div className="text-[9px] font-mono-tech text-slate-500 uppercase font-bold tracking-wider mt-0.5">
-                LINES BUILT
+                INDUSTRIAL GRADE
               </div>
             </div>
           </div>
@@ -197,77 +197,77 @@ const HomePage = () => {
           </div>
 
           <div className="space-y-3.5">
-            {/* Card 1: Start Bakery Business */}
+            {/* Card 1: Start Your Printing Business */}
             <div className="bg-white rounded-xl p-4 border border-slate-200 shadow-2xs">
               <div className="flex items-center justify-between">
                 <div className="w-9 h-9 rounded-lg bg-[#e0e7ff] text-[#3730a3] flex items-center justify-center">
                   <Factory className="w-4 h-4" />
                 </div>
                 <span className="bg-[#e0e7ff] text-[#3730a3] text-[9.5px] font-mono-tech font-bold px-2 py-0.5 rounded">
-                  STARTUP / GREENFIELD
+                  NEW SETUP
                 </span>
               </div>
               <h3 className="text-sm font-extrabold text-[#0f172a] mt-2.5">
-                Start Bakery Business
+                Start Your Printing Business
               </h3>
               <p className="text-[11.5px] text-slate-600 leading-relaxed mt-1">
-                Turnkey machinery bundles, modular layout blueprints, and daily output estimations (100 to 5,000 kg).
+                Reliable sheetfed offset printing machinery and practical setup guidance for launching a dependable new printing operation.
               </p>
               <Link
                 to="/solutions/start-your-business"
                 className="inline-flex items-center gap-1 text-[10.5px] font-mono-tech font-bold text-[#d97706] hover:text-[#b45309] mt-3 uppercase"
               >
-                <span>EXPLORE GREENFIELD SUITES</span>
+                <span>EXPLORE STARTUP SOLUTIONS</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </Link>
             </div>
 
-            {/* Card 2: Find Your Exact Machinery */}
+            {/* Card 2: Find the Right Printing Machinery */}
             <div className="bg-white rounded-xl p-4 border border-slate-200 shadow-2xs">
               <div className="flex items-center justify-between">
                 <div className="w-9 h-9 rounded-lg bg-[#e0e7ff] text-[#3730a3] flex items-center justify-center">
                   <Sliders className="w-4 h-4" />
                 </div>
                 <span className="bg-[#ffedd5] text-[#9a3412] text-[9.5px] font-mono-tech font-bold px-2 py-0.5 rounded">
-                  Direct App Sizing
+                  Press Selection
                 </span>
               </div>
               <h3 className="text-sm font-extrabold text-[#0f172a] mt-2.5">
-                Find Your Exact Machinery
+                Find the Right Printing Machinery
               </h3>
               <p className="text-[11.5px] text-slate-600 leading-relaxed mt-1">
-                Filter by dough hydration percentage (45%-85%), planetary torque requirements, and hourly throughput metrics.
+                Explore printing press machinery matched to your production workflow, sheet handling needs, and commercial printing goals.
               </p>
               <Link
                 to="/solutions/find-machinery"
                 className="inline-flex items-center gap-1 text-[10.5px] font-mono-tech font-bold text-[#d97706] hover:text-[#b45309] mt-3 uppercase"
               >
-                <span>OPEN SPEC CONSULTATOR</span>
+                <span>EXPLORE MACHINERY</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </Link>
             </div>
 
-            {/* Card 3: Upgrade & Plant Scale-Up */}
+            {/* Card 3: Upgrade & Scale Your Production */}
             <div className="bg-white rounded-xl p-4 border border-slate-200 shadow-2xs">
               <div className="flex items-center justify-between">
                 <div className="w-9 h-9 rounded-lg bg-[#e0e7ff] text-[#3730a3] flex items-center justify-center">
                   <Gauge className="w-4 h-4" />
                 </div>
                 <span className="bg-[#e0e7ff] text-[#3730a3] text-[9.5px] font-mono-tech font-bold px-2 py-0.5 rounded">
-                  Capacity: 1.5T+/Day
+                  Scale &amp; Upgrade
                 </span>
               </div>
               <h3 className="text-sm font-extrabold text-[#0f172a] mt-2.5">
-                Upgrade &amp; Plant Scale-Up
+                Upgrade &amp; Scale Your Production
               </h3>
               <p className="text-[11.5px] text-slate-600 leading-relaxed mt-1">
-                Eliminate mixing and slicing line bottlenecks with drop-in continuous automation modules and retrofits.
+                Improve pressroom productivity with upgraded printing press machinery, reliable components, and customized engineering solutions.
               </p>
               <Link
                 to="/solutions/upgrade-scale"
                 className="inline-flex items-center gap-1 text-[10.5px] font-mono-tech font-bold text-[#d97706] hover:text-[#b45309] mt-3 uppercase"
               >
-                <span>AUDIT LINE BOTTLENECKS</span>
+                <span>EXPLORE UPGRADE SOLUTIONS</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </Link>
             </div>
@@ -302,63 +302,63 @@ const HomePage = () => {
                   : "text-slate-600 hover:text-slate-900"
                   }`}
               >
-                MIXING
+                OFFSET
               </button>
             </div>
           </div>
 
           <div className="space-y-5">
-            {/* Unit 1: Industrial Dual-Drive Spiral Mixer */}
+            {/* Unit 1: Sheetfed Offset Printing Machine */}
             <div className="bg-white rounded-xl overflow-hidden border border-slate-200 shadow-2xs">
               <div className="relative h-48 bg-slate-100">
                 <img
                   src="/images/cat-sm250s.png"
-                  alt="Industrial Dual-Drive Spiral Mixer"
+                  alt="Sheetfed Offset Printing Machine"
                   className="w-full h-full object-cover"
                 />
                 <span className="absolute top-2.5 left-2.5 bg-[#0d1829] text-white text-[9.5px] font-mono-tech font-bold px-2 py-0.5 rounded">
                   AB-SM250S
                 </span>
                 <span className="absolute top-2.5 right-2.5 bg-amber-100 text-amber-900 border border-amber-300 text-[9.5px] font-mono-tech font-bold px-2 py-0.5 rounded">
-                  250 KG BATCH
+                  OFFSET PRESS
                 </span>
               </div>
               <div className="p-4">
                 <div className="flex items-start justify-between gap-2">
                   <h3 className="text-sm font-black text-[#0f172a] leading-tight">
-                    Industrial Dual-Drive Spiral Mixer
+                    Sheetfed Offset Printing Machine
                   </h3>
                   <span className="text-[10px] font-mono-tech text-blue-700 font-extrabold uppercase shrink-0">
-                    SUS304
+                    PRECISION
                   </span>
                 </div>
                 <p className="text-xs text-slate-600 mt-1 leading-relaxed">
-                  Dual motor independent drive for spiral arm and bowl with reverse jog for artisan hydration doughs.
+                  Designed for professional printing operations with a focus on precision, efficient sheet handling, and dependable production performance.
                 </p>
 
                 <div className="mt-3 bg-[#f1f5f9] rounded-lg p-2.5 grid grid-cols-3 divide-x divide-slate-200 text-center">
                   <div className="px-1">
                     <div className="text-[8.5px] font-mono-tech text-slate-500 uppercase font-bold">
-                      MOTOR POWER
+                      CATEGORY
                     </div>
                     <div className="text-xs font-black text-[#0f172a] mt-0.5">
-                      12.5 kW
+                      Sheetfed
                     </div>
                   </div>
                   <div className="px-1">
                     <div className="text-[8.5px] font-mono-tech text-slate-500 uppercase font-bold">
-                      BOWL VOLUME
+                      BUILD
                     </div>
                     <div className="text-xs font-black text-[#0f172a] mt-0.5">
-                      380 Liters
+                      Industrial
                     </div>
                   </div>
                   <div className="px-1">
                     <div className="text-[8.5px] font-mono-tech text-slate-500 uppercase font-bold">
-                      LINE SPEC
+                      CONTROL
                     </div>
                     <div className="text-xs font-black text-[#0f172a] mt-0.5">
-                      PLC + VFD
+                      Precision
                     </div>
                   </div>
                 </div>
@@ -375,57 +375,57 @@ const HomePage = () => {
               </div>
             </div>
 
-            {/* Unit 2: Automated Reversible Dough Sheeter */}
+            {/* Unit 2: Printing Press Machinery */}
             <div className="bg-white rounded-xl overflow-hidden border border-slate-200 shadow-2xs">
               <div className="relative h-48 bg-slate-100">
                 <img
                   src="/images/cat-ds650.png"
-                  alt="Automated Reversible Dough Sheeter"
+                  alt="Printing Press Machinery"
                   className="w-full h-full object-cover"
                 />
                 <span className="absolute top-2.5 left-2.5 bg-[#0d1829] text-white text-[9.5px] font-mono-tech font-bold px-2 py-0.5 rounded">
                   AB-DS650
                 </span>
                 <span className="absolute top-2.5 right-2.5 bg-amber-100 text-amber-900 border border-amber-300 text-[9.5px] font-mono-tech font-bold px-2 py-0.5 rounded">
-                  0.2 - 50 MM THICKNESS
+                  PRESS SYSTEM
                 </span>
               </div>
               <div className="p-4">
                 <div className="flex items-start justify-between gap-2">
                   <h3 className="text-sm font-black text-[#0f172a] leading-tight">
-                    Automated Reversible Dough Sheeter
+                    Printing Press Machinery
                   </h3>
                   <span className="text-[10px] font-mono-tech text-blue-700 font-extrabold uppercase shrink-0">
-                    0.5 - 45 mm
+                    HEAVY DUTY
                   </span>
                 </div>
                 <p className="text-xs text-slate-600 mt-1 leading-relaxed">
-                  Hard-chrome calibrated cylinders with digital thickness telemetry and synchro-speed reverse belts.
+                  Precision-engineered printing press equipment built for reliable sheet registration and consistent commercial output.
                 </p>
 
                 <div className="mt-3 bg-[#f1f5f9] rounded-lg p-2.5 grid grid-cols-3 divide-x divide-slate-200 text-center">
                   <div className="px-1">
                     <div className="text-[8.5px] font-mono-tech text-slate-500 uppercase font-bold">
-                      DRIVE
+                      TYPE
                     </div>
                     <div className="text-xs font-black text-[#0f172a] mt-0.5">
-                      1.8 kW VFD
+                      Commercial
                     </div>
                   </div>
                   <div className="px-1">
                     <div className="text-[8.5px] font-mono-tech text-slate-500 uppercase font-bold">
-                      SAFETY
+                      HANDLING
                     </div>
                     <div className="text-xs font-black text-[#0f172a] mt-0.5">
-                      CE Interlock
+                      Sheetfed
                     </div>
                   </div>
                   <div className="px-1">
                     <div className="text-[8.5px] font-mono-tech text-slate-500 uppercase font-bold">
-                      FOOTPRINT
+                      SUPPORT
                     </div>
                     <div className="text-xs font-black text-[#0f172a] mt-0.5">
-                      3.2 x 1.1 M
+                      NEW OEM
                     </div>
                   </div>
                 </div>
@@ -442,57 +442,57 @@ const HomePage = () => {
               </div>
             </div>
 
-            {/* Unit 3: Continuous Rotary Industrial Slicer */}
+            {/* Unit 3: Printing Machine Components & Finishing */}
             <div className="bg-white rounded-xl overflow-hidden border border-slate-200 shadow-2xs">
               <div className="relative h-48 bg-slate-100">
                 <img
                   src="/images/cat-bs450.png"
-                  alt="Continuous Rotary Industrial Slicer"
+                  alt="Printing Machine Components"
                   className="w-full h-full object-cover"
                 />
                 <span className="absolute top-2.5 left-2.5 bg-[#0d1829] text-white text-[9.5px] font-mono-tech font-bold px-2 py-0.5 rounded">
                   AB-BS450
                 </span>
                 <span className="absolute top-2.5 right-2.5 bg-amber-100 text-amber-900 border border-amber-300 text-[9.5px] font-mono-tech font-bold px-2 py-0.5 rounded">
-                  1,800 LOAVES/HR
+                  COMPONENTS
                 </span>
               </div>
               <div className="p-4">
                 <div className="flex items-start justify-between gap-2">
                   <h3 className="text-sm font-black text-[#0f172a] leading-tight">
-                    Continuous Rotary Industrial Slicer
+                    Printing Machine Components
                   </h3>
                   <span className="text-[10px] font-mono-tech text-blue-700 font-extrabold uppercase shrink-0">
-                    Teflon Edge
+                    OEM PARTS
                   </span>
                 </div>
                 <p className="text-xs text-slate-600 mt-1 leading-relaxed">
-                  Continuous feed gravity &amp; belt feed options with oil-mist blade lubrication for warm or gluten-heavy loaves.
+                  Precision-machined rollers, cylinders, gears, and customized pressroom solutions engineered for lasting reliability.
                 </p>
 
                 <div className="mt-3 bg-[#f1f5f9] rounded-lg p-2.5 grid grid-cols-3 divide-x divide-slate-200 text-center">
                   <div className="px-1">
                     <div className="text-[8.5px] font-mono-tech text-slate-500 uppercase font-bold">
-                      BLADE PITCH
+                      QUALITY
                     </div>
                     <div className="text-xs font-black text-[#0f172a] mt-0.5">
-                      10-20 MM
+                      Inspected
                     </div>
                   </div>
                   <div className="px-1">
                     <div className="text-[8.5px] font-mono-tech text-slate-500 uppercase font-bold">
-                      PNEUMATICS
+                      FINISH
                     </div>
                     <div className="text-xs font-black text-[#0f172a] mt-0.5">
-                      6.0 Bar
+                      Precision
                     </div>
                   </div>
                   <div className="px-1">
                     <div className="text-[8.5px] font-mono-tech text-slate-500 uppercase font-bold">
-                      CONTACT
+                      FITMENT
                     </div>
                     <div className="text-xs font-black text-[#0f172a] mt-0.5">
-                      SUS304
+                      Custom
                     </div>
                   </div>
                 </div>
@@ -530,10 +530,10 @@ const HomePage = () => {
                 </div>
                 <div>
                   <h3 className="text-xs font-bold text-white">
-                    Heavy Cast-Iron Anti-Vibration Base
+                    Rigid Heavy-Duty Structural Frame
                   </h3>
                   <p className="text-[11px] text-slate-300 mt-0.5 leading-relaxed">
-                    Eliminates line resonance under maximum 24/7 continuous dough sheer loads.
+                    Engineered to reduce vibration and maintain consistent print registration during production runs.
                   </p>
                 </div>
               </div>
@@ -545,10 +545,10 @@ const HomePage = () => {
                 </div>
                 <div>
                   <h3 className="text-xs font-bold text-white">
-                    Full Washdown EHEDG Compliance
+                    Precision Machining &amp; Quality Checks
                   </h3>
                   <p className="text-[11px] text-slate-300 mt-0.5 leading-relaxed">
-                    All dough contact zones built in continuous weld SUS304/316 stainless steel with CIP access.
+                    Every cylinder, gear, and press assembly is inspected to support dependable printing performance.
                   </p>
                 </div>
               </div>
@@ -560,10 +560,10 @@ const HomePage = () => {
                 </div>
                 <div>
                   <h3 className="text-xs font-bold text-white">
-                    24/7 Field Maintenance Hotline
+                    Dedicated Technical &amp; Parts Support
                   </h3>
                   <p className="text-[11px] text-slate-300 mt-0.5 leading-relaxed">
-                    OEM spare components guaranteed on dispatch within 24 hours globally to prevent plant downtime.
+                    Responsive engineering assistance and genuine printing machine components whenever your pressroom needs them.
                   </p>
                 </div>
               </div>
@@ -590,7 +590,7 @@ const HomePage = () => {
                 TARGET PRODUCTION CAPACITY
               </label>
               <div className="grid grid-cols-3 gap-2">
-                {["< 1,000 kg/h", "1-5 T/h", "> 5 T/h"].map((cap) => (
+                {["Small Scale", "Medium Scale", "Industrial"].map((cap) => (
                   <button
                     key={cap}
                     type="button"
@@ -616,11 +616,10 @@ const HomePage = () => {
                 onChange={(e) => setMobileCategory(e.target.value)}
                 className="w-full h-10 px-3 bg-white border border-slate-200 rounded text-xs text-[#0f172a] font-medium focus:outline-none focus:border-[#d97706]"
               >
-                <option value="Heavy Spiral & Tilting Mixers">Heavy Spiral &amp; Tilting Mixers</option>
-                <option value="Automated Dough Sheeters">Automated Dough Sheeters</option>
-                <option value="Continuous Industrial Slicers">Continuous Industrial Slicers</option>
-                <option value="Proofing & Thermal Systems">Proofing &amp; Thermal Systems</option>
-                <option value="Turnkey Bakery Production Suite">Turnkey Bakery Production Suite</option>
+                <option value="Sheetfed Offset Printing Machines">Sheetfed Offset Printing Machines</option>
+                <option value="Printing Press Machinery">Printing Press Machinery</option>
+                <option value="Printing Machine Components">Printing Machine Components</option>
+                <option value="Customized Machinery Solutions">Customized Machinery Solutions</option>
               </select>
             </div>
 
@@ -634,7 +633,7 @@ const HomePage = () => {
                 required
                 value={mobilePhone}
                 onChange={(e) => setMobilePhone(e.target.value)}
-                placeholder="+1 (555) 019-2834"
+                placeholder="+91 98765 43210"
                 className="w-full h-10 px-3 bg-white border border-slate-200 rounded text-xs font-mono-tech text-[#0f172a] focus:outline-none focus:border-[#d97706]"
               />
             </div>
@@ -694,13 +693,13 @@ const HomePage = () => {
                 </div> */}
 
                 <h1 className="text-4xl sm:text-5xl lg:text-[52px] font-extrabold text-white leading-[1.12] tracking-tight">
-                  Powering the Future
+                  Engineering Excellence
                   <br />
-                  of <span className="text-[#f59e0b]">Industrial Baking</span>
+                  in <span className="text-[#f59e0b]">Printing Technology</span>
                 </h1>
 
                 <p className="text-slate-300 text-base sm:text-[17px] leading-relaxed max-w-xl">
-                  High-performance bakery machinery engineered for operational efficiency, precision processing, and consistent batch quality across 24/7 production environments.
+                  Delivering Precision-Engineered Sheetfed Offset Printing Machinery for Modern Printing Businesses. National Engineering Works is dedicated to manufacturing reliable industrial printing machinery designed to deliver precision, productivity, and consistent performance.
                 </p>
 
                 <div className="pt-2 flex flex-wrap items-center gap-4">
@@ -727,7 +726,7 @@ const HomePage = () => {
                 <div className="rounded-xl overflow-hidden shadow-2xl border border-slate-700/80 bg-slate-900 ring-1 ring-white/10">
                   <img
                     src="/images/home-hero.png"
-                    alt="Industrial Bakery Production Line"
+                    alt="National Engineering Works Sheetfed Offset Printing Machinery"
                     className="w-full h-auto object-cover block"
                   />
                 </div>
@@ -741,30 +740,30 @@ const HomePage = () => {
           <div className="max-w-[1240px] mx-auto px-4 sm:px-8">
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:divide-x lg:divide-slate-300/70">
               <div className="lg:px-4 first:lg:pl-0">
-                <div className="text-3xl sm:text-4xl font-extrabold text-[#0f172a]">30+</div>
+                <div className="text-3xl sm:text-4xl font-extrabold text-[#0f172a]">OEM</div>
                 <div className="text-[11px] font-mono-tech text-slate-600 uppercase tracking-wider mt-1">
-                  YEARS OF ENGINEERING EXCELLENCE
+                  DIRECT MACHINERY MANUFACTURING
                 </div>
               </div>
 
               <div className="lg:px-8">
-                <div className="text-3xl sm:text-4xl font-extrabold text-[#d97706]">45+</div>
+                <div className="text-3xl sm:text-4xl font-extrabold text-[#d97706]">OFFSET</div>
                 <div className="text-[11px] font-mono-tech text-slate-600 uppercase tracking-wider mt-1">
-                  COUNTRIES SERVED
+                  SHEETFED PRINTING SPECIALISTS
                 </div>
               </div>
 
               <div className="lg:px-8">
-                <div className="text-3xl sm:text-4xl font-extrabold text-[#0f172a]">1,200+</div>
+                <div className="text-3xl sm:text-4xl font-extrabold text-[#0f172a]">QUALITY</div>
                 <div className="text-[11px] font-mono-tech text-slate-600 uppercase tracking-wider mt-1">
-                  BAKERIES EQUIPPED
+                  PRECISION-ENGINEERED PRESSES
                 </div>
               </div>
 
               <div className="lg:px-8">
-                <div className="text-3xl sm:text-4xl font-extrabold text-[#334e68]">24/7</div>
+                <div className="text-3xl sm:text-4xl font-extrabold text-[#334e68]">SUPPORT</div>
                 <div className="text-[11px] font-mono-tech text-slate-600 uppercase tracking-wider mt-1">
-                  TECHNICAL SUPPORT &amp; SLA
+                  DEDICATED TECHNICAL ASSISTANCE
                 </div>
               </div>
             </div>
@@ -781,34 +780,34 @@ const HomePage = () => {
                 Growth Stage
               </h2>
               <p className="text-slate-600 text-sm sm:text-[15px] mt-3 leading-relaxed">
-                From greenfield commissary startups to high-output industrial wholesale plants, select your current operational stage for specialized machinery configurations and turnkey technical support.
+                From new printing press startups to expanding industrial production facilities, choose your operational stage to explore suitable printing machinery solutions and engineering guidance.
               </p>
             </div>
 
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-7 items-stretch">
-              {/* Card 1: Start Your Business */}
+              {/* Card 1: Start Your Printing Business */}
               <div className="bg-white rounded-xl p-7 shadow-xs border border-slate-200/90 flex flex-col justify-between">
                 <div>
-                  <h3 className="text-xl font-bold text-[#0f172a]">Start Your Business</h3>
+                  <h3 className="text-xl font-bold text-[#0f172a]">Start Your Printing Business</h3>
                   <p className="text-slate-600 text-xs leading-relaxed mt-2.5">
-                    Explore reliable bakery machinery solutions designed to help new businesses establish efficient and scalable production operations.
+                    Explore reliable printing machinery solutions designed to help new printing businesses establish efficient and dependable production operations.
                   </p>
 
                   <div className="mt-6 bg-[#f1f6fd] rounded-lg p-4 space-y-3">
                     <div className="text-[10px] font-mono-tech text-slate-500 uppercase tracking-wider font-semibold">
-                      INCLUDED ARCHITECTURE:
+                      INCLUDED SUPPORT:
                     </div>
                     <div className="flex items-start gap-2.5 text-xs text-slate-800">
                       <CheckCircle2 className="w-4 h-4 text-[#d97706] shrink-0 mt-0.5" />
-                      <span>Free Facility Layout &amp; Space Planning Consultation</span>
+                      <span>Pressroom Layout &amp; Setup Consultation</span>
                     </div>
                     <div className="flex items-start gap-2.5 text-xs text-slate-800">
                       <CheckCircle2 className="w-4 h-4 text-[#d97706] shrink-0 mt-0.5" />
-                      <span>Tailored Starter Equipment Packages (100–500 kg/day)</span>
+                      <span>Practical Sheetfed Offset Printing Machine Guidance</span>
                     </div>
                     <div className="flex items-start gap-2.5 text-xs text-slate-800">
                       <CheckCircle2 className="w-4 h-4 text-[#d97706] shrink-0 mt-0.5" />
-                      <span>ROI &amp; Production Batch Feasibility Assessment</span>
+                      <span>Machinery Selection Aligned with Production Goals</span>
                     </div>
                   </div>
                 </div>
@@ -822,29 +821,29 @@ const HomePage = () => {
                 </Link>
               </div>
 
-              {/* Card 2: Find Your Exact Machinery */}
+              {/* Card 2: Find the Right Printing Machinery */}
               <div className="bg-white rounded-xl p-7 shadow-md border-2 border-[#f59e0b] flex flex-col justify-between">
                 <div>
-                  <h3 className="text-xl font-bold text-[#0f172a]">Find Your Exact Machinery</h3>
+                  <h3 className="text-xl font-bold text-[#0f172a]">Find the Right Printing Machinery</h3>
                   <p className="text-slate-600 text-xs leading-relaxed mt-2.5">
-                    Find the right industrial machinery based on your production requirements, operational needs, and manufacturing goals.
+                    Find the right industrial printing machinery based on your production requirements, operational needs, and manufacturing goals.
                   </p>
 
                   <div className="mt-6 bg-[#f1f6fd] rounded-lg p-4 space-y-3">
                     <div className="text-[10px] font-mono-tech text-slate-500 uppercase tracking-wider font-semibold">
-                      ENGINEERING SPECIFICATIONS:
+                      KEY HIGHLIGHTS:
                     </div>
                     <div className="flex items-start gap-2.5 text-xs text-slate-800">
                       <CheckCircle2 className="w-4 h-4 text-[#334e68] shrink-0 mt-0.5" />
-                      <span>Interactive Machinery Selection Based on Dough Type &amp; Production Output</span>
+                      <span>Guided Selection by Printing Application &amp; Workflow</span>
                     </div>
                     <div className="flex items-start gap-2.5 text-xs text-slate-800">
                       <CheckCircle2 className="w-4 h-4 text-[#334e68] shrink-0 mt-0.5" />
-                      <span>Heavy-Duty, Food-Grade SUS304 / SUS316 Stainless Steel Construction</span>
+                      <span>Rigid Industrial Construction &amp; Precision Machining</span>
                     </div>
                     <div className="flex items-start gap-2.5 text-xs text-slate-800">
                       <CheckCircle2 className="w-4 h-4 text-[#334e68] shrink-0 mt-0.5" />
-                      <span>Preconfigured Siemens S7 / Allen-Bradley Recipe Automation Systems</span>
+                      <span>Dependable Sheet Handling &amp; Operator-Friendly Controls</span>
                     </div>
                   </div>
                 </div>
@@ -858,12 +857,12 @@ const HomePage = () => {
                 </Link>
               </div>
 
-              {/* Card 3: Upgrade & Scale Up Operations */}
+              {/* Card 3: Upgrade & Scale Your Production */}
               <div className="bg-white rounded-xl p-7 shadow-xs border border-slate-200/90 flex flex-col justify-between">
                 <div>
-                  <h3 className="text-xl font-bold text-[#0f172a]">Upgrade &amp; Scale Up Operations</h3>
+                  <h3 className="text-xl font-bold text-[#0f172a]">Upgrade &amp; Scale Your Production</h3>
                   <p className="text-slate-600 text-xs leading-relaxed mt-2.5">
-                    Enhance production efficiency with advanced machinery, automation, and scalable solutions designed for growing manufacturing operations.
+                    Enhance production efficiency with reliable printing press machinery, precision components, and scalable solutions for growing printing operations.
                   </p>
 
                   <div className="mt-6 bg-[#f1f6fd] rounded-lg p-4 space-y-3">
@@ -872,15 +871,15 @@ const HomePage = () => {
                     </div>
                     <div className="flex items-start gap-2.5 text-xs text-slate-800">
                       <CheckCircle2 className="w-4 h-4 text-[#d97706] shrink-0 mt-0.5" />
-                      <span>Production Line Retrofits, Synchronization &amp; High-Speed Conveyors</span>
+                      <span>Pressroom Upgrades &amp; Workflow Efficiency Improvements</span>
                     </div>
                     <div className="flex items-start gap-2.5 text-xs text-slate-800">
                       <CheckCircle2 className="w-4 h-4 text-[#d97706] shrink-0 mt-0.5" />
-                      <span>Multi-Deck Tunnel Ovens &amp; 24-Trolley Climate-Controlled Proofers</span>
+                      <span>Replacement Components &amp; Customized Machinery Solutions</span>
                     </div>
                     <div className="flex items-start gap-2.5 text-xs text-slate-800">
                       <CheckCircle2 className="w-4 h-4 text-[#d97706] shrink-0 mt-0.5" />
-                      <span>Equipment Trade-In Evaluation &amp; Turnkey Plant Expansion</span>
+                      <span>Direct Engineering Consultation for Plant Expansion</span>
                     </div>
                   </div>
                 </div>
@@ -905,7 +904,7 @@ const HomePage = () => {
                 <div className="rounded-xl overflow-hidden shadow-lg border border-slate-200">
                   <img
                     src="/images/home-factory.png"
-                    alt="ApexBake Industrial Manufacturing Facility"
+                    alt="National Engineering Works Manufacturing Facility"
                     className="w-full h-auto object-cover block"
                   />
                 </div>
@@ -914,23 +913,23 @@ const HomePage = () => {
               <div className="lg:col-span-7 space-y-5">
                 <div className="inline-flex items-center gap-2 text-xs font-mono-tech text-[#334e68] uppercase tracking-wider font-semibold">
                   <CheckCircle2 className="w-3.5 h-3.5 text-[#334e68]" />
-                  <span>TURNKEY OEM &amp; INDUSTRIAL SYSTEMS</span>
+                  <span>INDUSTRIAL MACHINERY MANUFACTURING</span>
                 </div>
 
                 <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0f172a] leading-tight">
-                  ApexBake Industrial: Engineered
+                  National Engineering Works:
                   <br />
-                  Durability, High-Throughput
+                  Precision, Durability, and
                   <br />
-                  Consistency
+                  Consistent Performance
                 </h2>
 
                 <p className="text-slate-600 text-sm leading-relaxed">
-                  ApexBake Industrial stands as a distinguished global manufacturer and turnkey provider of robust commercial dough preparation, automated shaping, and continuous thermal processing machinery. Engineered for medium-to-large wholesale production facilities, our systems fuse hygienic mechanical longevity with cutting-edge PLC automation.
+                  National Engineering Works (NEW) is dedicated to industrial machinery manufacturing, specializing in sheetfed offset printing machines. Designed for commercial and industrial printing businesses, our machinery combines solid mechanical construction with dependable everyday performance.
                 </p>
 
                 <p className="text-slate-600 text-sm leading-relaxed">
-                  Every machine is fabricated with certified AISI 304 food-contact stainless steel, high-torque industrial gearboxes, and open-architecture telemetry. From standalone high-capacity spiral mixers to integrated turnkey sheeting lines, we deliver purpose-built reliability that eliminates costly plant downtime.
+                  From sheetfed offset printing machines and press machinery to essential printing machine components and customized machinery solutions, every unit is built with careful attention to precision, efficient sheet handling, and reliable production quality.
                 </p>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
@@ -940,17 +939,17 @@ const HomePage = () => {
                       <span>Precision Fabrication</span>
                     </div>
                     <p className="text-xs text-slate-600 mt-1.5 leading-relaxed">
-                      Laser-cut thick steel chassis helps reduce vibration during intensive kneading cycles.
+                      Rigid structural frames and accurately machined parts help reduce vibration for consistent print quality.
                     </p>
                   </div>
 
                   <div className="bg-[#e6effa] rounded-lg p-4 border border-blue-200/50">
                     <div className="flex items-center gap-2 text-sm font-bold text-[#0f172a]">
                       <Code2 className="w-4 h-4 text-[#d97706]" />
-                      <span>Turnkey Line Design</span>
+                      <span>Customized Solutions</span>
                     </div>
                     <p className="text-xs text-slate-600 mt-1.5 leading-relaxed">
-                      Seamless conveyor-linked systems customized to your plant’s geometric footprint.
+                      Machinery configurations and pressroom support tailored to your printing facility&apos;s production needs.
                     </p>
                   </div>
                 </div>
@@ -968,7 +967,7 @@ const HomePage = () => {
                   EQUIPMENT CATALOG
                 </div>
                 <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0f172a] mt-1">
-                  Commercial &amp; Industrial Production Machinery
+                  Our Industrial Printing Machinery
                 </h2>
               </div>
               <Link
@@ -1055,12 +1054,12 @@ const HomePage = () => {
                 INDUSTRIAL ADVANTAGE
               </div>
               <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0f172a] mt-1.5 leading-tight">
-                Why Enterprise Plants Trust ApexBake
+                Why Printing Businesses Trust
                 <br />
-                Systems
+                National Engineering Works
               </h2>
               <p className="text-slate-600 text-sm mt-3">
-                Heavy machinery is an investment in operating continuity. Our equipment is engineered from the ground up to endure punishing three-shift production cycles.
+                Industrial machinery is an investment in dependable production. Our printing machinery is engineered with a focus on precision, quality, and consistent performance.
               </p>
             </div>
 
@@ -1071,7 +1070,7 @@ const HomePage = () => {
                 </div>
                 <h3 className="text-base font-bold text-[#0f172a]">Quality Engineering</h3>
                 <p className="text-xs text-slate-600 leading-relaxed mt-2">
-                  Constructed with certified food-grade SUS304 stainless steel, reinforced stress castings, and premium SKF/SEW-Eurodrive mechanical components.
+                  Built with durable industrial materials, rigid structural frames, and precision-machined mechanical components.
                 </p>
               </div>
 
@@ -1081,7 +1080,7 @@ const HomePage = () => {
                 </div>
                 <h3 className="text-base font-bold text-[#0f172a]">Reliable Performance</h3>
                 <p className="text-xs text-slate-600 leading-relaxed mt-2">
-                  Engineered for continuous 24/7 automated plant operation with thermal overload safeguards and preventative vibration sensors.
+                  Engineered for steady pressroom productivity, accurate sheet handling, and consistent printing results.
                 </p>
               </div>
 
@@ -1091,7 +1090,7 @@ const HomePage = () => {
                 </div>
                 <h3 className="text-base font-bold text-[#0f172a]">Industrial Solutions</h3>
                 <p className="text-xs text-slate-600 leading-relaxed mt-2">
-                  Turnkey end-to-end line design, automated recipe sync, custom transfer conveyors, and full plant layout CAD engineering.
+                  Sheetfed offset printing machines, press machinery, components, and customized machinery solutions for your facility.
                 </p>
               </div>
 
@@ -1099,9 +1098,9 @@ const HomePage = () => {
                 <div className="w-10 h-10 rounded-lg bg-[#dce8f8] flex items-center justify-center mb-4">
                   <Headphones className="w-5 h-5 text-[#d97706]" />
                 </div>
-                <h3 className="text-base font-bold text-[#0f172a]">Global Field Support</h3>
+                <h3 className="text-base font-bold text-[#0f172a]">Dedicated Support</h3>
                 <p className="text-xs text-slate-600 leading-relaxed mt-2">
-                  On-site plant commissioning by factory engineers, guaranteed 48-hour critical spare parts dispatch, and remote telemetry support.
+                  Direct technical assistance from our engineering team, installation guidance, and dependable spare parts support.
                 </p>
               </div>
             </div>
@@ -1117,14 +1116,14 @@ const HomePage = () => {
                   SECTOR APPLICATIONS
                 </div>
                 <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0f172a] mt-1 leading-tight">
-                  Industries Powered by ApexBake
+                  Industries Served by Our
                   <br />
-                  Machinery
+                  Printing Machinery
                 </h2>
               </div>
               <div className="lg:col-span-5">
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                  Tailored automated solutions addressing the unique sanitary, capacity, and output mandates of diverse commercial baking sectors.
+                  Dependable sheetfed offset printing machines and customized machinery solutions supporting diverse commercial and industrial printing sectors.
                 </p>
               </div>
             </div>
@@ -1135,13 +1134,13 @@ const HomePage = () => {
                   <div className="w-9 h-9 rounded bg-[#dce8f8] flex items-center justify-center mb-4">
                     <Store className="w-4 h-4 text-[#d97706]" />
                   </div>
-                  <h3 className="text-sm font-bold text-[#0f172a]">Commercial Bakeries</h3>
+                  <h3 className="text-sm font-bold text-[#0f172a]">Commercial Print Shops</h3>
                   <p className="text-xs text-slate-600 leading-relaxed mt-2">
-                    Medium retail and multi-outlet commissary kitchens producing artisanal breads, pastries, and buns.
+                    Growing print businesses producing brochures, stationery, flyers, and general commercial sheetfed print jobs.
                   </p>
                 </div>
                 <div className="mt-5 pt-3 border-t border-slate-100 text-[10px] font-mono-tech text-slate-500 font-semibold">
-                  500 - 1,500 KG/DAY
+                  COMMERCIAL PRINT
                 </div>
               </div>
 
@@ -1150,13 +1149,13 @@ const HomePage = () => {
                   <div className="w-9 h-9 rounded bg-[#dce8f8] flex items-center justify-center mb-4">
                     <Factory className="w-4 h-4 text-[#d97706]" />
                   </div>
-                  <h3 className="text-sm font-bold text-[#0f172a]">Industrial Wholesale Plants</h3>
+                  <h3 className="text-sm font-bold text-[#0f172a]">Industrial Printing Plants</h3>
                   <p className="text-xs text-slate-600 leading-relaxed mt-2">
-                    High-volume automated mega-facilities with continuous tunnel ovens and automated slicing lines.
+                    High-volume printing facilities requiring robust offset press machinery and reliable long-run production performance.
                   </p>
                 </div>
                 <div className="mt-5 pt-3 border-t border-slate-100 text-[10px] font-mono-tech text-slate-500 font-semibold">
-                  5,000+ KG/DAY
+                  HIGH-VOLUME PRESS
                 </div>
               </div>
 
@@ -1165,13 +1164,13 @@ const HomePage = () => {
                   <div className="w-9 h-9 rounded bg-amber-100 flex items-center justify-center mb-4">
                     <PackageCheck className="w-4 h-4 text-[#d97706]" />
                   </div>
-                  <h3 className="text-sm font-bold text-[#0f172a]">Food CPG Manufacturers</h3>
+                  <h3 className="text-sm font-bold text-[#0f172a]">Packaging &amp; Carton Printers</h3>
                   <p className="text-xs text-slate-600 leading-relaxed mt-2">
-                    Packaged snack producers, frozen dough packagers, and extruded biscuit processors needing strict PLC sync.
+                    Paperboard and carton printing operations focused on crisp sheetfed printing quality and dependable registration.
                   </p>
                 </div>
                 <div className="mt-5 pt-3 border-t border-slate-100 text-[10px] font-mono-tech text-[#d97706] font-bold">
-                  HACCP &amp; SQF READY
+                  PRECISION OFFSET
                 </div>
               </div>
 
@@ -1180,13 +1179,13 @@ const HomePage = () => {
                   <div className="w-9 h-9 rounded bg-[#dce8f8] flex items-center justify-center mb-4">
                     <Handshake className="w-4 h-4 text-[#d97706]" />
                   </div>
-                  <h3 className="text-sm font-bold text-[#0f172a]">Turnkey Contractors</h3>
+                  <h3 className="text-sm font-bold text-[#0f172a]">Publishing Houses</h3>
                   <p className="text-xs text-slate-600 leading-relaxed mt-2">
-                    Engineering EPC firms and bakery distributors specifying certified machinery into greenfield projects.
+                    Book, catalog, and publication printers needing consistent impression quality and efficient sheet handling.
                   </p>
                 </div>
                 <div className="mt-5 pt-3 border-t border-slate-100 text-[10px] font-mono-tech text-slate-500 font-semibold">
-                  OEM / BIM COMPATIBLE
+                  PUBLICATION READY
                 </div>
               </div>
 
@@ -1195,13 +1194,13 @@ const HomePage = () => {
                   <div className="w-9 h-9 rounded bg-[#dce8f8] flex items-center justify-center mb-4">
                     <Utensils className="w-4 h-4 text-[#d97706]" />
                   </div>
-                  <h3 className="text-sm font-bold text-[#0f172a]">Hospitality &amp; Central Kitchens</h3>
+                  <h3 className="text-sm font-bold text-[#0f172a]">Label &amp; Paper Converters</h3>
                   <p className="text-xs text-slate-600 leading-relaxed mt-2">
-                    Large hotel groups, institutional catering hubs, and quick-service restaurant central prep kitchens.
+                    Specialty paper converters and label printers seeking durable press machinery and customized engineering solutions.
                   </p>
                 </div>
                 <div className="mt-5 pt-3 border-t border-slate-100 text-[10px] font-mono-tech text-slate-500 font-semibold">
-                  BATCH FLEXIBILITY
+                  CUSTOM SOLUTIONS
                 </div>
               </div>
             </div>
@@ -1218,12 +1217,12 @@ const HomePage = () => {
                   • B2B ENGINEERING CONSULTATION
                 </div>
                 <h2 className="text-3xl sm:text-4xl font-extrabold text-white leading-tight">
-                  Looking for the Right Bakery
+                  Looking for the Right Printing
                   <br />
                   Machinery?
                 </h2>
                 <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-                  Tell us about your production requirements. Our specialized team of bakery automation engineers will calculate your batch sizing, review floor schematics, and recommend the optimum machinery lineup.
+                  Tell us about your production requirements. Our engineering team will review your printing needs and guide you toward the right sheetfed offset printing machinery or press solution.
                 </p>
 
                 <div className="pt-4 border-t border-slate-800 space-y-5">
@@ -1235,7 +1234,7 @@ const HomePage = () => {
                       <div className="text-[11px] font-mono-tech text-slate-400 uppercase">
                         DIRECT ENGINEERING HOTLINE
                       </div>
-                      <div className="text-lg font-bold text-white">+1 (800) 492–7325</div>
+                      <div className="text-lg font-bold text-white">+91 98765 43210</div>
                     </div>
                   </div>
 
@@ -1245,9 +1244,9 @@ const HomePage = () => {
                     </div>
                     <div>
                       <div className="text-[11px] font-mono-tech text-slate-400 uppercase">
-                        INSTANT WHATSAPP TECHNICAL DISPATCH
+                        WHATSAPP TECHNICAL DESK
                       </div>
-                      <div className="text-lg font-bold text-white">+1 (312) 555–2253</div>
+                      <div className="text-lg font-bold text-white">+91 98765 43210</div>
                     </div>
                   </div>
                 </div>
@@ -1273,7 +1272,7 @@ const HomePage = () => {
                         required
                         value={rfqForm.customerName}
                         onChange={(e) => setRfqForm({ ...rfqForm, customerName: e.target.value })}
-                        placeholder="e.g. John Doe"
+                        placeholder="e.g. Rajesh Sharma"
                         className="w-full h-11 px-3.5 rounded bg-[#162235] border border-slate-700 text-xs text-white placeholder:text-slate-500 focus:outline-none focus:border-[#d97706] transition-colors"
                       />
                     </div>
@@ -1288,7 +1287,7 @@ const HomePage = () => {
                           required
                           value={rfqForm.email}
                           onChange={(e) => setRfqForm({ ...rfqForm, email: e.target.value })}
-                          placeholder="j.doe@commercialbake.com"
+                          placeholder="manager@printingpress.com"
                           className="w-full h-11 px-3.5 rounded bg-[#162235] border border-slate-700 text-xs text-white placeholder:text-slate-500 focus:outline-none focus:border-[#d97706] transition-colors"
                         />
                       </div>
@@ -1301,7 +1300,7 @@ const HomePage = () => {
                           type="text"
                           value={rfqForm.companyName}
                           onChange={(e) => setRfqForm({ ...rfqForm, companyName: e.target.value })}
-                          placeholder="e.g. Acme Baking Group"
+                          placeholder="e.g. Modern Print Solutions"
                           className="w-full h-11 px-3.5 rounded bg-[#162235] border border-slate-700 text-xs text-white placeholder:text-slate-500 focus:outline-none focus:border-[#d97706] transition-colors"
                         />
                       </div>
@@ -1316,13 +1315,10 @@ const HomePage = () => {
                         onChange={(e) => setRfqForm({ ...rfqForm, machineryModel: e.target.value })}
                         className="w-full h-11 px-3.5 rounded bg-[#162235] border border-slate-700 text-xs text-white focus:outline-none focus:border-[#d97706] transition-colors"
                       >
-                        <option value="Spiral Mixers (250kg / 120kg)">Heavy-Duty Spiral Mixers (AB-SM250S / AB-SM130)</option>
-                        <option value="Planetary Mixers (80L / 60L)">High-Speed Planetary Mixers (AB-PM80)</option>
-                        <option value="Khari Pastry Mixers (100kg)">Specialty Density Khari &amp; Pastry Mixers (AB-KM100)</option>
-                        <option value="Reversible Dough Sheeters">Automated Reversible Dough Sheeters (AB-DS650)</option>
-                        <option value="High-Speed Industrial Slicers">Continuous Reciprocating Bread Slicers (AB-BS450)</option>
-                        <option value="Proofing Chambers & Ovens">24-Trolley Automated Proofing Systems (AB-PF24)</option>
-                        <option value="Turnkey Bakery Line">Complete Turnkey Bakery Production Facility</option>
+                        <option value="Sheetfed Offset Printing Machines">Sheetfed Offset Printing Machines</option>
+                        <option value="Printing Press Machinery">Printing Press Machinery</option>
+                        <option value="Printing Machine Components">Printing Machine Components</option>
+                        <option value="Customized Machinery Solutions">Customized Machinery Solutions</option>
                       </select>
                     </div>
 
@@ -1334,7 +1330,7 @@ const HomePage = () => {
                         rows="3"
                         value={rfqForm.message}
                         onChange={(e) => setRfqForm({ ...rfqForm, message: e.target.value })}
-                        placeholder="Provide details on daily flour volume, target batch sizes, electrical utility voltages (380V/415V), and installation timeframe..."
+                        placeholder="Provide details on your printing machinery requirements, expected production volume, pressroom space, and installation timeframe..."
                         className="w-full p-3.5 rounded bg-[#162235] border border-slate-700 text-xs text-white placeholder:text-slate-500 focus:outline-none focus:border-[#d97706] transition-colors resize-none"
                       />
                     </div>

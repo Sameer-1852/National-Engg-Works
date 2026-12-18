@@ -32,13 +32,13 @@ const AboutPage = () => {
       <div className="bg-[#eef4fc] border-b border-slate-200/80 py-2.5">
         <div className="max-w-[1240px] mx-auto px-4 sm:px-8 flex flex-wrap items-center justify-between gap-2 text-[10.5px] font-mono-tech">
           <div className="text-slate-600">
-            PLANT HQ / <strong className="text-[#0f172a]">CORPORATE PROFILE &amp; HERITAGE</strong>
+            PLANT HQ / <strong className="text-[#0f172a]">COMPANY PROFILE &amp; OVERVIEW</strong>
           </div>
           <div className="flex items-center gap-3 text-slate-600">
-            <span className="text-[#334e68] font-semibold">CAMPUS ID: IL-60638-USA</span>
+            <span className="text-[#334e68] font-semibold">NATIONAL ENGINEERING WORKS</span>
             <span>•</span>
             <span className="text-[#0f172a] font-semibold">
-              EST. 1994 • 30+ YRS ACTIVE PRODUCTION
+              INDUSTRIAL MACHINERY MANUFACTURING
             </span>
           </div>
         </div>
@@ -51,19 +51,19 @@ const AboutPage = () => {
             {/* Left 7 Cols */}
             <div className="lg:col-span-7 space-y-5">
               <span className="inline-block bg-slate-800 border border-slate-700 text-[#f59e0b] text-[10.5px] font-mono-tech font-bold px-3 py-1 rounded-xs uppercase">
-                • INDUSTRIAL MACHINERY HERITAGE
+                • INDUSTRIAL MACHINERY MANUFACTURING
               </span>
 
               <h1 className="text-4xl sm:text-5xl font-extrabold text-white leading-[1.12]">
-                Engineering Excellence in
+                About National
                 <br />
-                Industrial Bakery Machinery
+                Engineering Works
                 <br />
-                <span className="text-[#d97706]">Since 1994.</span>
+                <span className="text-[#d97706]">(NEW)</span>
               </h1>
 
               <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-xl">
-                Partnering with commercial bakeries and global food processors to deliver reliable, heavy-duty equipment built to perform under demanding production schedules. From precision dough rheology to fully integrated continuous thermal lines.
+                National Engineering Works focuses on industrial machinery manufacturing, specializing in sheetfed offset printing machine solutions. We are committed to engineering reliability, manufacturing quality, and dependable printing technology.
               </p>
 
               <div className="pt-2 flex flex-wrap items-center gap-4">
@@ -73,7 +73,7 @@ const AboutPage = () => {
                   className="inline-flex items-center gap-2 bg-[#d97706] hover:bg-[#b45309] text-white font-bold text-xs uppercase tracking-wider px-6 py-4 rounded shadow-sm transition-colors cursor-pointer"
                 >
                   <Factory className="w-4 h-4" />
-                  <span>SCHEDULE FACILITY AUDIT</span>
+                  <span>REQUEST A QUOTE</span>
                 </button>
 
                 <a
@@ -81,7 +81,7 @@ const AboutPage = () => {
                   className="inline-flex items-center gap-2 bg-slate-800/90 hover:bg-slate-700 text-white font-semibold text-xs px-6 py-4 rounded border border-slate-700 transition-colors"
                 >
                   <Play className="w-3.5 h-3.5" />
-                  <span>Explore Campus Capabilities</span>
+                  <span>Explore Manufacturing Capabilities</span>
                 </a>
               </div>
             </div>
@@ -90,34 +90,34 @@ const AboutPage = () => {
             <div className="lg:col-span-5 space-y-3.5">
               <div className="bg-[#162235] rounded-xl p-5 border border-slate-700/80">
                 <div className="flex items-center justify-between text-[10px] font-mono-tech text-slate-300 uppercase">
-                  <span>GLOBAL INSTALLATIONS</span>
+                  <span>CORE SPECIALIZATION</span>
                   <Globe className="w-4 h-4 text-[#f59e0b]" />
                 </div>
-                <div className="text-3xl font-extrabold text-white mt-1">45+</div>
+                <div className="text-3xl font-extrabold text-white mt-1">Offset</div>
                 <div className="text-xs text-slate-400 mt-0.5">
-                  Countries serviced with in-region field engineers
+                  Sheetfed offset printing machines &amp; industrial press solutions
                 </div>
               </div>
 
               <div className="bg-[#162235] rounded-xl p-5 border border-slate-700/80">
                 <div className="flex items-center justify-between text-[10px] font-mono-tech text-slate-300 uppercase">
-                  <span>CONTINUOUS RUNTIME RELIABILITY</span>
+                  <span>ENGINEERING FOCUS</span>
                   <Clock className="w-4 h-4 text-[#f59e0b]" />
                 </div>
-                <div className="text-3xl font-extrabold text-white mt-1">99.82%</div>
+                <div className="text-3xl font-extrabold text-white mt-1">Precision</div>
                 <div className="text-xs text-slate-400 mt-0.5">
-                  Documented mean uptime across continuous tunnel lines
+                  Dependable production performance and consistent sheet handling
                 </div>
               </div>
 
               <div className="bg-[#162235] rounded-xl p-5 border border-slate-700/80">
                 <div className="flex items-center justify-between text-[10px] font-mono-tech text-slate-300 uppercase">
-                  <span>MANUFACTURING SURFACE</span>
+                  <span>BUILD QUALITY</span>
                   <Ruler className="w-4 h-4 text-[#f59e0b]" />
                 </div>
-                <div className="text-3xl font-extrabold text-white mt-1">185,000</div>
+                <div className="text-3xl font-extrabold text-white mt-1">Industrial</div>
                 <div className="text-xs text-slate-400 mt-0.5">
-                  Sq. ft heavy CNC, assembly bays, and cleanrooms
+                  Robust construction engineered for modern printing operations
                 </div>
               </div>
             </div>
@@ -131,7 +131,7 @@ const AboutPage = () => {
           <div className="rounded-2xl overflow-hidden shadow-lg border border-slate-200">
             <img
               src="/images/about-banner.png"
-              alt="Integrated Automated Dough Processing System Simulation"
+              alt="National Engineering Works Industrial Printing Machinery Manufacturing"
               className="w-full h-auto object-cover block"
             />
           </div>
@@ -148,34 +148,34 @@ const AboutPage = () => {
                 • CHAPTER 01 • OUR ORIGIN
               </div>
               <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0f172a] leading-tight">
-                Over Three Decades of
+                Dedicated to Precision
                 <br />
-                Heavy–Duty Mechanical
+                Mechanical &amp; Printing
                 <br />
                 Engineering
               </h2>
               <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-                Founded in 1994 in the industrial heartland of Illinois, ApexBake Industrial began with a direct engineering focus: eliminate mechanical stress fractures and sanitation pain-points commonly found in high-volume industrial bakeries. What started as an engineering consultancy for heavy bakery overhauls has grown into an internationally respected machinery manufacturer.
+                National Engineering Works (NEW) focuses on industrial machinery manufacturing with a strong specialization in sheetfed offset printing machines. Our goal is to build dependable, precision-engineered printing equipment that supports commercial and industrial printing businesses in achieving consistent output and operational efficiency.
               </p>
               <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-                Our vertically integrated Chicago manufacturing campus encompasses automated multi-axis fiber laser cutting, CNC horizontal machining centers, certified robotic TIG welding cells, and dedicated EHEDG sanitary finishing bays. By maintaining total internal control over metallurgy, machining tolerance, and PLC architecture, we guarantee every machine fulfills severe-duty 24/7 runtimes.
+                By maintaining strict attention to machining accuracy, assembly alignment, structural rigidity, and component durability, we manufacture machinery designed for reliable everyday pressroom operation. From core sheetfed offset printing machines to press components and customized machinery solutions, every unit reflects our commitment to engineering quality.
               </p>
 
               <div className="grid grid-cols-3 gap-3 pt-2">
                 <div className="bg-[#f4f8fd] rounded-lg p-3.5 border border-slate-200/80">
-                  <div className="text-xl font-extrabold text-[#0f172a]">100%</div>
+                  <div className="text-xl font-extrabold text-[#0f172a]">OEM</div>
                   <div className="text-[11px] text-slate-600 mt-0.5">
-                    In-House CNC Fabrication
+                    Direct Machinery Manufacturing
                   </div>
                 </div>
                 <div className="bg-[#f4f8fd] rounded-lg p-3.5 border border-slate-200/80">
-                  <div className="text-xl font-extrabold text-[#0f172a]">45+</div>
-                  <div className="text-[11px] text-slate-600 mt-0.5">Countries Supplied</div>
+                  <div className="text-xl font-extrabold text-[#0f172a]">QA</div>
+                  <div className="text-[11px] text-slate-600 mt-0.5">Quality-Checked Assemblies</div>
                 </div>
                 <div className="bg-[#f4f8fd] rounded-lg p-3.5 border border-slate-200/80">
-                  <div className="text-xl font-extrabold text-[#d97706]">12,000</div>
+                  <div className="text-xl font-extrabold text-[#d97706]">NEW</div>
                   <div className="text-[11px] text-slate-600 mt-0.5">
-                    Units Active Globally
+                    Trusted Engineering Support
                   </div>
                 </div>
               </div>
@@ -187,19 +187,19 @@ const AboutPage = () => {
                 <div className="rounded-xl overflow-hidden border border-slate-200 h-56">
                   <img
                     src="/images/about-cnc.png"
-                    alt="CNC Machining"
+                    alt="Precision Machining"
                     className="w-full h-full object-cover"
                   />
                 </div>
                 <div className="bg-[#eff5fc] rounded-xl p-5 border border-blue-100">
                   <div className="text-[10px] font-mono-tech text-[#334e68] uppercase font-bold">
-                    METALLURGY INTEGRITY
+                    STRUCTURAL INTEGRITY
                   </div>
                   <div className="text-base font-extrabold text-[#0f172a] mt-1">
-                    SUS304 / SUS316 Only
+                    Industrial-Grade Materials
                   </div>
                   <p className="text-xs text-slate-600 mt-1 leading-relaxed">
-                    Zero carbon contamination. Strict laser spectrometry validation upon raw material arrival.
+                    Selected heavy-duty frames and precision-machined parts built for smooth, vibration-resistant printing.
                   </p>
                 </div>
               </div>
@@ -207,13 +207,13 @@ const AboutPage = () => {
               <div className="space-y-4 pt-5">
                 <div className="bg-[#1e2d42] text-white rounded-xl p-5">
                   <div className="text-[10px] font-mono-tech text-slate-300 uppercase font-bold">
-                    PLC INTELLIGENCE
+                    CONTROL SYSTEMS
                   </div>
                   <div className="text-base font-extrabold text-white mt-1">
-                    Open Architecture
+                    Operator-Focused Design
                   </div>
                   <p className="text-xs text-slate-300 mt-1 leading-relaxed">
-                    Rockwell Allen-Bradley and Siemens S7 native integration without proprietary black-boxes.
+                    Reliable electrical controls and ergonomic layouts built for straightforward pressroom operation.
                   </p>
                 </div>
                 <div className="rounded-xl overflow-hidden border border-slate-200 h-56">
@@ -240,7 +240,7 @@ const AboutPage = () => {
               Our Engineering Directive
             </h2>
             <p className="text-xs sm:text-sm text-slate-600 mt-1.5">
-              Clear principles that shape every blueprint, gear-ratio selection, and clean-in-place (CIP) spray nozzle layout.
+              Clear principles that shape every blueprint, precision assembly, and quality inspection across our printing machinery manufacturing process.
             </p>
           </div>
 
@@ -251,24 +251,24 @@ const AboutPage = () => {
                 <Shield className="w-5 h-5 text-[#334e68]" />
               </div>
               <div className="text-[10.5px] font-mono-tech text-[#d97706] uppercase font-bold">
-                PRIMARY MISSION
+                OUR MISSION
               </div>
               <h3 className="text-2xl font-extrabold text-[#0f172a] leading-snug">
                 Operational Precision for Every
                 <br />
-                Production Batch
+                Print Run
               </h3>
               <p className="text-sm text-slate-600 italic leading-relaxed">
-                “To empower commercial and industrial bakers worldwide with robust, hygienic, and energy-efficient bakery machinery that maximizes yield, minimizes downtime, and guarantees consistent product quality.”
+                “To provide reliable and efficient printing machinery through quality engineering and continuous improvement.”
               </p>
               <div className="space-y-2 pt-2 text-xs font-mono-tech text-[#0f172a]">
                 <div className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-[#d97706] shrink-0 mt-0.5" />
-                  <span>Sub-millimeter scaling accuracy on volumetric dividers</span>
+                  <span>Consistent sheet handling and accurate print registration</span>
                 </div>
                 <div className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-[#d97706] shrink-0 mt-0.5" />
-                  <span>Up to 24% reduction in thermal BTU consumption in tunnel decks</span>
+                  <span>Dependable manufacturing quality with responsive support</span>
                 </div>
               </div>
             </div>
@@ -279,24 +279,24 @@ const AboutPage = () => {
                 <Radio className="w-5 h-5 text-[#f59e0b]" />
               </div>
               <div className="text-[10.5px] font-mono-tech text-slate-400 uppercase font-bold">
-                FUTURE HORIZON
+                OUR VISION
               </div>
               <h3 className="text-2xl font-extrabold text-white leading-snug">
-                Connected Sanitary Food
+                Trusted Industrial Printing
                 <br />
-                Processing
+                Machinery
               </h3>
               <p className="text-sm text-slate-300 italic leading-relaxed">
-                “To be the international benchmark for intelligent bakery machinery manufacturing, pioneering sanitary design and Industry 4.0 IoT plant integration.”
+                “To become a trusted name in printing machinery manufacturing through innovation, quality, and engineering excellence.”
               </p>
               <div className="space-y-2 pt-2 text-xs font-mono-tech text-slate-200">
                 <div className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-[#f59e0b] shrink-0 mt-0.5" />
-                  <span>Predictive bearing and motor temperature vibration telemetry</span>
+                  <span>Continuous advancement in sheetfed offset press engineering</span>
                 </div>
                 <div className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-[#f59e0b] shrink-0 mt-0.5" />
-                  <span>Full compliance with EHEDG Doc 8 hygienic design principles</span>
+                  <span>Long-term reliability for modern printing businesses</span>
                 </div>
               </div>
             </div>
@@ -313,15 +313,15 @@ const AboutPage = () => {
                 MANUFACTURING PRINCIPLES
               </div>
               <h2 className="text-3xl font-extrabold text-[#0f172a] mt-1">
-                Five Core Pillars of ApexBake
+                Five Core Pillars of National Engineering Works
               </h2>
               <p className="text-xs sm:text-sm text-slate-600 mt-1">
-                The uncompromising engineering benchmarks guiding our designers, welders, and commissioning staff daily.
+                The engineering principles guiding our designers, machinists, assemblers, and support staff every day.
               </p>
             </div>
             <div className="text-[11px] font-mono-tech text-[#0f172a] font-bold flex items-center gap-1.5">
               <CheckCircle2 className="w-4 h-4 text-[#d97706]" />
-              <span>ISO 9001:2015 AUDITED STANDARDS</span>
+              <span>QUALITY-DRIVEN MANUFACTURING</span>
             </div>
           </div>
 
@@ -339,12 +339,12 @@ const AboutPage = () => {
                   Uncompromising Quality
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed mt-2">
-                  Rigorous non-destructive material testing, X-ray inspected pressure vessels, and genuine German SEW-Eurodrive and Japanese NSK bearing components.
+                  Thorough material inspection, precision-machined assemblies, and dependable industrial components in every printing machine we manufacture.
                 </p>
               </div>
               <div className="mt-5 pt-3 border-t border-slate-100 flex items-center justify-between text-[11px] font-mono-tech">
-                <span className="text-slate-500">METRIC:</span>
-                <span className="font-bold text-[#0f172a]">&lt; 0.04% Defect Rate</span>
+                <span className="text-slate-500">FOCUS:</span>
+                <span className="font-bold text-[#0f172a]">Strict Quality Control</span>
               </div>
             </div>
 
@@ -361,12 +361,12 @@ const AboutPage = () => {
                   Practical Innovation
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed mt-2">
-                  Dedicated test bakeries analyzing gluten network formation and dough hydration rheology to eliminate stress shearing during automated handling.
+                  Focused engineering improvements in sheet feeding, registration stability, ink distribution, and operator ease of use across modern pressrooms.
                 </p>
               </div>
               <div className="mt-5 pt-3 border-t border-slate-100 flex items-center justify-between text-[11px] font-mono-tech">
-                <span className="text-slate-500">ANNUAL R&amp;D:</span>
-                <span className="font-bold text-[#0f172a]">8.5% Gross Revenue</span>
+                <span className="text-slate-500">FOCUS:</span>
+                <span className="font-bold text-[#0f172a]">Continuous Improvement</span>
               </div>
             </div>
 
@@ -380,15 +380,15 @@ const AboutPage = () => {
                   03 / ENDURANCE
                 </div>
                 <h3 className="text-base font-extrabold text-[#0f172a] mt-1">
-                  Severe–Duty Reliability
+                  Industrial Reliability
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed mt-2">
-                  Every drive shaft, planetary gear system, and heavy cast hinge is deliberately engineered for uninterrupted 24/7 continuous duty cycles in high-humidity facilities.
+                  Every drive shaft, cylinder assembly, gear train, and structural frame is engineered for consistent and durable commercial printing performance.
                 </p>
               </div>
               <div className="mt-5 pt-3 border-t border-slate-100 flex items-center justify-between text-[11px] font-mono-tech">
-                <span className="text-slate-500">MTBF BENCHMARK:</span>
-                <span className="font-bold text-[#0f172a]">&gt; 38,000 Hours</span>
+                <span className="text-slate-500">FOCUS:</span>
+                <span className="font-bold text-[#0f172a]">Heavy-Duty Performance</span>
               </div>
             </div>
 
@@ -402,15 +402,15 @@ const AboutPage = () => {
                   04 / PARTNERSHIP
                 </div>
                 <h3 className="text-base font-extrabold text-[#0f172a] mt-1">
-                  Lifetime Partnership
+                  Customer Partnership
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed mt-2">
-                  We operate beyond transactional sales. ApexBake offers direct access to lead mechanical engineers, rapid-dispatch field technicians, and lifetime schematics archives.
+                  We work closely with printing businesses beyond the initial sale, offering direct technical guidance, responsive service, and component support.
                 </p>
               </div>
               <div className="mt-5 pt-3 border-t border-slate-100 flex items-center justify-between text-[11px] font-mono-tech">
-                <span className="text-slate-500">CLIENT RETENTION:</span>
-                <span className="font-bold text-[#0f172a]">94% Over 10 Years</span>
+                <span className="text-slate-500">FOCUS:</span>
+                <span className="font-bold text-[#0f172a]">Long-Term Support</span>
               </div>
             </div>
 
@@ -424,19 +424,19 @@ const AboutPage = () => {
                   05 / EVOLUTION
                 </div>
                 <h3 className="text-xl font-extrabold text-white">
-                  Continuous Kaizen &amp; Sanitary Evolution
+                  Continuous Engineering Improvement
                 </h3>
                 <p className="text-xs text-slate-300 leading-relaxed">
-                  Active engineering feedback loops with plant managers continually refine CIP washdown speed, eliminate microbial harboring seams, and streamline operator line changeovers.
+                  Ongoing feedback from press operators and printing business owners guides our refinements in maintenance accessibility, job changeover ease, and operational consistency.
                 </p>
               </div>
               <div className="md:col-span-5 bg-[#1e2d42] rounded-lg p-4 border border-slate-700/80 space-y-2 text-[11px] font-mono-tech">
                 <div className="text-[#f59e0b] font-bold uppercase">
-                  STANDARDIZED PROTOCOLS
+                  KEY PRIORITIES
                 </div>
-                <div className="text-slate-200">• CIP Cycle Time: -35% vs 2018</div>
-                <div className="text-slate-200">• Tool-less Disassembly: 90% Parts</div>
-                <div className="text-slate-200">• Ergonomic HMI Navigation</div>
+                <div className="text-slate-200">• Smooth Sheet Handling</div>
+                <div className="text-slate-200">• Easy Maintenance Access</div>
+                <div className="text-slate-200">• Ergonomic Operator Controls</div>
               </div>
             </div>
           </div>
@@ -451,12 +451,12 @@ const AboutPage = () => {
               FACILITY TOUR &amp; CAPABILITIES
             </div>
             <h2 className="text-3xl font-extrabold text-[#0f172a] mt-1 leading-tight">
-              Inside the ApexBake Manufacturing
+              Inside Our Manufacturing
               <br />
-              Campus
+              Facility
             </h2>
             <p className="text-xs sm:text-sm text-slate-600 mt-1.5">
-              Our heavy machinery is engineered from primary certified raw sheets to finished automated cells inside our unified 185,000 sq. ft facility. Here is how precision is manufactured into every ApexBake unit.
+              Our printing machinery is built from carefully selected raw materials through machining, assembly, and final inspection. Here is how precision is engineered into every National Engineering Works machine.
             </p>
           </div>
 
@@ -465,19 +465,19 @@ const AboutPage = () => {
               <div className="h-44 bg-slate-100">
                 <img
                   src="/images/about-bay-a.png"
-                  alt="12kW Fiber Laser Systems"
+                  alt="Precision Frame Cutting"
                   className="w-full h-full object-cover"
                 />
               </div>
               <div className="p-5">
                 <div className="text-[10px] font-mono-tech text-[#334e68] font-bold">
-                  BAY A • CUTTING
+                  STAGE 01 • FABRICATION
                 </div>
                 <h3 className="text-sm font-extrabold text-[#0f172a] mt-1">
-                  12kW Fiber Laser Systems
+                  Precision Frame Machining
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed mt-1.5">
-                  Tolerances maintained within ±0.05mm on 25mm structural SUS304 frames to prevent structural vibration.
+                  Accurate cutting and machining of heavy-duty structural frames to maintain long-term machine rigidity and alignment.
                 </p>
               </div>
             </div>
@@ -486,19 +486,19 @@ const AboutPage = () => {
               <div className="h-44 bg-slate-100">
                 <img
                   src="/images/about-bay-b.png"
-                  alt="Robotic & Sanitary TIG"
+                  alt="Structural Welding & Finishing"
                   className="w-full h-full object-cover"
                 />
               </div>
               <div className="p-5">
                 <div className="text-[10px] font-mono-tech text-[#334e68] font-bold">
-                  BAY B • SANITARY FABRICATION
+                  STAGE 02 • FINISHING
                 </div>
                 <h3 className="text-sm font-extrabold text-[#0f172a] mt-1">
-                  Robotic &amp; Sanitary TIG
+                  Component Fabrication
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed mt-1.5">
-                  Continuous full-penetration welding ground to Ra &lt; 0.8 μm surface roughness to satisfy EHEDG food-safety rules.
+                  Carefully finished mechanical assemblies, precision cylinders, and press components built for smooth pressroom operation.
                 </p>
               </div>
             </div>
@@ -507,19 +507,19 @@ const AboutPage = () => {
               <div className="h-44 bg-slate-100">
                 <img
                   src="/images/about-bay-c.png"
-                  alt="Dynamic Balance Benches"
+                  alt="Assembly & Alignment"
                   className="w-full h-full object-cover"
                 />
               </div>
               <div className="p-5">
                 <div className="text-[10px] font-mono-tech text-[#334e68] font-bold">
-                  BAY C • DYNAMICS
+                  STAGE 03 • ALIGNMENT
                 </div>
                 <h3 className="text-sm font-extrabold text-[#0f172a] mt-1">
-                  Dynamic Balance Benches
+                  Mechanical Balancing
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed mt-1.5">
-                  High-inertia spiral arms and high-speed slicing drums dynamically balanced up to 1,800 RPM to preserve bearing life.
+                  Careful balancing and alignment of rollers, cylinders, and rotating drive assemblies to support accurate sheet registration.
                 </p>
               </div>
             </div>
@@ -528,69 +528,69 @@ const AboutPage = () => {
               <div className="h-44 bg-slate-100">
                 <img
                   src="/images/about-bay-d.png"
-                  alt="Pre-Shipment FAT Benches"
+                  alt="Pre-Dispatch Inspection"
                   className="w-full h-full object-cover"
                 />
               </div>
               <div className="p-5">
                 <div className="text-[10px] font-mono-tech text-[#334e68] font-bold">
-                  BAY D • COMMISSIONING
+                  STAGE 04 • INSPECTION
                 </div>
                 <h3 className="text-sm font-extrabold text-[#0f172a] mt-1">
-                  Pre–Shipment FAT Benches
+                  Pre–Dispatch Testing
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed mt-1.5">
-                  Complete client factory simulation with 100% full-load electrical safety insulation and thermal telemetry sign-off.
+                  Thorough mechanical and operational checks conducted before dispatch to verify dependable performance upon installation.
                 </p>
               </div>
             </div>
           </div>
 
-          {/* Standard Pre-Dispatch FAT Protocol */}
+          {/* Standard Pre-Dispatch Inspection Protocol */}
           <div className="mt-8 bg-[#dce8f8] rounded-xl p-6 border border-blue-200">
             <div className="flex flex-wrap items-center justify-between gap-2 mb-4 text-[10.5px] font-mono-tech font-bold">
               <div className="flex items-center gap-2 text-[#0f172a]">
                 <CheckCircle2 className="w-4 h-4 text-[#d97706]" />
-                <span>STANDARD PRE-DISPATCH FACTORY ACCEPTANCE TEST (FAT) PROTOCOL</span>
+                <span>STANDARD PRE-DISPATCH QUALITY INSPECTION PROCESS</span>
               </div>
-              <span className="text-slate-600">DOCUMENTATION: APEX-SOP-904</span>
+              <span className="text-slate-600">NATIONAL ENGINEERING WORKS QA</span>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
               <div className="bg-white rounded-lg p-4">
                 <div className="text-[10px] font-mono-tech text-[#334e68] font-bold">STEP 01</div>
                 <div className="text-xs font-extrabold text-[#0f172a] mt-0.5">
-                  Spectrometry Check
+                  Material Verification
                 </div>
                 <p className="text-[11px] text-slate-600 mt-1">
-                  Positive material identification (PMI) of all steel grades before cutting.
+                  Inspection of incoming industrial raw materials and structural steel grades before machining.
                 </p>
               </div>
               <div className="bg-white rounded-lg p-4">
                 <div className="text-[10px] font-mono-tech text-[#334e68] font-bold">STEP 02</div>
                 <div className="text-xs font-extrabold text-[#0f172a] mt-0.5">
-                  Load Ampere Analysis
+                  Dimensional Inspection
                 </div>
                 <p className="text-[11px] text-slate-600 mt-1">
-                  Continuous motor draw monitoring under synthetic heavy viscoelastic dough loads.
+                  Verification of machined tolerances, cylinder alignment, and gear fitment during assembly.
                 </p>
               </div>
               <div className="bg-white rounded-lg p-4">
                 <div className="text-[10px] font-mono-tech text-[#334e68] font-bold">STEP 03</div>
                 <div className="text-xs font-extrabold text-[#0f172a] mt-0.5">
-                  Thermal Scans
+                  Operational Trial Run
                 </div>
                 <p className="text-[11px] text-slate-600 mt-1">
-                  FLIR infrared thermal profiling across drive transmissions and multi-zone burners.
+                  Testing of drive systems, sheet feeding mechanisms, and electrical controls prior to dispatch.
                 </p>
               </div>
               <div className="bg-white rounded-lg p-4">
                 <div className="text-[10px] font-mono-tech text-[#334e68] font-bold">STEP 04</div>
                 <div className="text-xs font-extrabold text-[#0f172a] mt-0.5">
-                  Hygienic Swab Sign–Off
+                  Final Dispatch Sign–Off
                 </div>
                 <p className="text-[11px] text-slate-600 mt-1">
-                  ATP bioluminescence testing certifying cleanroom sanitary packaging delivery.
+                  Final finishing inspection and protective industrial packaging for safe delivery.
                 </p>
               </div>
             </div>
@@ -606,12 +606,12 @@ const AboutPage = () => {
               ENTERPRISE CREDIBILITY
             </div>
             <h2 className="text-3xl font-extrabold text-[#0f172a] mt-1 leading-tight">
-              Why Global Plant Directors Specify
+              Why Printing Businesses Choose
               <br />
-              ApexBake
+              National Engineering Works
             </h2>
             <p className="text-xs sm:text-sm text-slate-600 mt-1.5">
-              Direct capabilities designed to minimize procurement friction, guarantee warranty backing, and preserve asset longevity.
+              Practical manufacturing strengths designed to deliver reliable printing machinery, clear technical guidance, and dependable long-term value.
             </p>
           </div>
 
@@ -622,10 +622,10 @@ const AboutPage = () => {
                   <DollarSign className="w-4 h-4 text-[#0f172a]" />
                 </div>
                 <h3 className="text-sm font-extrabold text-[#0f172a]">
-                  Direct–from–Manufacturer Pricing
+                  Direct–from–Manufacturer Value
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed mt-2">
-                  Eliminate third-party distributor markups and work directly with the mechanical engineers who draft your line integrations.
+                  Communicate directly with the engineering and manufacturing team responsible for building and supporting your machinery.
                 </p>
               </div>
               <div className="mt-4 pt-3 border-t border-slate-200/70 text-[10.5px] font-mono-tech text-[#334e68] font-bold">
@@ -639,14 +639,14 @@ const AboutPage = () => {
                   <FileCheck className="w-4 h-4 text-[#0f172a]" />
                 </div>
                 <h3 className="text-sm font-extrabold text-[#0f172a]">
-                  100% Stainless Steel Traceability
+                  Precision Build Standards
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed mt-2">
-                  Every contact surface includes verifiable EN 10204 3.1 Mill Test Certificates ensuring certified food-grade nickel-chromium content.
+                  Every structural component and rotating assembly is machined and inspected to support stable, accurate printing production.
                 </p>
               </div>
               <div className="mt-4 pt-3 border-t border-slate-200/70 text-[10.5px] font-mono-tech text-[#334e68] font-bold">
-                • Complete MTR Dossier Provided
+                • Quality-Checked Components
               </div>
             </div>
 
@@ -656,14 +656,14 @@ const AboutPage = () => {
                   <Clock className="w-4 h-4 text-[#0f172a]" />
                 </div>
                 <h3 className="text-sm font-extrabold text-[#0f172a]">
-                  10+ Year Spare Parts Guarantee
+                  Genuine Spare Parts Support
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed mt-2">
-                  We warehouse genuine critical wear components, replacement spiral shafts, and heating elements for guaranteed dispatch within 24 hours.
+                  Dependable access to essential replacement parts and printing machine components to keep your pressroom running smoothly.
                 </p>
               </div>
               <div className="mt-4 pt-3 border-t border-slate-200/70 text-[10.5px] font-mono-tech text-[#334e68] font-bold">
-                • Guaranteed Parts Availability
+                • Dedicated Parts Assistance
               </div>
             </div>
 
@@ -673,14 +673,14 @@ const AboutPage = () => {
                   <Headphones className="w-4 h-4 text-[#0f172a]" />
                 </div>
                 <h3 className="text-sm font-extrabold text-[#0f172a]">
-                  Multilingual Field Commissioning
+                  Technical &amp; Service Guidance
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed mt-2">
-                  Factory-trained field engineers provide on-site installation, line integration, and secure remote VPN tele-diagnostics worldwide.
+                  Experienced engineering staff ready to assist with machinery selection, installation guidance, and ongoing maintenance queries.
                 </p>
               </div>
               <div className="mt-4 pt-3 border-t border-slate-200/70 text-[10.5px] font-mono-tech text-[#334e68] font-bold">
-                • 24/7 Remote Tele-Diagnostics
+                • Responsive Technical Desk
               </div>
             </div>
           </div>
@@ -688,17 +688,17 @@ const AboutPage = () => {
           {/* Compliance Strip */}
           <div className="mt-10 bg-[#dce8f8] rounded-xl p-6 border border-blue-200">
             <div className="text-[10px] font-mono-tech text-[#334e68] uppercase font-bold">
-              COMPLIANCE &amp; CERTIFICATION FRAMEWORK
+              ENGINEERING &amp; QUALITY COMMITMENT
             </div>
             <div className="text-sm font-extrabold text-[#0f172a] mt-0.5 mb-3">
-              Tested &amp; Certified for Regulated Food Production Facilities
+              Engineered for Dependable Industrial Printing Operations
             </div>
             <div className="flex flex-wrap gap-2.5">
               {[
-                "ISO 9001:2015",
-                "CE MACHINERY DIRECTIVE 2006/42/EC",
-                "EHEDG HYGIENIC DESIGN",
-                "UL 508A PANEL SHOP",
+                "SHEETFED OFFSET PRINTING",
+                "PRECISION MACHINING",
+                "QUALITY INSPECTED ASSEMBLIES",
+                "INDUSTRIAL SAFETY STANDARDS",
               ].map((cert) => (
                 <span
                   key={cert}
@@ -720,12 +720,12 @@ const AboutPage = () => {
             • ENGINEERING CONSULTATION • NO OBLIGATION
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-white leading-tight">
-            Let’s Build a Better Baking Business
+            Let’s Build a Stronger Printing Business
             <br />
             Together.
           </h2>
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-            Whether upgrading a single mixing station or planning a complete turnkey automated bakery facility, our engineering consultants are ready to assist with layouts, capacity calculations, and custom tooling.
+            Whether starting a new printing setup, selecting a sheetfed offset printing machine, or upgrading your existing production line, our engineering team is ready to assist with your requirements.
           </p>
 
           <div className="pt-2">
@@ -741,15 +741,15 @@ const AboutPage = () => {
           <div className="pt-4 flex flex-wrap items-center justify-center gap-6 text-xs font-mono-tech text-slate-400">
             <span className="inline-flex items-center gap-1.5">
               <Phone className="w-3.5 h-3.5 text-[#f59e0b]" />
-              <span>Direct Desk: +1 (800) 492-7325</span>
+              <span>Direct Desk: +91 98765 43210</span>
             </span>
             <span className="inline-flex items-center gap-1.5">
               <Mail className="w-3.5 h-3.5 text-[#f59e0b]" />
-              <span>engineering@apexbake-industrial.com</span>
+              <span>info@nationalengineeringworks.com</span>
             </span>
             <span className="inline-flex items-center gap-1.5">
               <Clock className="w-3.5 h-3.5 text-[#f59e0b]" />
-              <span>Mon-Fri 07:00 - 18:00 CST</span>
+              <span>National Engineering Works (NEW)</span>
             </span>
           </div>
         </div>

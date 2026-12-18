@@ -14,77 +14,77 @@ import { useApp } from "../context/AppContext";
 
 const MATRIX_TABS = [
   "All Equipment",
-  "Spiral & Dough Mixers",
-  "Reversible Dough Sheeters",
-  "Planetary Mixers",
-  "Loaf & Bun Slicers",
-  "Climate Proofers & Retarders",
+  "Sheetfed Offset Printing Machines",
+  "Printing Press Machinery",
+  "Sheet Handling Systems",
+  "Printing Machine Components",
+  "Customized Machinery Solutions",
 ];
 
 const VISCOSITY_ROWS = [
   {
     color: "bg-[#d97706]",
-    formulation: "Pretzels & Heavy Bagels",
-    hydration: "48% – 54%",
-    viscosity: "Extreme shear resistance; high motor torque load",
-    tool: "Dual Inverter Spiral Tool, Reinforced Center Breaker Bar",
-    thermal: "Glycol Chilled Bowl Jacket",
-    system: "AB-SM250S Series",
+    formulation: "Commercial Brochures & Flyers",
+    hydration: "Light to Medium Paper",
+    viscosity: "Clean ink coverage and consistent registration across runs",
+    tool: "Sheetfed Offset Press with Precision Feeder Alignment",
+    thermal: "Stable Roller Contact",
+    system: "Sheetfed Offset Series",
   },
   {
     color: "bg-blue-500",
-    formulation: "Pullman & Sandwich Loaves",
-    hydration: "58% – 66%",
-    viscosity: "Balanced extensible gluten matrix; fast absorption",
-    tool: "Standard Two-Speed Spiral with Auto Timer Shift",
-    thermal: "Ambient / Chilled Water Dosing",
-    system: "AB-SM130 / AB-TS300",
+    formulation: "Books, Catalogs & Publications",
+    hydration: "Text & Coated Stock",
+    viscosity: "Uniform impression quality and smooth sheet delivery",
+    tool: "Balanced Cylinder Assembly & Dependable Drive System",
+    thermal: "Rigid Cast Frame",
+    system: "Printing Press Machinery",
   },
   {
     color: "bg-emerald-500",
-    formulation: "Open-Crumb Sourdough & Ciabatta",
-    hydration: "72% – 88%+",
-    viscosity: "Acidic pH (<4.0), high liquefaction risk, gentle aeration needed",
-    tool: "Slow-rev variable torque, SUS316 anti-acid metallurgy",
-    thermal: "Sub-Ambient Infusion",
-    system: "AB-SM250S (SUS316 Edition)",
+    formulation: "Packaging & Folding Cartons",
+    hydration: "Heavy Paperboard",
+    viscosity: "Accurate registration and strong impression pressure needed",
+    tool: "Heavy-Duty Sheetfed Offset Press with Reinforced Frame",
+    thermal: "Inspected Gear Train",
+    system: "Industrial Offset Series",
   },
   {
     color: "bg-purple-500",
-    formulation: "Laminated Croissants & Danishes",
-    hydration: "Fat / Dough Layers",
-    viscosity: "Zero shear heating permissible; temperature threshold <16°C",
-    tool: "Precision Reversible Sheeter with Non-Stick Polyurethane Belts",
-    thermal: "Retarder Chamber -5°C Holding",
-    system: "AB-DS650 + AB-PF24",
+    formulation: "Corporate Stationery & Forms",
+    hydration: "Standard Bond Paper",
+    viscosity: "Efficient sheet feeding and reliable everyday repeatability",
+    tool: "Precision Sheet Handling & Gripper Mechanism",
+    thermal: "Low-Vibration Base",
+    system: "Commercial Offset Press",
   },
   {
     color: "bg-amber-700",
-    formulation: "Dense Fruitcake, Cookies & Batters",
-    hydration: "Variable Solid",
-    viscosity: "Heavy particulate suspension, non-gluten binding",
-    tool: "Heavy Planetary Flat Beater with Continuous Wall Scrapers",
-    thermal: "Ambient Controlled",
-    system: "AB-PM80 Industrial",
+    formulation: "Specialty Paper & Custom Jobs",
+    hydration: "Varied Stock",
+    viscosity: "Flexible adjustment for tailored commercial print requirements",
+    tool: "Customized Machinery Setup & OEM Press Components",
+    thermal: "Engineering Support",
+    system: "Customized Solutions",
   },
 ];
 
 const FAQS = [
   {
-    q: "How do I determine whether my plant requires a fixed bowl vs. removable bowl spiral mixer?",
-    a: "Fixed bowl machines (such as our AB-SM130) are engineered for direct manual batch emptying, ideal for commissary kitchens producing up to 1,500 kg per shift across multiple distinct recipes. Conversely, removable bowl systems (AB-SM250S) integrate seamlessly with hydraulic bowl lifters and overhead dividers. If your target continuous dough processing throughput exceeds 2,000 kg per shift, removable bowls allow uninterrupted batch sequencing where one bowl is mixing while another is resting or in the tipping cycle.",
+    q: "How do I choose the right sheetfed offset printing machine for my business?",
+    a: "Start by reviewing your primary print applications (such as commercial brochures, books, stationery, or packaging cartons), typical run lengths, available pressroom floor space, and expected production growth. Our engineering team at National Engineering Works can help guide you toward a suitable configuration.",
   },
   {
-    q: "Can ApexBake machinery withstand natural high–acid sourdough formulations without pitting?",
-    a: "Standard industrial bakery machinery typically employs SUS304 grade stainless steel, which is susceptible to micro-pitting corrosion over extended contact with low-pH (below 3.8) organic acetic and lactic sourdough mother cultures. ApexBake offers dedicated SUS316 molybdenum-alloyed stainless contact packages across our spiral bowls, breaker shafts, and scraper blades to ensure zero acid degradation and EHEDG certified sanitary compliance.",
+    q: "What makes sheetfed offset printing machines reliable for commercial printing?",
+    a: "Sheetfed offset printing machines are engineered around rigid structural frames, precision-machined cylinders, balanced rollers, and accurate sheet feeding mechanisms. This combination supports consistent print quality, efficient sheet handling, and dependable everyday pressroom performance.",
   },
   {
-    q: "How does ApexBake prevent dough friction heat spikes during high–speed kneading cycles?",
-    a: "High-speed friction causes unwanted thermal development, pre-activating yeast before dough reaches proofing stages. Our industrial spiral mixers utilize double-walled glycol cooling jackets integrated into the bowl shell, coupled with computer-optimized spiral-to-breaker geometry that maximizes gluten shear while cutting mechanical friction by up to 28% compared to traditional hemispherical bowls.",
+    q: "Does National Engineering Works provide customized machinery solutions?",
+    a: "Yes. In addition to our standard printing machinery and sheetfed offset printing machines, we work with printing businesses to discuss customized machinery solutions and press components tailored to specific industrial production requirements.",
   },
   {
-    q: "What are the exact electrical and compressed air facility requirements for continuous lines?",
-    a: "All continuous ApexBake heavy machinery ships calibrated for three-phase power (480V 60Hz North American or 400V 50Hz CE-compliant standard). Pneumatic functions (such as slicer belt tensioning, sheeter reverse clutches, and scraper lifts) mandate a clean, dry, oil-free compressed air feed of 6 to 8 bar (87–116 PSI) at a minimum volume of 15 CFM.",
+    q: "How can I request technical specifications or a quotation for a machine?",
+    a: "You can click the Request a Quote button anywhere on the website, visit our Contact page, or open any machine's detail page to submit an enquiry. Our engineering team will share relevant technical details and pricing information directly with you.",
   },
 ];
 
@@ -92,9 +92,9 @@ const FindMachineryPage = () => {
   const { machinery } = useApp();
 
   const [activeTab, setActiveTab] = useState("All Equipment");
-  const [hydrationFilter, setHydrationFilter] = useState("Any Hydration Rating");
-  const [throughputFilter, setThroughputFilter] = useState("All Production Volumes");
-  const [automationFilter, setAutomationFilter] = useState("All Automation Architectures");
+  const [hydrationFilter, setHydrationFilter] = useState("All Printing Applications");
+  const [throughputFilter, setThroughputFilter] = useState("All Production Scales");
+  const [automationFilter, setAutomationFilter] = useState("All Machinery Types");
   const [openFaqIndex, setOpenFaqIndex] = useState(0);
 
   const matrixItems = useMemo(() => {
@@ -108,19 +108,19 @@ const FindMachineryPage = () => {
         return false;
       }
       if (
-        hydrationFilter !== "Any Hydration Rating" &&
+        hydrationFilter !== "All Printing Applications" &&
         !(item.hydrationProfile || "").toLowerCase().includes(hydrationFilter.toLowerCase())
       ) {
         return false;
       }
       if (
-        throughputFilter !== "All Production Volumes" &&
+        throughputFilter !== "All Production Scales" &&
         !(item.throughputTier || "").toLowerCase().includes(throughputFilter.toLowerCase())
       ) {
         return false;
       }
       if (
-        automationFilter !== "All Automation Architectures" &&
+        automationFilter !== "All Machinery Types" &&
         !(item.automationTier || "").toLowerCase().includes(automationFilter.toLowerCase())
       ) {
         return false;
@@ -141,7 +141,7 @@ const FindMachineryPage = () => {
           <span className="text-[#334e68]">Solutions</span>
           <span>/</span>
           <span className="text-slate-900 font-bold">
-            Find Your Exact Machinery &amp; Engineering Selector
+            Find the Right Printing Machinery
           </span>
         </div>
       </div>
@@ -157,13 +157,13 @@ const FindMachineryPage = () => {
               </div>
 
               <h1 className="text-3xl sm:text-4xl lg:text-[44px] font-extrabold text-[#0f172a] leading-[1.13]">
-                Find Your Exact Industrial
+                Find the Right Printing
                 <br />
                 Machinery
               </h1>
 
               <p className="text-slate-600 text-sm sm:text-base leading-relaxed max-w-xl">
-                Configure by dough hydration, daily batch throughput, sanitary metallurgy, and automation tier. Our engineering engine matches your exact formulation to certified heavy-duty continuous and batch machinery engineered for 24/7 uptime.
+                Explore sheetfed offset printing machines, printing press machinery, and customized solutions suited to your printing workflow, operational needs, and industrial production requirements.
               </p>
 
               <div className="pt-2">
@@ -182,10 +182,10 @@ const FindMachineryPage = () => {
               <div className="bg-[#0d1829] text-white rounded-xl p-6 sm:p-7 shadow-xl border border-slate-800 space-y-4">
                 <div className="flex items-center justify-between border-b border-slate-800 pb-3">
                   <span className="text-[11px] font-mono-tech text-[#f59e0b] uppercase font-bold">
-                    FAT RUNOFF READINESS
+                    SELECTION HIGHLIGHTS
                   </span>
                   <span className="bg-slate-800 border border-slate-700 text-slate-300 text-[9.5px] font-mono-tech px-2.5 py-0.5 rounded">
-                    SYSTEM VERIFIED
+                    NEW OEM
                   </span>
                 </div>
 
@@ -194,10 +194,10 @@ const FindMachineryPage = () => {
                     <CheckCircle2 className="w-4 h-4 text-[#f59e0b] shrink-0 mt-0.5" />
                     <div>
                       <div className="font-mono-tech font-bold text-white">
-                        100% Rheology Guarantee
+                        Precision Engineering
                       </div>
                       <div className="text-slate-400 mt-0.5">
-                        Validated for 52% to 88%+ gluten hydration bands
+                        Designed for accurate registration and consistent print output
                       </div>
                     </div>
                   </div>
@@ -206,10 +206,10 @@ const FindMachineryPage = () => {
                     <Shield className="w-4 h-4 text-[#f59e0b] shrink-0 mt-0.5" />
                     <div>
                       <div className="font-mono-tech font-bold text-white">
-                        SUS304 / SUS316 Contact
+                        Durable Industrial Build
                       </div>
                       <div className="text-slate-400 mt-0.5">
-                        Full acid resistance for active sourdough mother cultures
+                        Rigid structural frames and quality-checked assemblies
                       </div>
                     </div>
                   </div>
@@ -218,10 +218,10 @@ const FindMachineryPage = () => {
                     <Cpu className="w-4 h-4 text-[#f59e0b] shrink-0 mt-0.5" />
                     <div>
                       <div className="font-mono-tech font-bold text-white">
-                        Siemens S7-1500 &amp; Rockwell
+                        Operator-Friendly Controls
                       </div>
                       <div className="text-slate-400 mt-0.5">
-                        EtherNet/IP &amp; PROFINET SCADA integration ready
+                        Practical pressroom layouts built for efficient operation
                       </div>
                     </div>
                   </div>
@@ -230,10 +230,10 @@ const FindMachineryPage = () => {
                     <Clock className="w-4 h-4 text-[#f59e0b] shrink-0 mt-0.5" />
                     <div>
                       <div className="font-mono-tech font-bold text-white">
-                        48-Hr Live-Dough FAT
+                        Direct Engineering Support
                       </div>
                       <div className="text-slate-400 mt-0.5">
-                        Factory Acceptance Testing with your specific flour blends
+                        Guidance from National Engineering Works before and after delivery
                       </div>
                     </div>
                   </div>
@@ -246,49 +246,49 @@ const FindMachineryPage = () => {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-12">
             <div className="bg-[#f8fafd] rounded-xl p-5 border border-slate-200/80">
               <div className="text-[10px] font-mono-tech text-[#334e68] uppercase">
-                RHEOLOGY RANGE
+                CORE PRODUCT
               </div>
               <div className="text-2xl font-extrabold text-[#0f172a] mt-1">
-                52% — 88%+
+                Sheetfed Offset
               </div>
               <div className="text-xs text-slate-500 mt-1">
-                Stiff bagels to high-hydration ciabatta
+                Precision printing press machinery
               </div>
             </div>
 
             <div className="bg-[#f8fafd] rounded-xl p-5 border border-slate-200/80">
               <div className="text-[10px] font-mono-tech text-[#334e68] uppercase">
-                SANITARY STANDARD
+                QUALITY FOCUS
               </div>
               <div className="text-2xl font-extrabold text-[#0f172a] mt-1">
-                EHEDG &amp; USDA
+                Inspected
               </div>
               <div className="text-xs text-slate-500 mt-1">
-                IP69K washdown and toolless disassembly
+                Quality-checked mechanical assemblies
               </div>
             </div>
 
             <div className="bg-[#f8fafd] rounded-xl p-5 border border-slate-200/80">
               <div className="text-[10px] font-mono-tech text-[#334e68] uppercase">
-                PEAK LINE CAPACITY
+                PERFORMANCE
               </div>
               <div className="text-2xl font-extrabold text-[#0f172a] mt-1">
-                8,500 kg/hr
+                Dependable
               </div>
               <div className="text-xs text-slate-500 mt-1">
-                Continuous automated high-speed extrusion
+                Efficient sheet handling &amp; consistency
               </div>
             </div>
 
             <div className="bg-[#f8fafd] rounded-xl p-5 border border-slate-200/80">
               <div className="text-[10px] font-mono-tech text-[#334e68] uppercase">
-                GLOBAL DEPLOYMENTS
+                SUPPORT
               </div>
               <div className="text-2xl font-extrabold text-[#0f172a] mt-1">
-                1,420+ Units
+                Direct OEM
               </div>
               <div className="text-xs text-slate-500 mt-1">
-                Operational across 64 global territories
+                National Engineering Works (NEW)
               </div>
             </div>
           </div>
@@ -343,52 +343,50 @@ const FindMachineryPage = () => {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2 border-t border-slate-100">
               <div>
                 <label className="block text-[10px] font-mono-tech text-[#334e68] uppercase font-bold mb-1.5">
-                  2. RHEOLOGY &amp; HYDRATION PROFILE
+                  2. PRINTING APPLICATION
                 </label>
                 <select
                   value={hydrationFilter}
                   onChange={(e) => setHydrationFilter(e.target.value)}
                   className="w-full h-10 px-3 rounded bg-[#eff5fc] border border-blue-100 text-xs font-medium text-[#0f172a]"
                 >
-                  <option>Any Hydration Rating</option>
-                  <option value="High Rheology">High Rheology (52% - 88%+)</option>
-                  <option value="Standard">Standard Commercial (55% - 75%)</option>
-                  <option value="Fat">Fat / Dough Lamination Layers</option>
-                  <option value="Variable">Variable Solid &amp; Emulsified Batter</option>
+                  <option>All Printing Applications</option>
+                  <option value="Commercial">Commercial Printing</option>
+                  <option value="Packaging">Packaging &amp; Cartons</option>
+                  <option value="Publication">Books &amp; Publications</option>
+                  <option value="Custom">Custom &amp; Specialty Print</option>
                 </select>
               </div>
 
               <div>
                 <label className="block text-[10px] font-mono-tech text-[#334e68] uppercase font-bold mb-1.5">
-                  3. DAILY THROUGHPUT TIER
+                  3. PRODUCTION SCALE
                 </label>
                 <select
                   value={throughputFilter}
                   onChange={(e) => setThroughputFilter(e.target.value)}
                   className="w-full h-10 px-3 rounded bg-[#eff5fc] border border-blue-100 text-xs font-medium text-[#0f172a]"
                 >
-                  <option>All Production Volumes</option>
-                  <option value="200">200 - 800 kg/hr</option>
-                  <option value="500">500 - 2,500 kg/hr</option>
-                  <option value="1,000">1,000 - 3,500 kg/hr</option>
-                  <option value="Loaves">600 - 2,200 Loaves/hr</option>
+                  <option>All Production Scales</option>
+                  <option value="Small">Small Scale Pressroom</option>
+                  <option value="Medium">Medium Commercial Press</option>
+                  <option value="Industrial">Industrial Printing Plant</option>
                 </select>
               </div>
 
               <div>
                 <label className="block text-[10px] font-mono-tech text-[#334e68] uppercase font-bold mb-1.5">
-                  4. AUTOMATION TIER
+                  4. MACHINERY TYPE
                 </label>
                 <select
                   value={automationFilter}
                   onChange={(e) => setAutomationFilter(e.target.value)}
                   className="w-full h-10 px-3 rounded bg-[#eff5fc] border border-blue-100 text-xs font-medium text-[#0f172a]"
                 >
-                  <option>All Automation Architectures</option>
-                  <option value="Siemens">Siemens S7-1500 PLC &amp; SCADA</option>
-                  <option value="Timer">Dual Digital Timer PLC</option>
-                  <option value="Servo">Programmable Servo Roller Gap</option>
-                  <option value="PID">PID Climate &amp; Retarder PLC</option>
+                  <option>All Machinery Types</option>
+                  <option value="Offset">Sheetfed Offset Press</option>
+                  <option value="Press">Printing Press Machinery</option>
+                  <option value="Component">Machine Components</option>
                 </select>
               </div>
             </div>
@@ -451,8 +449,8 @@ const FindMachineryPage = () => {
                       {(item.matrixBullets && item.matrixBullets.length > 0
                         ? item.matrixBullets
                         : [
-                            "Siemens S7-1500 PLC Touchscreen with 99-recipe memory",
-                            "Heavy-gauge SUS304 food-contact sanitary construction",
+                            "Precision-engineered for efficient sheet handling",
+                            "Rigid industrial-grade structural construction",
                           ]
                       ).map((b, idx) => (
                         <div key={idx} className="flex items-start gap-2">
@@ -469,7 +467,7 @@ const FindMachineryPage = () => {
                     to={`/products/${item.modelCode}`}
                     className="block w-full text-center bg-[#dce8f8] hover:bg-[#c8dbf5] text-[#0f172a] font-mono-tech font-bold text-xs py-2.5 rounded transition-colors"
                   >
-                    Specs &amp; CAD
+                    Machine Details
                   </Link>
                 </div>
               </div>
@@ -483,15 +481,15 @@ const FindMachineryPage = () => {
         <div className="max-w-[1240px] mx-auto px-4 sm:px-8">
           <div className="max-w-2xl mb-8">
             <div className="text-[11px] font-mono-tech text-[#334e68] uppercase tracking-widest">
-              // RHEOLOGICAL ENGINEERING ALIGNMENT
+              // APPLICATION ALIGNMENT
             </div>
             <h2 className="text-3xl font-extrabold text-[#0f172a] mt-1 leading-tight">
-              Formulation Viscosity vs. Machinery Specification
+              Printing Application vs. Machinery Selection
               <br />
-              Matrix
+              Guide
             </h2>
             <p className="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
-              Bakery failures are overwhelmingly mechanical: selecting insufficient torque motors for low-hydration doughs, or undersized hydraulic bowls for acidic sourdoughs. Refer to our engineered compatibility standard:
+              Choosing the right printing press machinery depends on your substrate type, print consistency needs, and daily workflow. Use this general overview to explore suitable configurations:
             </p>
           </div>
 
@@ -499,12 +497,12 @@ const FindMachineryPage = () => {
             <table className="w-full text-left border-collapse">
               <thead>
                 <tr className="bg-[#0d1829] text-white text-[10.5px] font-mono-tech uppercase tracking-wider">
-                  <th className="py-3.5 px-4">DOUGH FORMULATION</th>
-                  <th className="py-3.5 px-4">HYDRATION %</th>
-                  <th className="py-3.5 px-4">VISCOSITY &amp; GLUTEN</th>
-                  <th className="py-3.5 px-4">TOOL &amp; KINETIC MODEL</th>
-                  <th className="py-3.5 px-4">THERMAL PROTECTION</th>
-                  <th className="py-3.5 px-4">TARGET APEXBAKE SYSTEM</th>
+                  <th className="py-3.5 px-4">PRINT APPLICATION</th>
+                  <th className="py-3.5 px-4">SUBSTRATE TYPE</th>
+                  <th className="py-3.5 px-4">KEY REQUIREMENT</th>
+                  <th className="py-3.5 px-4">ENGINEERING APPROACH</th>
+                  <th className="py-3.5 px-4">BUILD FOCUS</th>
+                  <th className="py-3.5 px-4">RECOMMENDED CATEGORY</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-slate-200 text-xs">

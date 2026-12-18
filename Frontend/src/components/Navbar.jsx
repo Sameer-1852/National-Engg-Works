@@ -142,7 +142,7 @@ const Navbar = () => {
                         className="block px-4 py-2.5 hover:bg-blue-50/60 transition-colors border-b border-slate-100/80"
                       >
                         <div className="text-sm font-bold text-slate-900">
-                          Start Your Bakery Business
+                          Start Your Printing Business
                         </div>
                       </Link>
                       <Link
@@ -151,7 +151,7 @@ const Navbar = () => {
                         className="block px-4 py-2.5 hover:bg-blue-50/60 transition-colors border-b border-slate-100/80"
                       >
                         <div className="text-sm font-bold text-slate-900">
-                          Find Your Exact Machinery
+                          Find the Right Printing Machinery
                         </div>
                       </Link>
                       <Link
@@ -160,7 +160,7 @@ const Navbar = () => {
                         className="block px-4 py-2.5 hover:bg-blue-50/60 transition-colors"
                       >
                         <div className="text-sm font-bold text-slate-900">
-                          Upgrade &amp; Scale Production
+                          Upgrade &amp; Scale Your Production
                         </div>
                       </Link>
                     </div>
@@ -273,21 +273,21 @@ const Navbar = () => {
                 onClick={() => setMobileMenuOpen(false)}
                 className="block px-3 py-2 rounded font-medium text-slate-700 hover:bg-slate-100"
               >
-                • Start Your Bakery Business
+                • Start Your Printing Business
               </Link>
               <Link
                 to="/solutions/find-machinery"
                 onClick={() => setMobileMenuOpen(false)}
                 className="block px-3 py-2 rounded font-medium text-slate-700 hover:bg-slate-100"
               >
-                • Find Your Exact Machinery
+                • Find the Right Printing Machinery
               </Link>
               <Link
                 to="/solutions/upgrade-scale"
                 onClick={() => setMobileMenuOpen(false)}
                 className="block px-3 py-2 rounded font-medium text-slate-700 hover:bg-slate-100"
               >
-                • Upgrade &amp; Scale Production
+                • Upgrade &amp; Scale Your Production
               </Link>
               <Link
                 to="/insights"
@@ -392,7 +392,7 @@ const Navbar = () => {
                     Company Contact Hotline
                   </h3>
                   <p className="text-[11px] font-mono-tech text-slate-400">
-                    National Engineering Works (ApexBake)
+                    National Engineering Works (NEW)
                   </p>
                 </div>
               </div>
