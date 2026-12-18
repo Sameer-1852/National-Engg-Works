@@ -871,9 +871,9 @@ const ProductsCatalogPage = () => {
 
                 {/* Sanitary Alloy / Build */}
                 <div>
-                <div className="text-xs font-extrabold text-[#0f172a] uppercase tracking-wider pb-2 mb-3 border-b border-slate-100">
-                  CONSTRUCTION / BUILD
-                </div>
+                  <div className="text-xs font-extrabold text-[#0f172a] uppercase tracking-wider pb-2 mb-3 border-b border-slate-100">
+                    CONSTRUCTION / BUILD
+                  </div>
                   <div className="space-y-2">
                     {ALLOY_OPTIONS.map((alloy) => (
                       <label

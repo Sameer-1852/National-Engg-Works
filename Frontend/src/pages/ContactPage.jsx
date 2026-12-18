@@ -290,8 +290,8 @@ const ContactPage = () => {
                           <label
                             key={type}
                             className={`flex items-center gap-2 px-3 py-2.5 rounded-lg border text-xs cursor-pointer transition-colors ${active
-                                ? "bg-[#eff5fc] border-[#d97706] font-bold text-[#0f172a]"
-                                : "bg-[#f8fafc] border-slate-200 text-slate-700"
+                              ? "bg-[#eff5fc] border-[#d97706] font-bold text-[#0f172a]"
+                              : "bg-[#f8fafc] border-slate-200 text-slate-700"
                               }`}
                           >
                             <input
